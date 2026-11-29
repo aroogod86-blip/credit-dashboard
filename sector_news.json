@@ -1,65 +1,71 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-11-27",
   "items": [
     {
       "cor": "MACRO/RATES",
-      "t": "10월 PCE 3.8%·근원 3.3%(예상 3.2%), 12월 인상 기정사실화",
-      "m": "헤드라인 PCE 3.8%(전월 3.6~3.7%, 출처별 상이), 근원 3.3%로 예상 상회. 3분기 GDP는 잠정치보다 크게 상향. 12월 25bp 인상 확률 95~98%. JPM은 12·1·3월 연속 인상(정책금리 4.50~4.75%) 전망, Waller 이사는 100bp 이상 또는 즉각 50bp 가능성 언급, Musalem 총재는 최대 4회 인상 가능성 언급(요약 보도). 국채금리는 안전자산 선호로 하락: 10년 약 4.82%(-7bp), 2년 약 4.59%(-8bp), 30년 약 5.24%(장중·종가 미확인).",
-      "url": "https://www.cnbc.com/2026/11/25/pce-inflation-report-october-2026.html"
+      "t": "미 국채금리 상승… 10년 4.94%, 위험선호 복귀로 안전자산 수요 후퇴",
+      "m": "11/27 단축장(채권 14시 마감) 기준 2년 4.72%(+7bp), 10년 4.94%, 30년 5.33%. 2s10s 스프레드는 2월 이후 최저 수준(약 22bp)으로 매파적 Fed 베팅 반영. 12월 Fed 동결 확률 0.6%(CME FedWatch, 11/27 사전 시황). 정책금리 상단 4.00%, 다음 FOMC는 12/8~9. 정산 출처별 소폭 상이(10년 4.89~4.94%).",
+      "url": "https://www.tradingview.com/news/stocktwits:40cb5a01f094b:0-the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week/"
     },
     {
       "cor": "MACRO/RATES",
-      "t": "미국, 중국·EU 등 14개국 대상 신규 관세 최대 20% 제안",
-      "m": "USTR 11/25 발표: 과잉설비 조사 결과로 중국 20%(휴전 불이행 시 40%), EU 15%(조건 미이행 시 20%). 일본·한국·스위스 등은 딜 상한 15%. 기존 관세 위에 중첩 적용, 공개의견 수렴 후 내년 1월 이후 시행. 앞서 대법원이 2월 기존 관세를 위헌 판결. 시장 반응은 제한적이었다는 평가(Newsquawk).",
-      "url": "https://time.com/article/2026/11/25/trump-administration-new-tariffs-china-european-union-india/"
-    },
-    {
-      "cor": "EU BANKS",
-      "t": "유럽 은행주 약 -3%… 금리인상 우려·AI 불안·신규 관세",
-      "m": "Stoxx 600은 장 초반 상승분을 반납하고 -1.06%(626.03) 마감. 금리 민감 은행업종은 평균 약 3% 하락(Business Times 인용, 단일 출처). 신규 관세 EU 딜 상한 15%.",
-      "url": "https://urgent.news/2026/11/25/european-stocks-end-lower-as-rate-hike-fears-ai-doubts-hammer-banks"
+      "t": "미 증시 단축장 강세 마감… S&P500 주간 +5.6%, 2025.4월 이후 최대",
+      "m": "S&P500 7,297.49(+1.60%), 나스닥 24,129.50(+2.31%), 다우 50,774.94(+1.18%), VIX 23.81(11/20 35.89). 11개 업종 전부 상승(기술 +2.80%, 금융 +1.15%). 주간 다우 +5.5%(2022.10월 이후 최대). 11월 월간은 S&P500 -3.7%, 나스닥 -5.1%.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "AI 인프라 차입기업 5년 CDS 동반 사상 최고… CoreWeave 5년 부도확률 68% 시사",
-      "m": "S&P Global Market Intelligence(Reuters 인용): Oracle 356bp, Alphabet·SpaceX 사상 최고, CoreWeave 1,314bp(5년 내 부도확률 68% 내재). SoftBank CDS는 2022.10월 이후 최대. Nvidia CDS도 최고 수준이라는 보도는 단일 출처. AI 투자 수익 지연 시 차입 상환 능력 훼손 우려가 배경.",
-      "url": "https://www.investing.com/news/stock-market-news/ai-credit-default-swap-spreads-widen-on-unease-over-cash-flow-5049729"
+      "t": "반도체·메모리 급반등… 필라델피아 반도체지수 +4.69%, JPM '1차 조정 종료 근접' 평가",
+      "m": "SanDisk +15.96%, Micron +7.6%, Nasdaq-100 ETF(QQQ) 11/25 대비 +2.69%. 일본 Kioxia +8.86%, Nikkei225 +2.11%(58,711.11). JPM은 투자심리 저점으로 단기 반등 여건이 있으나 2027년까지 중기 리스크가 있다고 평가. XTB는 반등이 기술적 성격이라고 언급.",
+      "url": "https://tradingkey.com/analysis/stocks/us-stocks/262325526-chip-stocks-rally-sandisk-up-over-10pct-jpmorgan-sees-first-phase-of-ai-selloff-nearing-end-tradingkey"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "AI·반도체 장중 급락 후 반등… Nasdaq 장중 -4.7%→마감 -0.62%",
-      "m": "S&P500 7,182.78(-0.25%), 나스닥 23,585.80(-0.62%), 다우 50,182.95(+0.33%, 장중 -1,100p 이상 후 반전). 필라델피아 반도체지수 장중 -5.8%. 마감 기준 Lam Research -5.71%, Sandisk -5.57%, Nvidia -3.91%, HP Inc +11.44%(실적). 자금은 기술주에서 경기방어·소형주로 이동(Russell 2000 +0.7%).",
-      "url": "https://stocktitan.net/articles/stock-market-today-live-november-25-2026"
+      "t": "AI 차입기업 신용시장은 반등 미동참… CDS 확대 지속, 정크 스프레드는 나스닥 고점 대비 +69bp",
+      "m": "11/25 5년 CDS 사상 최고(Oracle·Alphabet·SpaceX·CoreWeave 1,314bp·SoftBank 2022.10월 이후 최대). 11/27 주간 리뷰는 '주식은 용기를 되찾았으나 대출자는 아님'으로 평가. HYG·JNK는 +0.1~0.2%로 정크 크레딧은 안정. Burry가 공유한 Groundbreaker 분석: 11/17~19 종가 기준 Oracle 316bp·Nvidia 129bp·Meta 112bp·CoreWeave 1,145bp. 출처별 수치 상이.",
+      "url": "https://capexcat.substack.com/p/weekly-review-nov-27-2026-stocks"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "Anthropic(Claude 개발사), 장중 -8% 후 반등해 82.79달러 마감… 공모가(83달러) 하회 지속",
-      "m": "11/25 종가 82.79달러(+1.08%). 프리마켓 77.58달러(-5.3%)까지 밀린 뒤 장중 84.50달러까지 반등했으나 공모가 아래 마감. 시총 약 1.07~1.09조달러(Trefis·Yahoo). 정정: 11/24 파일의 '약 1.5조달러'는 출처 상이. 11/24 종가 81.91달러(-6.5%)·장중 저점 75.61달러 확정. Wedbush($120)·Oppenheimer($150)·Arete($300) 매수 커버리지 개시, 컨센서스 목표가 $136.33.",
-      "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-sinks-further-below-ipo-price-as-investors-sour-on-the-amodei-ai-bet-100918869.html"
+      "t": "Anthropic(Claude 개발사), +10.98% 급등해 91.88달러로 공모가(83달러) 재상회",
+      "m": "11/27 종가 91.88달러(11/25 82.79 대비 +10.98%). 11/24~25 이틀 공모가 하회 후 복귀, 상장 첫날 종가(97.17) 대비는 -5.4%. 첫 락업 해제 12/15 예정. MSCI·Russell·Nasdaq-100 편입 일정 접근(보도).",
+      "url": "https://financefeeds.com/ant-stock-at-91-88-back-above-its-83-ipo-price-on-black-friday/"
     },
     {
       "cor": "ENERGY",
-      "t": "유가 전일 +2% 급등 후 추가 반등 시도… OPEC+ 회의 앞두고 공급과잉 vs 중동 리스크",
-      "m": "11/24 정산가는 Brent $91.40·WTI $82.05로 각각 2% 이상 상승(정정: 전일 파일의 '하회·하락' 표현은 오류). 11/25 아시아장은 공급과잉 우려로 소폭 하락했으나 미국장에서 반등(Jan Brent 약 $93.8, WTI 약 $83.6, 정산가 미확인). IEA 보고서 이후 공급과잉 인식, OPEC+는 일요일(11/29) 2027년 생산정책 논의 예정.",
-      "url": "https://www.cnbc.com/amp/2026/11/25/oil-wti-brent-hormuz-middle-east.html"
+      "t": "Brent 95.44달러 정산, 11월 첫 주간 상승… 후티의 사우디 시설 공격·OPEC+ 회의(11/29) 앞두고",
+      "m": "11/27 Brent -1.2% 95.44달러(장중 11/9 이후 최고), WTI -0.7% 83.08달러(11/26 정산 없음). 주간 Brent +3%, WTI -0.9%. 사우디 Jazan 정유시설(11/26)과 Ras Tanura가 공격받았고 호르무즈 유조선 공격 지속. OPEC+는 일요일 2027 생산정책 논의.",
+      "url": "https://rallies.ai/news/oil-notches-first-weekly-gain-in-november-on-supply-fears-24b1b0295756c425"
     },
     {
-      "cor": "TELECOM",
-      "t": "Charter 약 +8% 급등, Comcast·AT&T·Verizon 동반 강세… 방어주 순환",
-      "m": "Longbridge 집계 기준 Charter 마감 +8.39%. 별도 회사 뉴스는 확인되지 않음(GuruFocus). 11월 초 8개 시리즈 채권 tender offer 완료, 3분기 순손실 $24억(프랜차이즈 손상 $63억 포함). AI 매도 속 통신·케이블로 자금 이동.",
-      "url": "https://unusualwhales.com/news/charter-communications-stock-rises-afternoon-trading-2026-11-25"
+      "cor": "EU BANKS",
+      "t": "유럽 증시 2거래일 연속 상승… 은행주 관세 완화·ECB 연속성 기대에 반등",
+      "m": "Stoxx600 11/26 +1.8%(636.98), 11/27 +1.08%(643.85). 11/26 장초 Deutsche Bank +3%, Standard Chartered +2.5%, 유로존 은행지수 +2.40%(Saxo). USTR이 신규 관세를 EU 15% 합의 수준으로 제한할 의향을 시사했고, 스페인 de Cos가 ECB 총재로 지명됨. UniCredit의 Commerzbank 경영진 교체 압박 이슈. 11/27 은행업종 개별 수치는 미확인.",
+      "url": "https://www.lse.co.uk/news/european-stocks-end-higher-on-easing-tariff-fears-ecb-leadership-continuity-z0175nyy40muk9k.html"
     },
     {
-      "cor": "JP BANKS",
-      "t": "일본 증시 급락 속 Mizuho -3.71%… 닛케이 약 -2.8%",
-      "m": "11/25 도쿄 마감: Mizuho FG 7,425엔(-3.71%). 닛케이225는 -2.8% 안팎(TradingEconomics 본문 -2.80%/-1,643p, 제목 수치 -3.79%·TradingKey -2.78%로 출처 간 상이). SoftBank·Kioxia 14% 이상 급락. 11/19 BOJ 총재의 추가 인상 시사에도 은행주 약세(엔화 160 부근, MUFG 데이터 유출 이슈) 흐름 지속.",
-      "url": "https://tradingeconomics.com/japan/stock-market"
+      "cor": "AUTOS",
+      "t": "유럽 자동차주 +3% 이상 급등… 미국 관세 EU 15% 상한 기대",
+      "m": "11/26 Stoxx600 업종 중 광업·자동차·방산이 각 3% 이상 상승(Reuters). 11/27 자동차 단독 수치는 미확인.",
+      "url": "https://www.lse.co.uk/news/european-stocks-end-higher-on-easing-tariff-fears-ecb-leadership-continuity-z0175nyy40muk9k.html"
+    },
+    {
+      "cor": "US BANKS",
+      "t": "JPMorgan +1.96%(322.96달러), 은행주 반등… 은행권 지방채 가격담합 약 $4억 합의 근접(Bloomberg)",
+      "m": "JPM 11/27 종가 322.96달러. S&P500 금융업종 +1.15%. Bloomberg 인용 보도로 은행들이 지방채 가격담합 혐의 관련 약 $4억 합의에 근접(은행명 미확인, TipRanks 헤드라인 단일 출처). 50일 이동평균(335.33) 하회 중.",
+      "url": "https://www.cnbc.com/quotes/JPM"
     },
     {
       "cor": "KP",
-      "t": "KOSPI -6.16%(4,697.51) 매도 사이드카… 삼성전자 -9.87%·SK하이닉스 -11.05%",
-      "m": "1/13 이후 최저 종가. 외국인 순매도 약 1.95조원(삼성전자 1.01조·SK하이닉스 5,596억). 삼성전자 170,700원, SK하이닉스 약 103만원. Goldman은 SK하이닉스 목표가 350만→200만원, 삼성전자 50만→35만원으로 하향. 국고채 3년 3.583%(-5.7bp), 5년 3.648%(-6bp). 원화는 달러 대비 강세.",
-      "url": "https://en.sedaily.com/market/2026/11/25/kospi-sinks-below-4700-lowest-close-since-jan-13"
+      "t": "KOSPI +4.34%(4,915.68) 반등… 증시안정기금 확대 기대, 외국인 반도체 순매수",
+      "m": "삼성전자 +4.55%(179,100원), SK하이닉스 +5.41%(111만원). 11/25 -6.16% 급락 후 회복. 당국이 10조원 규모 안정기금 확대(최대 40조원 언급, 단일 출처)를 검토. 11월 KOSPI는 G20 중 최하위권, 삼성·SK하이닉스 비중 약 45%. 채권·원화 종가는 미확인.",
+      "url": "https://piqmarkets.com/story/kospi-closes-4-34-higher-as-seoul-shares-extend-gains"
+    },
+    {
+      "cor": "TELECOM",
+      "t": "Charter 장중 +5% 강세… 회사 뉴스 없이 방어주 순환·기술적 반등",
+      "m": "11/27 장중 155.26달러(+5.43%), 종가는 미확인. Comcast 26.08달러(+1.36%), Verizon 47.54달러(+0.55%). 11/25에도 Charter는 회사 뉴스 없이 약 +7~8% 상승. 3분기 순손실 $24억(프랜차이즈 손상 $63억 포함).",
+      "url": "https://api.finexus.net/api/news/earnings/130106/html"
     }
   ]
 }
