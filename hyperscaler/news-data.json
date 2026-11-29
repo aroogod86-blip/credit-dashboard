@@ -1,59 +1,59 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-11-27",
   "items": [
     {
       "t": "NVDA",
-      "h": "S&P, Nvidia(AA) CreditWatch Negative 등재… 황 CEO 복귀 후에도 이사회 감독 우려",
-      "m": "11/25 종가 149.30달러(-3.91%). 장중 최대 -8%대(141.43)까지 밀린 뒤 낙폭 축소. S&P Global Ratings는 발행자·선순위무담보 AA 모두 CreditWatch Negative로 지정하고 90일 내 1노치 하향 가능성을 시사(임원 행동강령에 대한 이사회 감독 의문 해소 불충분). Moody's는 11/18 Aa1 확인·전망 positive→stable로 조정(보도). WSJ: 미 당국이 베이징 지시 정황을 확인하지 못했다고 보도. GuruFocus는 황 CEO가 직원에게 행동강령 위반을 사과했다고 전했으나 회사 공시는 없음. 황 CEO 하원 비공개 면담은 12월 예정.",
-      "url": "https://www.investing.com/news/stock-market-news/sp-global-places-nvidia-rating-on-creditwatch-negative-on-rising-management-and-governance-risks-5051352"
+      "h": "Nvidia, 반등장에서 +0.8%에 그쳐… 상하이 Blackwell 반입 보도·S&P CreditWatch Negative 부담 지속",
+      "m": "11/27 종가 150.49달러(+0.80%, 장중 145.39~151.98). 11월 약 -26%. Bloomberg가 상하이 내 Blackwell 칩 관련 보도를 내 중국 리스크가 부각됨(상세 미확인). 이사회는 11/22 만장일치로 Huang CEO 복귀를 결정했고 독립 조사는 지속, 신임 준법감시책임자 임명. S&P는 11/25 AA CreditWatch Negative 지정(90일 내 1노치 하향 가능), Moody's는 11/18 전망 positive→stable 조정. Huang은 12월 하원 비공개 면담 예정.",
+      "url": "https://www.fool.com/investing/2026/11/28/nvidia-is-headed-for-its-worst-month-since-april-2022-history-says-what-the-stock-usually-did-next/"
     },
     {
       "t": "ORCL",
-      "h": "Oracle, 5년 CDS 사상 최고(356bp)… 52주 신저가 터치 후 -5.1% 마감",
-      "m": "11/25 종가 약 103.9달러(-5.13%; Fool 등락률·Finviz 일치, Yahoo 이력 103.19·JKN 102.68은 상이해 종가 미확인). 장중 99.34달러까지 하락해 52주 신저가 경신(11월 증자가 $116 대비 약 -14%). 5년 CDS 356bp는 S&P Global Market Intelligence 기준 사상 최고(Reuters). S&P는 OpenAI가 Oracle 수주잔고의 약 절반이라고 지적. JPM은 Buy·목표가 $200 유지(11/23). 정정: 11/24 종가는 109.50달러(-3.68%)로 확정.",
-      "url": "https://unusualwhales.com/news/oracle-stock-falls-new-52-week-low-2026-11-25"
+      "h": "Oracle, +3.13% 반등했으나 CDS는 기록 영역… 11/30 회계 2분기 종료, 증자 매입자 -7.6%",
+      "m": "11/27 종가 107.13달러(+3.13%, 11/25 저점 99.34 대비 +7.8%). 11월 -18%. 11월 증자($116) 매입자는 마감 기준 -7.6%, 신규 채권 쿠폰 7.00~8.65%(Treasury 대비 약 +230~330bp). 5년 CDS는 11/25 사상 최고(S&P Global MI 356bp 기준, IFR/WSJ 인용 매체는 377bp로 출처 간 상이). Burry가 Groundbreaker 분석(CDS가 2008년 초 Bear Stearns보다 높다)을 공유. 회사는 11/20 OpenAI 계약 자금 조달 완료를 공시.",
+      "url": "https://www.techi.com/oracle-november-stock-bond-sale-buyers-down-notes-8-65-percent/"
     },
     {
       "t": "META",
-      "h": "Meta, Amazon과 Muse 접근 복원 협상 보도(Fortune)에 +3.40%… Class C 발행 중단 이슈는 잔존",
-      "m": "11/25 종가 609.89달러(+3.40%; Yahoo·Marketalleys 마감 테이프 일치). 장중 567.75달러까지 하락 후 반등. Fortune: 9월 Amazon의 차단 이후 2개월 만에 복원 협상, 양사 CEO 승인 필요, 쟁점은 Amazon 광고사업(연 $686억) 보호. Zuckerberg는 Muse 사용자의 25% 이상이 쇼핑에 활용(평균 구매액 $200+)한다고 언급. 11/23 8-K의 Class C 발행 중단에 따른 약 $600억 ATM 지연은 해소되지 않음.",
-      "url": "https://finance.yahoo.com/technology/article/amazon-and-meta-are-negotiating-the-future-of-ai-shopping-consumers-arent-quite-there-yet-144215428.html"
+      "h": "Meta, +3.13% 마감… Muse 쇼핑 에이전트 Walmart 연동·Amazon 협상 지속",
+      "m": "11/27 종가 628.96달러(+3.13%). Muse가 Walmart 블랙프라이데이 딜 쇼핑 가능, Amazon은 9월 차단 이후 복원 협상 중이나 검색결과·광고 처리 쟁점으로 합의 미확정. Muse 이용자 1,000만 명 이상(미국·캐나다), 거래 수수료 수익화는 시간이 필요하다는 경영진 언급. Morgan Stanley·MUFG가 Meta 데이터센터 관련 CoreWeave GPU 담보 $45억 대출을 주선 중이라는 보도(11/25, 단일 출처).",
+      "url": "https://cbonds.com/news/4195175/"
     },
     {
       "t": "GOOGL",
-      "h": "Alphabet, 5년 CDS 사상 최고… 말레이시아 규제당국 소송 겹쳐 장중 52주 신저가",
-      "m": "11/25 종가 약 273.1달러(-2.13%; Fool 등락률 환산, GOOG는 270.98달러 -2.02% 확인, GOOGL 종가 직접 확인은 미흡). 장중 262.73달러(52주 신저가, 약 -5.8%) 후 낙폭 축소. 5년 CDS는 S&P Global Market Intelligence 기준 사상 최고(Reuters). 3분기 캡엑스 $514억·FCF -$91억. 말레이시아 통신멀티미디어위(MCMC)가 YouTube 유해 콘텐츠 관련 소송 2건(합산 약 $1.46억) 제기. Gemini 3.5 관련 집단소송 주도원고 신청 마감 12/1. 11/24 종가 279.05달러(-1.08%) 확정.",
-      "url": "https://www.fool.com/investing/2026/11/25/why-alphabet-stock-is-down-today/"
+      "h": "Alphabet, +0.68% 소폭 반등… 말레이시아 YouTube 소송·Broadcom TPU 발주 축소설(미확인) 부담",
+      "m": "11/27 종가 274.96달러(+0.68%, 거래량 약 2,260만주로 20일 평균 대비 저조). 11/25 장중 52주 신저가 262.73. 말레이시아 통신멀티미디어위가 YouTube 유해콘텐츠 관련 소송 2건(합산 6억 링깃, 약 $1.46억) 제기. Ming-Chi Kuo는 2027년 TPU 8i 물량을 약 20%(약 100만 개) 줄이고 MediaTek 칩을 늘린다고 주장(11/20 보도, 양사 미확인). 5년 CDS는 11/25 사상 최고.",
+      "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/malaysia-s-youtube-suit-lands-as-alphabet-s-ai-capex-calculus-takes-centre-stage/70562954"
     },
     {
       "t": "MU",
-      "h": "Micron, 장중 -13%(548.13) 후 -4.5% 마감… BNP 하향 여파·NAND 둔화 우려",
-      "m": "11/25 종가 601.25달러(-4.53%; MarketBeat·Stocktitan 일치, Yahoo -4.41%는 소폭 상이). 11/23(707.70) 대비 2거래일 -15%, 6/25 기록적 종가 대비 약 -50%. 11/24 종가 629.79달러(-11.01%) 확정(전일 파일의 '약 629.8' 확정). BNP Paribas Exane: Neutral 하향·목표가 $1,700→$775, 메모리 수급이 2027년 중반부터 균형에 근접할 것으로 전망. TrendForce는 2027년 전망을 낮추되 DRAM 타이트 지속으로 평가.",
-      "url": "https://www.marketbeat.com/instant-alerts/price-micron-technology-nasdaq-mu-stock-falls-45-after-analyst-downgrade-2026-11-25/"
+      "h": "Micron, 메모리 반등 주도 +7.6%… 12/17 실적 앞두고 변동성",
+      "m": "11/27 종가 646.95달러(+7.60%, 장중 607.27~654.44). 11월 약 -27%. SanDisk +15.96%(85.36달러), SK하이닉스 한국 +5.41%. 메모리 가격 최대 60% 인상설과 과매도 인식이 반등 배경이나 DRAM 수요 둔화·공급과잉 우려는 잔존. BNP Paribas Exane의 Neutral 하향(목표가 $775)은 11/24 이슈. 실적 발표 12/17 예정.",
+      "url": "https://financefeeds.com/micron-mu-stock-646-saturday-week-ahead-up-7-6-percent-results-17-december-bull-775-bear-601/"
     },
     {
       "t": "AVGO",
-      "h": "Broadcom, 장중 52주 신저가(약 278) 후 보합권 회복… 12/9 실적 앞두고 변동성",
-      "m": "11/25 종가 미확인(Yahoo 등락률 -0.30% 환산 약 300.2달러; JKN·Yahoo CA의 287.2달러는 장중 값으로 제외). 장중 저점 약 278달러(-7.7%)로 52주 신저가 경신. 11/24 종가 301.08달러(-3.98%) 확정(Investing). Redburn은 11/13 Buy→Neutral·목표가 $595→$398로 하향. 커스텀 실리콘 수요 가시성·고객 집중 우려와 실적(12/9) 전 헤지 수요가 변동성 요인.",
-      "url": "https://www.marketbeat.com/instant-alerts/price-broadcom-nasdaq-avgo-sets-new-52-week-low-should-you-sell-2026-11-25/"
+      "h": "Broadcom, 반도체 반등 속 +3.82%… Google TPU 발주 축소설이 핵심 변수",
+      "m": "11/27 종가 312.34달러(+3.82%, 거래량 1,709만주). 11/20 Kuo 보고서(Google TPU 8i 발주 약 20% 감축, MediaTek 확대)로 하루 -11~12%(시총 약 $1,910억 증발)했으며 양사는 미확인. 11/25 장중 278.00으로 52주 저점. 회사 고유 신규 공시는 확인되지 않음.",
+      "url": "https://journalarta.com/en/2026/11/28/broadcom-stock-closes-at-312-34-as-anthropic-rallies-yet-weekly-loss-nears-10/"
     },
     {
       "t": "AMZN",
-      "h": "Amazon, AWS 연말 사용량 둔화 경고(Bernstein)·임원 매도·AI 투자 부담에 -3.1%",
-      "m": "11/25 종가 244.43달러(-3.12%; Investing 마감가·Marketalleys 일치). 장중 235.96달러까지 하락. Bernstein: AWS 포함 사용량 기반 클라우드 플랫폼의 웹 활동이 3분기 대비 약 16% 낮음. 최근 12개월 캡엑스 $2,152억, 후행 FCF -$424억(GuruFocus). Jassy CEO·Olsavsky CFO·Garman AWS CEO 등 6인이 10b5-1 계획에 따라 약 $1,660만 매각(11/24 Form 4). Meta Muse 접근 복원 협상 보도(Fortune)도 병행. 11/24 종가 252.29달러 확정.",
-      "url": "https://moneycheck.com/amazon-amzn-stock-drops-5-as-aws-holiday-slowdown-warning-meets-ai-selloff"
+      "h": "Amazon, 블랙프라이데이 수요 기대에 +3.96%… 독일 11개 물류센터 파업·글로벌 시위",
+      "m": "11/27 종가 약 254.1달러(+3.96%, 11/25 종가 244.43 기준 환산; 종가 직접 확인은 미흡). Dow 상승 1위. Verdi가 독일 11개 사이트 파업을 요구했으나 Amazon은 대다수 직원이 정상 근무한다고 밝힘. 20개국 이상에서 11/27~11/30 'Make Amazon Pay' 파업·시위. Meta Muse 접근 복원 협상은 진행 중.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-midday-nov-27-tech-stocks-recover-and-amazon-posts-black-friday-gains/"
     },
     {
       "t": "SPCX",
-      "h": "SpaceX, 장중 -9.4% 후 +1.3% 마감… 5년 CDS 사상 최고, FCC 궤도 데이터센터 위성 100만기 승인",
-      "m": "11/25 종가 127.44달러(+1.30%; Fool). 장중 저점 약 114달러. 5년 CDS는 S&P Global Market Intelligence 기준 사상 최고(Reuters). FCC가 궤도 AI 데이터센터용 위성 최대 100만기 배치를 승인. Gary Black: Tesla 인수 시 25% 프리미엄 지급·주식수 52% 증가 가능성 지적. 초당적 상원 법안이 비경쟁 계약 제한을 겨냥. 12/8 락업 해제 예정. 11/24 종가 125.81달러(-5.65%) 확정(Yahoo).",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/25/stock-market-today-nov-25-spacex-gets-historic-fcc-approval-for-1-million-satellites-is-this-its-next-growth-engine/"
+      "h": "SpaceX, +4.83% 마감… Musk, 미국 아동에게 연 1주 추가 기부 공언(주주 희석 논란)",
+      "m": "11/27 종가 133.59달러(+4.83%, 시총 약 1.76조달러). SpaceX는 11/25 활성 Trump Account마다 신주 1주를 12월 기부, Musk가 동수 매칭(Musk 지분은 락업 종료 후 2027.6 이행). Musk는 11/26 매년 추가 1주 기부를 X에 공언. 신주 발행 몫은 기존 주주 희석(Fortune). 5년 CDS는 11/25 사상 최고.",
+      "url": "https://fortune.com/2026/11/28/elon-musk-spacex-shares-trump-accounts-dilution/"
     },
     {
       "t": "AAPL",
-      "h": "Apple, AI 매도 속 3거래일 연속 상승… 메모리 원가·Siri 합의금이 변수",
-      "m": "11/25 종가 355.58달러(+0.43%; JournalArta·Fool 일치, StockAnalysis 354.25는 장중). FY26 FCF $1,360억(+38%)으로 AI 인프라 투자 부담이 큰 동종 대비 방어적. 12월 분기 매출총이익률 가이던스 45~46%로 메모리 가격 급등 영향(단일 출처). Siri AI 광고 관련 집단소송 합의 $2.5억(최소 $61/대, 청구 12/21까지, 법원 심리 2027.2/24). 삼성전자와 4~5년 DRAM 장기공급 계약 협상 진행(매일경제 11/17). 11/24 종가 354.07달러 확정.",
-      "url": "https://www.fool.com/investing/2026/11/25/tech-stock-sell-off-here-s-why-apple-has-been-immune/"
+      "h": "Apple, 고유 뉴스 없음… 반등장에서 +0.83%",
+      "m": "11/27 종가 358.54달러(+0.83%, 전일 355.58). 시총 약 5.21조달러. 11/13 종가 기준 사상 최고(356.27)를 상회. 회사 고유 신규 이슈는 확인되지 않았고, 11/27~11/30 블랙프라이데이 행사(기프트카드 최대 $300)가 진행 중.",
+      "url": "https://stockinvest.us/stock/AAPL"
     }
   ]
 }
