@@ -1,59 +1,59 @@
 {
-  "date": "2026-11-27",
+  "date": "2026-11-30",
   "items": [
     {
       "t": "NVDA",
-      "h": "Nvidia, 반등장에서 +0.8%에 그쳐… 상하이 Blackwell 반입 보도·S&P CreditWatch Negative 부담 지속",
-      "m": "11/27 종가 150.49달러(+0.80%, 장중 145.39~151.98). 11월 약 -26%. Bloomberg가 상하이 내 Blackwell 칩 관련 보도를 내 중국 리스크가 부각됨(상세 미확인). 이사회는 11/22 만장일치로 Huang CEO 복귀를 결정했고 독립 조사는 지속, 신임 준법감시책임자 임명. S&P는 11/25 AA CreditWatch Negative 지정(90일 내 1노치 하향 가능), Moody's는 11/18 전망 positive→stable 조정. Huang은 12월 하원 비공개 면담 예정.",
-      "url": "https://www.fool.com/investing/2026/11/28/nvidia-is-headed-for-its-worst-month-since-april-2022-history-says-what-the-stock-usually-did-next/"
+      "h": "Nvidia, +1.37%로 11월 마감(월간 -25.5%)… Huang 의회 청문 주간·Morgan Stanley는 톱픽을 Broadcom으로 교체",
+      "m": "11/30 종가 152.55달러(+1.37%; Nasdaq 데이터·Investing·MarketScreener 일치, Yahoo 이력의 151.12는 부분 거래 스냅샷으로 제외). 11월 -25.5%로 2022.4월 이후 최악, 10개 AI 하드웨어주 평균(+3.9%) 대비 부진. Morgan Stanley는 반도체 톱픽을 Nvidia에서 Broadcom으로 교체. 첫 GTC DC 개막, Huang CEO는 화요일 의원 비공개 면담·목요일 상원 은행위 공개 청문 예정. 안전장치 확대 발표(상세 일부 미확인)와 이스라엘 AI 인프라 구축 발표가 병행. S&P AA CreditWatch Negative(11/25) 유지.",
+      "url": "https://www.techi.com/nvidia-ends-november-worst-month-ai-hardware-stocks-close-rally/"
     },
     {
       "t": "ORCL",
-      "h": "Oracle, +3.13% 반등했으나 CDS는 기록 영역… 11/30 회계 2분기 종료, 증자 매입자 -7.6%",
-      "m": "11/27 종가 107.13달러(+3.13%, 11/25 저점 99.34 대비 +7.8%). 11월 -18%. 11월 증자($116) 매입자는 마감 기준 -7.6%, 신규 채권 쿠폰 7.00~8.65%(Treasury 대비 약 +230~330bp). 5년 CDS는 11/25 사상 최고(S&P Global MI 356bp 기준, IFR/WSJ 인용 매체는 377bp로 출처 간 상이). Burry가 Groundbreaker 분석(CDS가 2008년 초 Bear Stearns보다 높다)을 공유. 회사는 11/20 OpenAI 계약 자금 조달 완료를 공시.",
-      "url": "https://www.techi.com/oracle-november-stock-bond-sale-buyers-down-notes-8-65-percent/"
+      "h": "Oracle, +3.09% 반등… 회계 2분기 11/30 종료(실적일 미정)·고유 재료 없음",
+      "m": "11/30 종가 110.44달러(+3.09%; JournalArta·GuruFocus 일치, JKN 110.43). 11월 -15.5%(10/30 종가 130.67), 52주 저점 99.34(11/25) 대비 +11.2%, YTD -44%. 새로운 회사 공시는 확인되지 않음. 5년 CDS는 11/25 사상 최고(356bp, 일부 매체 377bp로 상이)이며 11/30 신규 수치는 미확인. 11월 증자가($116) 대비 -4.8%.",
+      "url": "https://journalarta.com/en/2026/12/01/oracle-stock-faces-a-test-at-128-38-after-closing-at-110-44/"
     },
     {
       "t": "META",
-      "h": "Meta, +3.13% 마감… Muse 쇼핑 에이전트 Walmart 연동·Amazon 협상 지속",
-      "m": "11/27 종가 628.96달러(+3.13%). Muse가 Walmart 블랙프라이데이 딜 쇼핑 가능, Amazon은 9월 차단 이후 복원 협상 중이나 검색결과·광고 처리 쟁점으로 합의 미확정. Muse 이용자 1,000만 명 이상(미국·캐나다), 거래 수수료 수익화는 시간이 필요하다는 경영진 언급. Morgan Stanley·MUFG가 Meta 데이터센터 관련 CoreWeave GPU 담보 $45억 대출을 주선 중이라는 보도(11/25, 단일 출처).",
-      "url": "https://cbonds.com/news/4195175/"
+      "h": "Meta, 고유 뉴스 없음… +0.72%로 AI 반등 속 상대적 부진",
+      "m": "11/30 종가 633.47달러(+0.72%). 확인되는 회사 고유 신규 이슈 없음(Alphabet +7.35%, Microsoft -1.15%와 대비). Amazon과의 Muse 접근 복원 협상 및 CoreWeave GPU 담보대출 $45억 주선(MS·MUFG) 보도는 이전 일자 이슈로 유효.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/"
     },
     {
       "t": "GOOGL",
-      "h": "Alphabet, +0.68% 소폭 반등… 말레이시아 YouTube 소송·Broadcom TPU 발주 축소설(미확인) 부담",
-      "m": "11/27 종가 274.96달러(+0.68%, 거래량 약 2,260만주로 20일 평균 대비 저조). 11/25 장중 52주 신저가 262.73. 말레이시아 통신멀티미디어위가 YouTube 유해콘텐츠 관련 소송 2건(합산 6억 링깃, 약 $1.46억) 제기. Ming-Chi Kuo는 2027년 TPU 8i 물량을 약 20%(약 100만 개) 줄이고 MediaTek 칩을 늘린다고 주장(11/20 보도, 양사 미확인). 5년 CDS는 11/25 사상 최고.",
-      "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/malaysia-s-youtube-suit-lands-as-alphabet-s-ai-capex-calculus-takes-centre-stage/70562954"
+      "h": "Alphabet, +7.35% 급등(295.16달러)… 거래량 평균의 2배, 회사 뉴스는 확인 안 됨",
+      "m": "11/30 종가 295.16달러(+7.35%, 11/25 저점 262.73 대비 +12.3%, 거래량 약 6,880만주로 3개월 평균 +109%). GuruFocus·MarketAlleys 모두 검증된 회사 뉴스 없음으로 분류. JournalArta는 Musk의 Google·SpaceX 컴퓨팅 관련 발언을 촉매로 거론(단일 출처). Morgan Stanley 전략팀이 Broadcom과 함께 Alphabet 비중 확대를 제안. 5년 CDS는 11/25 사상 최고.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/"
     },
     {
       "t": "MU",
-      "h": "Micron, 메모리 반등 주도 +7.6%… 12/17 실적 앞두고 변동성",
-      "m": "11/27 종가 646.95달러(+7.60%, 장중 607.27~654.44). 11월 약 -27%. SanDisk +15.96%(85.36달러), SK하이닉스 한국 +5.41%. 메모리 가격 최대 60% 인상설과 과매도 인식이 반등 배경이나 DRAM 수요 둔화·공급과잉 우려는 잔존. BNP Paribas Exane의 Neutral 하향(목표가 $775)은 11/24 이슈. 실적 발표 12/17 예정.",
-      "url": "https://financefeeds.com/micron-mu-stock-646-saturday-week-ahead-up-7-6-percent-results-17-december-bull-775-bear-601/"
+      "h": "Micron, +6.73% 690.46달러… Citi 'NAND 수요 둔화 없음'·KB증권 'AI가 내년 DRAM 웨이퍼 1/3 흡수'",
+      "m": "11/30 종가 690.46달러(+6.73%, 장중 669.84~703.50; Google Finance, 등락률 환산 일치). 11/27(+7.6%)에 이어 2거래일 연속 반등. Citigroup은 NAND 수요 둔화 징후가 없다고 평가. KB증권은 AI가 내년 DRAM 웨이퍼 캐파의 거의 1/3을 흡수할 것으로 추정. SK하이닉스 한국 +11%, KOSPI +6%대. 실적 12/17 예정.",
+      "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-moved-on-monday/"
     },
     {
       "t": "AVGO",
-      "h": "Broadcom, 반도체 반등 속 +3.82%… Google TPU 발주 축소설이 핵심 변수",
-      "m": "11/27 종가 312.34달러(+3.82%, 거래량 1,709만주). 11/20 Kuo 보고서(Google TPU 8i 발주 약 20% 감축, MediaTek 확대)로 하루 -11~12%(시총 약 $1,910억 증발)했으며 양사는 미확인. 11/25 장중 278.00으로 52주 저점. 회사 고유 신규 공시는 확인되지 않음.",
-      "url": "https://journalarta.com/en/2026/11/28/broadcom-stock-closes-at-312-34-as-anthropic-rallies-yet-weekly-loss-nears-10/"
+      "h": "Broadcom, +3.83% 324.30달러… Morgan Stanley 톱픽 지정·BofA Buy 재확인",
+      "m": "11/30 종가 324.30달러(+3.83%). Morgan Stanley의 Joseph Moore가 Broadcom을 반도체 톱픽으로 지정(Nvidia 대체), Bank of America의 Vivek Arya는 Buy 유지. Broadcom은 11월 약 -30%(Fool 표현)로 낙폭이 컸고 Google TPU 발주 축소설(Kuo, 11/20)은 미확인. 4분기 실적 앞두고 공매도 잔고 증가 보도.",
+      "url": "https://www.fool.com/investing/2026/11/30/why-broadcom-stock-popped-today/"
     },
     {
       "t": "AMZN",
-      "h": "Amazon, 블랙프라이데이 수요 기대에 +3.96%… 독일 11개 물류센터 파업·글로벌 시위",
-      "m": "11/27 종가 약 254.1달러(+3.96%, 11/25 종가 244.43 기준 환산; 종가 직접 확인은 미흡). Dow 상승 1위. Verdi가 독일 11개 사이트 파업을 요구했으나 Amazon은 대다수 직원이 정상 근무한다고 밝힘. 20개국 이상에서 11/27~11/30 'Make Amazon Pay' 파업·시위. Meta Muse 접근 복원 협상은 진행 중.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-midday-nov-27-tech-stocks-recover-and-amazon-posts-black-friday-gains/"
+      "h": "Amazon, +1.82% 258.74달러… 사이버먼데이 온라인 지출 기록 전망·글로벌 파업 지속",
+      "m": "11/30 종가 258.74달러(+1.82%). 11/27 종가는 254.12달러로 확정(+4.62달러 기준). 11월 +5.7%로 7대 빅테크 중 상대 강세. 사이버먼데이 일일 온라인 지출이 기록을 경신할 수 있다는 전망. 'Make Amazon Pay' 파업·시위는 11/30까지 20개국 이상에서 진행, 독일 Verdi는 11개 사이트 파업을 요구했고 회사는 정상 운영을 주장.",
+      "url": "https://journalarta.com/en/2026/12/01/amazon-stock-holds-above-50-day-average-after-closing-at-258-74/"
     },
     {
       "t": "SPCX",
-      "h": "SpaceX, +4.83% 마감… Musk, 미국 아동에게 연 1주 추가 기부 공언(주주 희석 논란)",
-      "m": "11/27 종가 133.59달러(+4.83%, 시총 약 1.76조달러). SpaceX는 11/25 활성 Trump Account마다 신주 1주를 12월 기부, Musk가 동수 매칭(Musk 지분은 락업 종료 후 2027.6 이행). Musk는 11/26 매년 추가 1주 기부를 X에 공언. 신주 발행 몫은 기존 주주 희석(Fortune). 5년 CDS는 11/25 사상 최고.",
-      "url": "https://fortune.com/2026/11/28/elon-musk-spacex-shares-trump-accounts-dilution/"
+      "h": "SpaceX, +3.24% 137.92달러… WSJ '연말까지 Tesla와 전량 주식 합병 합의 가능'",
+      "m": "11/30 종가 137.92달러(+3.24%, 시총 약 1.8조달러). WSJ(11/29): Tesla–SpaceX 전량 주식 합병이 연내 또는 직후 합의될 수 있으며 양사 독립 특별위원회가 교환비율을 협의 중(일정 지연 가능). Tesla 종가 413.73달러(+3.43%), 11/27 종가 400.00 기준 20% 프리미엄 시 약 $480. 교환비율·지배구조 미정. 5년 CDS는 11/25 사상 최고(2.96%).",
+      "url": "https://fourweekmba.com/ai-tesla-rose-3-4-after-the-merger-report-ratio-holds-at-3-00/"
     },
     {
       "t": "AAPL",
-      "h": "Apple, 고유 뉴스 없음… 반등장에서 +0.83%",
-      "m": "11/27 종가 358.54달러(+0.83%, 전일 355.58). 시총 약 5.21조달러. 11/13 종가 기준 사상 최고(356.27)를 상회. 회사 고유 신규 이슈는 확인되지 않았고, 11/27~11/30 블랙프라이데이 행사(기프트카드 최대 $300)가 진행 중.",
-      "url": "https://stockinvest.us/stock/AAPL"
+      "h": "Apple, 고유 뉴스 없음… 반등장에서 -1.3%",
+      "m": "11/30 종가 354.00달러(-1.3%, 전일 358.54 대비 -4.54달러). 회사 고유 신규 이슈 미확인. AI·반도체 반등 속 방어주 성격의 자금이 이탈한 것으로 해석(추정). 블랙프라이데이~사이버먼데이 행사(기프트카드 최대 $300) 진행 중.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
     }
   ]
 }
