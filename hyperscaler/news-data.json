@@ -1,59 +1,59 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": [
     {
       "t": "NVDA",
-      "h": "Nvidia, +1.37%로 11월 마감(월간 -25.5%)… Huang 의회 청문 주간·Morgan Stanley는 톱픽을 Broadcom으로 교체",
-      "m": "11/30 종가 152.55달러(+1.37%; Nasdaq 데이터·Investing·MarketScreener 일치, Yahoo 이력의 151.12는 부분 거래 스냅샷으로 제외). 11월 -25.5%로 2022.4월 이후 최악, 10개 AI 하드웨어주 평균(+3.9%) 대비 부진. Morgan Stanley는 반도체 톱픽을 Nvidia에서 Broadcom으로 교체. 첫 GTC DC 개막, Huang CEO는 화요일 의원 비공개 면담·목요일 상원 은행위 공개 청문 예정. 안전장치 확대 발표(상세 일부 미확인)와 이스라엘 AI 인프라 구축 발표가 병행. S&P AA CreditWatch Negative(11/25) 유지.",
-      "url": "https://www.techi.com/nvidia-ends-november-worst-month-ai-hardware-stocks-close-rally/"
+      "h": "Nvidia, +2.70% 156.67달러 마감… Huang 하원 비공개 선서 면담 진행·SpaceX와 궤도 데이터센터용 'Kyber Galaxy' 발표",
+      "m": "12/1 종가 156.67달러(+2.70%; Yahoo·CNBC 일치, 장중 155.57~159.98). Huang CEO는 12/1 하원의원 대상 비공개 면담(선서)에서 Alice Huang(무관)이 중국 정보요원이라고 믿지 않는다고 진술, 중국 향 칩 우회 의혹(Megaspeed) 관련 질의를 받음. 12/3(목) 상원 은행위 공개 청문 예정. 12/1 SpaceX와 설계한 궤도 데이터센터용 AI 인프라 'Kyber Galaxy' 발표. 52주 고점(243.37) 대비 약 -36%. S&P AA CreditWatch Negative(11/25) 유지.",
+      "url": "https://www.fool.com/investing/2026/12/01/jensen-huang-just-met-with-lawmakers-behind-closed-doors-should-you-buy-nvidia-stock-before-dec-3/"
     },
     {
       "t": "ORCL",
-      "h": "Oracle, +3.09% 반등… 회계 2분기 11/30 종료(실적일 미정)·고유 재료 없음",
-      "m": "11/30 종가 110.44달러(+3.09%; JournalArta·GuruFocus 일치, JKN 110.43). 11월 -15.5%(10/30 종가 130.67), 52주 저점 99.34(11/25) 대비 +11.2%, YTD -44%. 새로운 회사 공시는 확인되지 않음. 5년 CDS는 11/25 사상 최고(356bp, 일부 매체 377bp로 상이)이며 11/30 신규 수치는 미확인. 11월 증자가($116) 대비 -4.8%.",
-      "url": "https://journalarta.com/en/2026/12/01/oracle-stock-faces-a-test-at-128-38-after-closing-at-110-44/"
+      "h": "Oracle, 종가 미확인(약 109.2, 장중 -1.1~-1.3%)… Ellison 보유주 4.13억주 담보제공 부각·실적일 미정",
+      "m": "전일 종가 110.44달러 대비 장 초반 고점 112.39 후 하락 전환(장중 저점 107.80). 12/1 종가는 확인하지 못함(Fool 표기 -1.10~-1.17%, MarketBeat 109.05 부근은 장중). 프록시(9/21 기준)상 Ellison이 개인 차입 담보로 4.13억주(지분의 약 35.7%, 약 $450억)를 제공했고 전년 3.46억주 대비 증가. 11/20 OpenAI 계약 관련 자금조달 완료를 밝혔고 11월 초 약 $200억(보통주·메자닌 혼합) 조달. 회계 2분기(11/30 종료) 실적일은 미공시(제3자 추정 12/9~14).",
+      "url": "https://fourweekmba.com/ai-ellisons-pledged-oracle-shares-rise-19-to-413m-worth-46b/"
     },
     {
       "t": "META",
-      "h": "Meta, 고유 뉴스 없음… +0.72%로 AI 반등 속 상대적 부진",
-      "m": "11/30 종가 633.47달러(+0.72%). 확인되는 회사 고유 신규 이슈 없음(Alphabet +7.35%, Microsoft -1.15%와 대비). Amazon과의 Muse 접근 복원 협상 및 CoreWeave GPU 담보대출 $45억 주선(MS·MUFG) 보도는 이전 일자 이슈로 유효.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/"
+      "h": "Meta, Scotiabank 'Sector Outperform' 상향(목표가 $750)… Muse가 블랙프라이데이 AI 에이전트 주문의 52% 처리",
+      "m": "12/1 종가 647.97달러(+2.29%; JournalArta 단일 출처, 장중 다른 소스 646.55~651). Scotiabank이 Sector Perform→Outperform 상향, 목표가 $650→$750(상향 보도일은 11/30·12/1로 소스 간 상이). Citizens JMP는 Market Outperform·목표가 $885 재확인, 데이터센터 자산 기반으로 2029년 FCF 흑자 전환 시 추가 조달 불필요 전망. 개인 에이전트 Muse가 블랙프라이데이 AI 에이전트 주문의 52% 처리(Parameter 인용), Evercore 설문 49%가 가격비교에 활용. Muse 영국 출시. 4거래일 연속 상승.",
+      "url": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-stock-jumps-23-following-analyst-upgrade-2026-12-01/"
     },
     {
       "t": "GOOGL",
-      "h": "Alphabet, +7.35% 급등(295.16달러)… 거래량 평균의 2배, 회사 뉴스는 확인 안 됨",
-      "m": "11/30 종가 295.16달러(+7.35%, 11/25 저점 262.73 대비 +12.3%, 거래량 약 6,880만주로 3개월 평균 +109%). GuruFocus·MarketAlleys 모두 검증된 회사 뉴스 없음으로 분류. JournalArta는 Musk의 Google·SpaceX 컴퓨팅 관련 발언을 촉매로 거론(단일 출처). Morgan Stanley 전략팀이 Broadcom과 함께 Alphabet 비중 확대를 제안. 5년 CDS는 11/25 사상 최고.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/"
+      "h": "Alphabet, +1.63% 299.98달러… 5년 CDS 사상 최고(약 95bp, Barclays)·2027 EPS 추정치 하향",
+      "m": "12/1 종가 299.98달러(+1.63%; JournalArta·MarketAlleys 일치, 확인된 회사 뉴스 없음). 5거래일 +11% 상승. Barclays 집계 5년 CDS가 약 95bp로 사상 최고, 월가 2027 EPS 컨센서스는 10월 고점 대비 크게 하향된 $14.84. 10/28 실적 후 2027 capex 대폭 확대 언급으로 -10% 하락했던 이력. Broadcom의 Google 맞춤형 칩 신규 수주 가능성 언급(GF Securities)은 Alphabet capex 확대 신호로도 해석 가능.",
+      "url": "https://www.fool.com/investing/2026/12/01/is-google-s-rally-getting-ahead-of-reality/"
     },
     {
       "t": "MU",
-      "h": "Micron, +6.73% 690.46달러… Citi 'NAND 수요 둔화 없음'·KB증권 'AI가 내년 DRAM 웨이퍼 1/3 흡수'",
-      "m": "11/30 종가 690.46달러(+6.73%, 장중 669.84~703.50; Google Finance, 등락률 환산 일치). 11/27(+7.6%)에 이어 2거래일 연속 반등. Citigroup은 NAND 수요 둔화 징후가 없다고 평가. KB증권은 AI가 내년 DRAM 웨이퍼 캐파의 거의 1/3을 흡수할 것으로 추정. SK하이닉스 한국 +11%, KOSPI +6%대. 실적 12/17 예정.",
-      "url": "https://www.fool.com/investing/2026/11/30/why-micron-stock-moved-on-monday/"
+      "h": "Micron, +5.96% 731.58달러… UBS 컨퍼런스서 'AI 메모리 수요·장기 계약 확대' 언급, 12/9 자사주 매입 재개",
+      "m": "12/1 종가 731.58달러(+5.96%; MarketBeat 종가 표기, 장중 고점 738.30). Mehrotra CEO는 UBS 컨퍼런스에서 AI 수요·공급 타이트·고객 장기계약 확대를 언급하면서 자본집약도 상승과 중국 업체 경쟁도 주시 중이라고 밝힘. 한국 11월 반도체 수출 $629.8억(+264.9%)이 업종 반등 촉매. CHIPS 관련 제한 해제로 최대 $351.6억 자사주 매입이 12/9부터 가능. 반면 TrendForce는 메모리 계약가가 2028년 1분기부터 하락할 수 있다고 경고, YMTC의 NAND 점유율 16%(Micron 13%). 실적 12/17.",
+      "url": "https://ca.investing.com/news/stock-market-news/micron-at-ubs-tech-conference-ai-demand-boosts-visibility-93CH-4988522"
     },
     {
       "t": "AVGO",
-      "h": "Broadcom, +3.83% 324.30달러… Morgan Stanley 톱픽 지정·BofA Buy 재확인",
-      "m": "11/30 종가 324.30달러(+3.83%). Morgan Stanley의 Joseph Moore가 Broadcom을 반도체 톱픽으로 지정(Nvidia 대체), Bank of America의 Vivek Arya는 Buy 유지. Broadcom은 11월 약 -30%(Fool 표현)로 낙폭이 컸고 Google TPU 발주 축소설(Kuo, 11/20)은 미확인. 4분기 실적 앞두고 공매도 잔고 증가 보도.",
-      "url": "https://www.fool.com/investing/2026/11/30/why-broadcom-stock-popped-today/"
+      "h": "Broadcom, +6.56% 345.57달러(단일 출처)… GF Securities 'Google 신규 칩 수주 가능성'·Morgan Stanley 톱픽(목표가 $505)",
+      "m": "12/1 종가 345.57달러(+6.56%; JournalArta 단일 출처, 장중 Fool 기준 +5.7~6.3%), 11/9 이후 최대 일간 상승. GF Securities의 Jeff Pu가 Google向 신규 칩 수주와 장기 파트너십 가능성을 제시하며 Buy·목표가 $467 유지. 전일 Morgan Stanley가 반도체 톱픽을 Nvidia에서 Broadcom으로 교체(목표가 $505). 고점 대비 약 -29~-35%. 4분기 실적 12/9.",
+      "url": "https://www.fool.com/investing/2026/12/01/why-broadcom-stock-rallied-today/"
     },
     {
       "t": "AMZN",
-      "h": "Amazon, +1.82% 258.74달러… 사이버먼데이 온라인 지출 기록 전망·글로벌 파업 지속",
-      "m": "11/30 종가 258.74달러(+1.82%). 11/27 종가는 254.12달러로 확정(+4.62달러 기준). 11월 +5.7%로 7대 빅테크 중 상대 강세. 사이버먼데이 일일 온라인 지출이 기록을 경신할 수 있다는 전망. 'Make Amazon Pay' 파업·시위는 11/30까지 20개국 이상에서 진행, 독일 Verdi는 11개 사이트 파업을 요구했고 회사는 정상 운영을 주장.",
-      "url": "https://journalarta.com/en/2026/12/01/amazon-stock-holds-above-50-day-average-after-closing-at-258-74/"
+      "h": "Amazon, $130억 전환사채(2030.1.15 만기) 발행 추진… 닷컴 이후 첫 전환사채, FCF 12개월 -$424억",
+      "m": "종가 미확정(약 262.6, +1.5%; MarketAlleys 단일 출처, 장 초반 -1%대 하락 후 re:Invent 기조연설 중 반등). 전환사채 $130억(+옵션 $20억), 쿠폰 0.25~0.75%·전환 프리미엄 27.5~32.5% 제시, 발행 조건 미확정(보도 시점 기준 미결정). 최근 12개월 FCF -$424억, 올해 capex 약 $2,200억, 올해 장기채 발행 약 $1,150억(GuruFocus). 회사는 '운영현금흐름과 일반 무보증채를 보완하는 효율적 자본'이라고 설명. AWS re:Invent에서 신규 모델·자체 칩 공개.",
+      "url": "https://stockanalysis.com/news/amazon-13b-convertible-notes-offering/"
     },
     {
       "t": "SPCX",
-      "h": "SpaceX, +3.24% 137.92달러… WSJ '연말까지 Tesla와 전량 주식 합병 합의 가능'",
-      "m": "11/30 종가 137.92달러(+3.24%, 시총 약 1.8조달러). WSJ(11/29): Tesla–SpaceX 전량 주식 합병이 연내 또는 직후 합의될 수 있으며 양사 독립 특별위원회가 교환비율을 협의 중(일정 지연 가능). Tesla 종가 413.73달러(+3.43%), 11/27 종가 400.00 기준 20% 프리미엄 시 약 $480. 교환비율·지배구조 미정. 5년 CDS는 11/25 사상 최고(2.96%).",
-      "url": "https://fourweekmba.com/ai-tesla-rose-3-4-after-the-merger-report-ratio-holds-at-3-00/"
+      "h": "SpaceX, -0.30% 137.50달러(단일 출처)… Tesla 합병 협상 지속, Bloom Energy 연료전지 텍사스 AI 데이터센터 보도",
+      "m": "12/1 종가 137.50달러(-0.42달러, -0.30%; JournalArta 단일 출처, Yahoo 전일종가 137.92·장중 137.20~140.41). Tesla는 +2.59%(단일 출처). WSJ 보도대로 전량 주식 합병 협상이 진행 중이나 교환비율·프리미엄 미정(양사 독립 특별위원회). 텍사스 AI 데이터센터에 Bloom Energy 연료전지를 쓰려는 허가 서류 보도(계약 미체결, Bloom 2일간 +35%). Nvidia와 궤도 데이터센터용 'Kyber Galaxy' 설계 발표. 5년 CDS는 11/25 사상 최고(2.96%).",
+      "url": "https://journalarta.com/en/2026/12/02/spacex-closes-at-137-50-as-tesla-merger-talks-remain-in-focus/"
     },
     {
       "t": "AAPL",
-      "h": "Apple, 고유 뉴스 없음… 반등장에서 -1.3%",
-      "m": "11/30 종가 354.00달러(-1.3%, 전일 358.54 대비 -4.54달러). 회사 고유 신규 이슈 미확인. AI·반도체 반등 속 방어주 성격의 자금이 이탈한 것으로 해석(추정). 블랙프라이데이~사이버먼데이 행사(기프트카드 최대 $300) 진행 중.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+      "h": "Apple, 종가 약 351.2(-0.8%, 단일 출처)… 'OpenAI가 영업비밀 최소 481건 탈취' 소장 수정 제출",
+      "m": "11/30 장 마감 후 Apple v. Liu(산호세 연방법원) 수정소장에서 전 디자인 총괄이던 OpenAI 하드웨어 책임자의 영입 과정에서 영업비밀 최소 481건이 유출됐다고 주장('빙산의 일각'). 12/1 장중 -0.7~-1.3%. 종가는 MarketAlleys 351.19(-0.79%) 단일 출처로 미확정. COO Sabih Khan의 $3,880만 주식 매도 보도. 52주 고점 360.83 대비 약 -2.7%.",
+      "url": "https://247wallst.com/investing/2026/12/01/apple-says-openai-took-at-least-481-trade-secrets-and-thats-the-tip-of-the-iceberg/"
     }
   ]
 }
