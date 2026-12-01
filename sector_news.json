@@ -1,71 +1,53 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "items": [
     {
       "cor": "MACRO/RATES",
-      "t": "미 증시 11월 마감… AI 반등에도 S&P500·나스닥 2008년 이후 최악의 11월",
-      "m": "S&P500 7,344.73(+0.65%), 나스닥 24,479.21(+1.45%), 다우 50,823.73(+0.10%), Russell2000 2,756.45(+0.22%). 11월 월간 나스닥 -3.8%, S&P500 -3.1%, 다우 -1.8%(CNBC 기준, 다른 집계와 소폭 상이). 장중 S&P500은 200일선 회복 직전(고가 7,368.68). 금요일 11월 고용보고서와 12/9 Fed 인상 가능성이 다음 변수.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+      "t": "미 증시 12월 첫날 상승… 나스닥 +1.31%, 반도체·AI 반등 지속",
+      "m": "S&P500 7,404.20(+0.81%), 나스닥 24,800.05(+1.31%), 다우 50,935.33(+0.22%), Russell2000 2,766.06(+0.54%). 반도체·AI 인프라주가 주도, 통신서비스 섹터 강세. 금 -0.8%(약 $3,636). 10월 JOLTS 구인건수 773.9만(예상 744만, 2024.5월 이후 최고), 11월 ISM 제조업 11개월 연속 확장.",
+      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
     },
     {
       "cor": "MACRO/RATES",
-      "t": "국채 10년 4.95% 부근 소폭 상승, 달러 강세… Morgan Stanley '연준 긴축 시장 우려보다 적을 것'",
-      "m": "10년물 수익률 4.95% 부근(장중·종가 미확인), 달러지수 +0.4%, 금 -0.8%(약 $3,626). Dallas Fed 지표 부진. Morgan Stanley 전략팀(Wilson)은 연준 긴축이 시장 우려보다 작을 것이라며 경기민감주와 Broadcom·Alphabet 비중 확대 제안. 시장은 12월 이후 추가 인상까지 베팅(CNBC 헤드라인).",
-      "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-11-30"
-    },
-    {
-      "cor": "US BANKS",
-      "t": "United Fidelity Bank(인디애나, 자산 $59억) 11/27 폐쇄… 올해 7번째·2024.4월 이후 최대, First Citizens 인수",
-      "m": "OCC가 11/27(금) 장 마감 후 폐쇄, FDIC 관리인 선임. 총자산 $59억·예금 $54억(9/30 기준). First Citizens가 예금 대부분과 22개 지점 승계, FDIC 예보기금 손실 추정 $18.3억. 다가구(multifamily) 대출 부실이 9월 말 약 $21억으로 급증. 예금자 손실 없음. 대형은행 주가 영향은 제한적(JPM 장중 약 323~324달러, 종가 미확인).",
-      "url": "https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb"
+      "t": "美 10년물 5% 재돌파, 12/9 FOMC 인상 관련 시장 반응… 증권사 다수 '2027년 추가 인상' 전망",
+      "m": "10년물 장중 5.05% 부근(+12~13bp, 종가 미확인; Fool은 4.93%로 표기하나 11/30 종가로 추정), 2년물 4.83~4.84%. JOLTS 호조 후 12/9 50bp 인상 확률 11.1%. Reuters 팩트박스: 15개 증권사 중 10곳이 2027년 추가 인상 전망(BofA·Deutsche·JPM은 1·3월 각 25bp로 4.50~4.75%, HSBC·Wells Fargo·StanChart는 동결, Goldman은 3월 인상·12월 인하, Citi는 75bp 인하). CME 기준 1월 인상 확률 100%. 금요일 11월 고용보고서가 다음 변수.",
+      "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "Anthropic(Claude 개발사) +15.9% 급등한 106.45달러… 첫날 종가(97.17) 상회, 차세대 모델 사전학습 6주 이상 지연 발표",
-      "m": "11/30 종가 106.45달러(11/27 91.88 대비 +14.57달러). Dario Amodei CEO가 차세대 모델 사전학습을 안전성·정렬 보강을 위해 최소 6주 지연한다고 밝힘. MSCI 글로벌 표준지수 편입이 11/30 종가 기준으로 적용(패시브 매수 규모 추정 $270~310억, 단일 출처 추정치). 락업 첫 해제 12/15 예정. 공모가 83달러 대비 +28%.",
-      "url": "https://www.fool.com/investing/2026/11/30/why-anthropic-stock-is-up-today/"
+      "t": "Anthropic(Claude 개발사) +4.05% 110.76달러… 커버리지 개시 Ives 'Outperform'(목표가 $120)·HSBC·CLSA 'Hold'",
+      "m": "12/1 종가 110.76달러(+4.05%; 11/30 종가 106.45, 11/25 장중 저점 73.85 대비 +50%). 커버리지 개시: Wedbush Ives Outperform $120, HSBC Hold $90, CLSA Hold $105('few friends, many frenemies'). MSCI 글로벌 스탠더드 지수 편입이 12/1부터 효력. 공모가 83달러 대비 +33%, 락업 첫 해제 12/15 예정. 3분기까지 누적 매출 $332억(+1,206%).",
+      "url": "https://247wallst.com/investing/2026/12/01/anthropic-gains-3-as-dan-ives-starts-coverage-at-outperform-with-120-target-microsoft-slides-3-alphabet-ticks-up/"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "반도체 반등 확산… 메모리·Broadcom 주도, KOSPI·Nikkei 동반 급등",
-      "m": "Seagate·Western Digital·SK하이닉스 ADR·Micron·Broadcom이 상승을 주도. 도쿄 Nikkei225 +2.32%(60,070.75, 60,000선 회복), 서울 KOSPI +6%대(약 5,221, 정부의 안정기금 확대 발표). 필라델피아 반도체지수 일간 수치는 미확인.",
-      "url": "https://dimsumdaily.hk/japans-benchmark-nikkei-reclaims-60000-mark-on-bargain-hunting-in-chip-and-ai-stocks"
+      "t": "한국 11월 반도체 수출 $629.8억(+264.9%) 사상 최고… 메모리·Nvidia·Broadcom 동반 강세",
+      "m": "한국 11월 전체 수출은 전년 대비 2배 이상 증가. Micron +5.96%, Broadcom +6.56%, Nvidia +2.70% 등 반도체 상승 주도(필라델피아 반도체지수 종가 수치는 미확인). Goldman Sachs는 Samsung Electronics를 Conviction Buy 리스트에 추가, SK하이닉스 Buy 유지. Microsoft는 약 -1.2%로 시장 대비 부진.",
+      "url": "https://www.fool.com/investing/2026/12/01/will-nvidia-s-stock-take-off-before-the-end-of-2026/"
     },
     {
       "cor": "ENERGY",
-      "t": "WTI 11월 -21%, 2020.3월 이후 최대 월간 하락… OPEC+ 2027 쿼터 결정을 6/6로 연기",
-      "m": "1월물 WTI 82.40달러(-0.68달러), Brent 95.66달러(+0.22달러) 정산(단일 출처, 장중 Brent 95.9~96.7). OPEC+는 11/29 회의에서 2027 생산 기준선을 확정하지 못하고 6/6 또는 그 이전으로 연기(이라크가 용량 평가에 이의). 11월 월간 약 -20%. 중동 인프라·유조선 공격 리스크는 지속.",
-      "url": "https://thecircuitry.to/article/brent-settles-at-9566-and-wti-at-8240-after-a-21-november-drop-mx3sbt8z"
+      "t": "국제유가 +4~5% 급등… 중동 해상 선박 공격 재부각",
+      "m": "CNBC 기준 WTI 선물 86.41달러(+4.87%), Brent 선물 94.79달러(+4.81%)(시점 불명, 정산가 미확인). 11월 월간 약 -20% 하락 후 반등. 에너지주 유럽 +2.1%, 광산주 +1.6%.",
+      "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
     },
     {
       "cor": "EU BANKS",
-      "t": "유럽 증시 보합 마감, 은행 -0.27%… 스페인 총선 PP 승리로 장초 스페인 은행 강세",
-      "m": "Stoxx600 643.92(+0.01%), Euro Stoxx50 6,092.09(+0.05%), IBEX35 19,394.10(+0.04%). 은행업종 종가 -0.27%(The Edge 집계). 스페인 총선에서 중도우파 PP가 Vox와 함께 과반(350석 중 186석) 확보하며 은행 세금 인하 기대로 장초 스페인 자산 강세였으나 마감 시 반납.",
-      "url": "https://edgeconsultancykw.com/europe-market-wrap-30-november-2026/"
-    },
-    {
-      "cor": "JP BANKS",
-      "t": "BOJ 우에다 총재 '금리 계속 인상' 발언… JGB 10년 2.69%까지 상승 후 2.64%",
-      "m": "Ueda 총재가 11/30 연설에서 12월 인상 가능성을 시사했다가 이후 '12월 신호는 아니었다'고 해명. 12월 인상 OIS 확률 약 75%(BOJ 12/17~18 회의). JGB 10년 장중 +5bp 2.69% 후 2.64%, 5년 2.085%, 30년 약 3.89%. 3대 메가뱅크 개별 주가는 미확인.",
-      "url": "https://rallies.ai/news/jgb-yields-rise-after-boj-chief-signals-december-rate-hike-075073bc1805ebf7"
+      "t": "유럽 은행주 강세… 유로존 은행 +1.4%, UniCredit +2.72%·Deutsche Bank +2.23%, 11월 유로존 물가 3.7%로 예상 상회 둔화",
+      "m": "Stoxx600 649.03(+0.79%; Reuters 장 마감 직전 648.76 +0.7%), DAX +0.80%, FTSE MIB +1.44%(50,003.21). 유로존 11월 물가상승률 3.7%로 예상보다 크게 둔화했으나 목표(2%)의 약 2배로, 12/17 ECB 25bp 인상 확률 99%(LSEG). Vestas는 BofA 상향으로 +7%.",
+      "url": "https://mlq.ai/news/european-stocks-close-08-higher-as-italys-ftse-mib-tops-50000/"
     },
     {
       "cor": "KP",
-      "t": "KOSPI 약 +6.2% 급등… 정부 증시안정기금 확대 발표, SK하이닉스 +11%",
-      "m": "KOSPI 약 5,221(+6.2%, 시황 단일 출처로 종가 근사). SK하이닉스 +11% 이상. 11/27(+4.34%, 4,915.68)에 이어 연속 반등. 국고채·원화 종가는 미확인.",
-      "url": "https://tedpillows.substack.com/p/crypto-and-finance-market-report-d31"
+      "t": "KOSPI +1.21% 5,284.58 마감(4일 연속 상승)… 11월 수출 2배 이상 증가",
+      "m": "장중 고점 5,393.06에서 상승폭 축소(Yonhap). Samsung Electronics +0.78%(193,200원), SK하이닉스 +1.86%(126만원), 코스닥 -0.66%. 11/30 KOSPI 종가는 5,221.17(+6%)로 확정. 국고채·원화 종가는 미확인.",
+      "url": "https://mlq.ai/news/kospi-pares-a-3-jump-to-close-up-12-as-the-nikkei-gains-and-hong-kong-slips/"
     },
     {
       "cor": "AUTOS",
-      "t": "Tesla +3.43% 413.73달러… SpaceX 합병 보도에 급등, Toyota 10월 글로벌 판매 -6.3%",
-      "m": "Tesla 합병 보도로 장중 최대 +4%대 후 +3.43% 마감. GM·Ford는 소폭 약세(GM 약 -1.1%, 장중). Toyota 10월 글로벌 판매 -6.3%, 생산 -9.4%. NHTSA는 자동긴급제동 의무 2년 연기 제안.",
-      "url": "https://www.cbtnews.com/cbt-automotive-newscast-november-30-2026"
-    },
-    {
-      "cor": "TELECOM",
-      "t": "통신주 약세… Arete '위성 통신 SpaceX 진입 시 점유율 8% 잠식'·Verizon, Fidium 약 $60억 인수 협의",
-      "m": "Arete는 SpaceX가 미국 이동통신에 진출할 경우 2030년까지 후불 신규가입의 8%를 가져갈 수 있다고 평가, T-Mobile을 최저 레버리지 인수 후보로 거론. Verizon은 광통신 사업자 Fidium(부채 포함 약 $60억) 인수 협의 중(보도). 장중 Verizon 47.13(-0.41), AT&T 23.20, Charter 장중 -4%(종가 미확인). 5G 고정무선이 케이블 가입자를 잠식(2026년 275만~286만 가입 추가).",
-      "url": "https://stocktwits.com/news-articles/markets/equity/telecom-stocks-face-space-x-threat-arete-sees-new-entrant-taking-8-of-us-postpaid-phone-gross-adds-by-2030/cNR4gH4R9Fq"
+      "t": "Toyota 11월 미국 판매 163,307대(-9.8%)… Tesla는 SpaceX 합병 협상 속 +2.6%",
+      "m": "Toyota 11월 미국 판매 -9.8%(영업일 23일로 전년 대비 1일 적음), Camry -10.7%·Corolla -17.2%. Tesla 장중 422달러대(종가 미확인), JournalArta 기준 +2.59%. GM·Ford 12/1 종가는 미확인.",
+      "url": "https://wisevoter.com/world/us/2026/12/01/toyota-november-2026-sales-decline"
     }
   ]
 }
