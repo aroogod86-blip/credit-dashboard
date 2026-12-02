@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
     {
       "t": "NVDA",
-      "h": "Nvidia, +2.70% 156.67달러 마감… Huang 하원 비공개 선서 면담 진행·SpaceX와 궤도 데이터센터용 'Kyber Galaxy' 발표",
-      "m": "12/1 종가 156.67달러(+2.70%; Yahoo·CNBC 일치, 장중 155.57~159.98). Huang CEO는 12/1 하원의원 대상 비공개 면담(선서)에서 Alice Huang(무관)이 중국 정보요원이라고 믿지 않는다고 진술, 중국 향 칩 우회 의혹(Megaspeed) 관련 질의를 받음. 12/3(목) 상원 은행위 공개 청문 예정. 12/1 SpaceX와 설계한 궤도 데이터센터용 AI 인프라 'Kyber Galaxy' 발표. 52주 고점(243.37) 대비 약 -36%. S&P AA CreditWatch Negative(11/25) 유지.",
-      "url": "https://www.fool.com/investing/2026/12/01/jensen-huang-just-met-with-lawmakers-behind-closed-doors-should-you-buy-nvidia-stock-before-dec-3/"
+      "h": "Nvidia, -3.16% 151.72달러 마감… 美 법무부 중국 칩 밀수 수사 '증인' 소환장·Huang 12시간 비공개 증언에 의회 '회피적' 비판",
+      "m": "12/2 종가 151.72달러(Fool·MarketAlleys·MarketBeat 일치, 전일 156.67 대비 -3.16%; JKN 150.82·Zhitong 149.80은 상이하여 제외). Bloomberg: 법무부가 최근 수주간 Nvidia에 중국向 칩 밀수·수출통제 수사 관련 소환장 발부(Nvidia는 대상이 아닌 증인, 회사는 협조). Reuters: Tencent·Alibaba·ByteDance가 2027년 Nvidia 예산 일부를 자국산 칩으로 이전. Huang CEO는 12시간 비공개 의회 증언 후 의회 지도부가 '회피적'이라고 비판, 서면 진술에서는 수출통제·국가안보 법규를 준수했다고 주장. 12/3(목) 상원 은행위 공개 청문 예정. 같은 날 Cerebras는 Nvidia 계약으로 +17%. S&P AA CreditWatch Negative(11/25) 유지.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-marvell-rises-on-record-revenue-and-raised-outlook/"
     },
     {
       "t": "ORCL",
-      "h": "Oracle, 종가 미확인(약 109.2, 장중 -1.1~-1.3%)… Ellison 보유주 4.13억주 담보제공 부각·실적일 미정",
-      "m": "전일 종가 110.44달러 대비 장 초반 고점 112.39 후 하락 전환(장중 저점 107.80). 12/1 종가는 확인하지 못함(Fool 표기 -1.10~-1.17%, MarketBeat 109.05 부근은 장중). 프록시(9/21 기준)상 Ellison이 개인 차입 담보로 4.13억주(지분의 약 35.7%, 약 $450억)를 제공했고 전년 3.46억주 대비 증가. 11/20 OpenAI 계약 관련 자금조달 완료를 밝혔고 11월 초 약 $200억(보통주·메자닌 혼합) 조달. 회계 2분기(11/30 종료) 실적일은 미공시(제3자 추정 12/9~14).",
-      "url": "https://fourweekmba.com/ai-ellisons-pledged-oracle-shares-rise-19-to-413m-worth-46b/"
+      "h": "Oracle, -1.87% 107.19달러… 법원, 사채권자 소송 기각 신청 불허('may borrow more' 문구 허위 소지)·스프레드 3개월 중앙값 +178bp",
+      "m": "12/2 종가 107.19달러(-1.87%; 4:03pm Nasdaq 시세 기준, 전일 종가 109.23 확정(-1.10%). AIStockWire 107.08, The Library -1.46%는 상이). Ohio Carpenters' Pension Plan 등 사채권자 소송에서 법원이 기각 신청을 받아들이지 않음(FourWeekMBA의 Reuters 인용, 2차 출처): 발행 서류에서 추가 차입을 'may' 필요하다고 기재했으나 이미 차입 계획이 있었다면 '중대하게 오도'일 수 있다는 판단. Reuters 분석: Oracle 채권 스프레드는 3개월간 중앙값 +178bp 확대(Alphabet·Amazon·Meta·Microsoft는 중앙값 +15bp). Ellison 4.13억주 담보제공(지분 약 35.7%) 우려, 풋옵션 거래량 급증. 회계 2분기 실적일 미공시(Yahoo 추정 12/14).",
+      "url": "https://fourweekmba.com/ai-oracle-loses-bid-to-dismiss-bondholders-suit-over-ai-debt/"
     },
     {
       "t": "META",
-      "h": "Meta, Scotiabank 'Sector Outperform' 상향(목표가 $750)… Muse가 블랙프라이데이 AI 에이전트 주문의 52% 처리",
-      "m": "12/1 종가 647.97달러(+2.29%; JournalArta 단일 출처, 장중 다른 소스 646.55~651). Scotiabank이 Sector Perform→Outperform 상향, 목표가 $650→$750(상향 보도일은 11/30·12/1로 소스 간 상이). Citizens JMP는 Market Outperform·목표가 $885 재확인, 데이터센터 자산 기반으로 2029년 FCF 흑자 전환 시 추가 조달 불필요 전망. 개인 에이전트 Muse가 블랙프라이데이 AI 에이전트 주문의 52% 처리(Parameter 인용), Evercore 설문 49%가 가격비교에 활용. Muse 영국 출시. 4거래일 연속 상승.",
-      "url": "https://www.marketbeat.com/instant-alerts/price-meta-platforms-nasdaq-meta-stock-jumps-23-following-analyst-upgrade-2026-12-01/"
+      "h": "Meta, -0.26% 646.30달러… Bloomberg '구글 TPU 임차 계약 2건 임박'(Crux AI 375MW·Google Cloud, 각 수백억달러)",
+      "m": "12/2 종가 646.30달러(Yahoo 이력·Futunn -0.26% 일치, 전일 종가 647.97 확정; GuruFocus 646.08은 상이). Bloomberg(12/2): Blackstone·Alphabet이 지원하는 Crux AI로부터 약 375MW(Crux 2027년 TPU 임대 용량 500MW의 약 75%) 5년 임차, 별도로 Google Cloud TPU 용량 계약도 협의 중이며 각 건 수백억달러 규모, 조건 미확정. Crux AI는 기존 $220억 대출을 $290억으로 증액 요청. 임차 약정 확대는 고정 지급의무 증가로 이어질 수 있음(해석, 추정). JPMorgan은 고점 대비 -24%를 매수 기회로 보되 2027 capex를 부담으로 지적. Scotiabank 상향(목표가 $750, 12/1 보도)도 유효.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/meta-nears-ai-chip-deals-194825234.html"
     },
     {
       "t": "GOOGL",
-      "h": "Alphabet, +1.63% 299.98달러… 5년 CDS 사상 최고(약 95bp, Barclays)·2027 EPS 추정치 하향",
-      "m": "12/1 종가 299.98달러(+1.63%; JournalArta·MarketAlleys 일치, 확인된 회사 뉴스 없음). 5거래일 +11% 상승. Barclays 집계 5년 CDS가 약 95bp로 사상 최고, 월가 2027 EPS 컨센서스는 10월 고점 대비 크게 하향된 $14.84. 10/28 실적 후 2027 capex 대폭 확대 언급으로 -10% 하락했던 이력. Broadcom의 Google 맞춤형 칩 신규 수주 가능성 언급(GF Securities)은 Alphabet capex 확대 신호로도 해석 가능.",
-      "url": "https://www.fool.com/investing/2026/12/01/is-google-s-rally-getting-ahead-of-reality/"
+      "h": "Alphabet, -2.78% 291.63달러… Georgia $170억 데이터센터 투자·Meta TPU 임대 협상·Baird 목표가 $383",
+      "m": "12/2 종가 291.63달러(Yahoo 이력 기준·MarketBeat·MarketAlleys 일치, 전일 299.98 대비 -2.78%; Yahoo 시세판 292.47은 상이). Augusta(Georgia) 인근 $170억 규모 신규 데이터센터 캠퍼스 투자 발표. Baird는 TPU 판매 확대를 이유로 목표가를 $380→$383으로 상향. Reuters: Alphabet AI 인프라 총괄 Vahdat는 Oracle·Crux AI에 이어 칩 유통 계약이 더 나올 것으로 기대, Crux 관련 $168억 수주잔고 공시. 12/7 배당락($0.22). 5년 CDS는 11/25 사상 최고(Barclays 집계 약 95bp). 주가 하락 사유로 확인된 회사 악재는 없음.",
+      "url": "https://www.ctol.digital/news/meta-google-tpu-deal-nvidia-crux-ai-infrastructure-economics/"
     },
     {
       "t": "MU",
-      "h": "Micron, +5.96% 731.58달러… UBS 컨퍼런스서 'AI 메모리 수요·장기 계약 확대' 언급, 12/9 자사주 매입 재개",
-      "m": "12/1 종가 731.58달러(+5.96%; MarketBeat 종가 표기, 장중 고점 738.30). Mehrotra CEO는 UBS 컨퍼런스에서 AI 수요·공급 타이트·고객 장기계약 확대를 언급하면서 자본집약도 상승과 중국 업체 경쟁도 주시 중이라고 밝힘. 한국 11월 반도체 수출 $629.8억(+264.9%)이 업종 반등 촉매. CHIPS 관련 제한 해제로 최대 $351.6억 자사주 매입이 12/9부터 가능. 반면 TrendForce는 메모리 계약가가 2028년 1분기부터 하락할 수 있다고 경고, YMTC의 NAND 점유율 16%(Micron 13%). 실적 12/17.",
-      "url": "https://ca.investing.com/news/stock-market-news/micron-at-ubs-tech-conference-ai-demand-boosts-visibility-93CH-4988522"
+      "h": "Micron, -1.65% 719.51달러… DOJ의 Nvidia 소환장에 SanDisk -5%·Micron 장중 -2%, 12/1 CEO '메모리 공급 2027~28 타이트' 발언",
+      "m": "12/2 종가 719.51달러(MarketBeat·StockInvest 일치, 장중 저점 712.93, 전일 731.58 대비 -1.65%). 법무부 Nvidia 소환장 보도로 AI 하드웨어 공급망 동반 약세(SanDisk -5%, Seagate -3%). 12/1 UBS 컨퍼런스에서 Mehrotra CEO는 2027~28년 공급이 2026년보다 타이트하고 고객 공급계약이 2031년 이후까지 확대된다고 언급, 26개 전략고객 계약이 2030년까지 매출의 35% 이상 커버(Zacks). 최대 $351.6억 자사주 매입이 12/9부터 가능. 실적 12/17.",
+      "url": "https://247wallst.com/investing/2026/12/02/sandisk-falls-5-micron-dips-2-as-dojs-nvidia-subpoena-in-china-smuggling-probes-hits-ai-chip-stocks-seagate-slides-3/"
     },
     {
       "t": "AVGO",
-      "h": "Broadcom, +6.56% 345.57달러(단일 출처)… GF Securities 'Google 신규 칩 수주 가능성'·Morgan Stanley 톱픽(목표가 $505)",
-      "m": "12/1 종가 345.57달러(+6.56%; JournalArta 단일 출처, 장중 Fool 기준 +5.7~6.3%), 11/9 이후 최대 일간 상승. GF Securities의 Jeff Pu가 Google向 신규 칩 수주와 장기 파트너십 가능성을 제시하며 Buy·목표가 $467 유지. 전일 Morgan Stanley가 반도체 톱픽을 Nvidia에서 Broadcom으로 교체(목표가 $505). 고점 대비 약 -29~-35%. 4분기 실적 12/9.",
-      "url": "https://www.fool.com/investing/2026/12/01/why-broadcom-stock-rallied-today/"
+      "h": "Broadcom, -0.44% 340.36달러… Mizuho·BofA 목표가 하향($475·$460)하나 BofA는 2028 AI칩·TPU 매출 전망 $2,300억으로 상향",
+      "m": "12/2 종가 340.36달러(Investing.com·Fool 일치, 전일 341.86 대비 -0.44%). 12/1 종가는 341.86(+5.41%)로 확정되어 기존 12/1 파일의 345.57(+6.56%)은 오류. Mizuho(Vijay Rakesh)는 목표가 $530→$475, Outperform 유지. BofA(Vivek Arya)는 목표가 $530→$460, Buy 유지하면서 AI칩·Google TPU 장기 매출 전망을 2028년 $2,300억으로 상향. 12/9 4분기 실적 발표, AI 반도체 매출 가이던스 $217억(+236%)이 기준선.",
+      "url": "https://rallies.ai/news/mizuho-cuts-broadcom-target-price-to-475-from-530-edf6490a778a889d"
     },
     {
       "t": "AMZN",
-      "h": "Amazon, $130억 전환사채(2030.1.15 만기) 발행 추진… 닷컴 이후 첫 전환사채, FCF 12개월 -$424억",
-      "m": "종가 미확정(약 262.6, +1.5%; MarketAlleys 단일 출처, 장 초반 -1%대 하락 후 re:Invent 기조연설 중 반등). 전환사채 $130억(+옵션 $20억), 쿠폰 0.25~0.75%·전환 프리미엄 27.5~32.5% 제시, 발행 조건 미확정(보도 시점 기준 미결정). 최근 12개월 FCF -$424억, 올해 capex 약 $2,200억, 올해 장기채 발행 약 $1,150억(GuruFocus). 회사는 '운영현금흐름과 일반 무보증채를 보완하는 효율적 자본'이라고 설명. AWS re:Invent에서 신규 모델·자체 칩 공개.",
-      "url": "https://stockanalysis.com/news/amazon-13b-convertible-notes-offering/"
+      "h": "Amazon, 262.47달러(보합)… 0.75% 전환사채 $130억(2030.1.15 만기) 발행가격 결정, 전환가 $341.23",
+      "m": "12/2 종가 262.47달러(-0.01, Fool 4:00pm 기준; 12/1 종가 262.48(+1.45%) 확정). 12/1 장 마감 후 $130억 0.75% 전환사채 발행 가격 결정(제시 범위 0.25~0.75% 중 상단), 초기 전환가 약 $341.23(12/1 종가 대비 30% 프리미엄), 추가 인수 옵션 $20억(13일), 납입 12/4 예정, 순수취액 약 $129.6억, 주가 희석 헤지용 캡드콜 비용 약 $13.85억. 12개월 FCF -$424억, 올해 capex 약 $2,200억, 올해 장기채 발행 약 $1,150억. 닷컴 이후 첫 전환사채. AWS re:Invent에서 신규 AI·클라우드 제품 공개, Anthropic(Claude 개발사)과의 AWS 파트너십 연장 발표.",
+      "url": "https://www.rttnews.com/3719657/amazon-prices-13-bln-0-75-convertible-senior-notes.aspx"
     },
     {
       "t": "SPCX",
-      "h": "SpaceX, -0.30% 137.50달러(단일 출처)… Tesla 합병 협상 지속, Bloom Energy 연료전지 텍사스 AI 데이터센터 보도",
-      "m": "12/1 종가 137.50달러(-0.42달러, -0.30%; JournalArta 단일 출처, Yahoo 전일종가 137.92·장중 137.20~140.41). Tesla는 +2.59%(단일 출처). WSJ 보도대로 전량 주식 합병 협상이 진행 중이나 교환비율·프리미엄 미정(양사 독립 특별위원회). 텍사스 AI 데이터센터에 Bloom Energy 연료전지를 쓰려는 허가 서류 보도(계약 미체결, Bloom 2일간 +35%). Nvidia와 궤도 데이터센터용 'Kyber Galaxy' 설계 발표. 5년 CDS는 11/25 사상 최고(2.96%).",
-      "url": "https://journalarta.com/en/2026/12/02/spacex-closes-at-137-50-as-tesla-merger-talks-remain-in-focus/"
+      "h": "SpaceX, +1.7% 139.87달러(단일 출처)… 12/8 180일 락업 종료(최대 7.98억주)·FCC에 스펙트럼 매입 저지 청원",
+      "m": "12/2 종가 139.87달러(+1.7%; Fool 시세판 기준, Yahoo는 정규장+시간외 합산 +1.03%, Robinhood 장중 139.42로 상이하여 종가 확정은 미흡). 전일 종가 137.50(-0.30%)은 Yahoo 전일종가와 일치. 180일 락업이 12/8 종료되며 최대 7.976억주(발행주식의 약 5.9%) 매도 가능, Musk 보유분(약 64억주)은 별도 락업으로 2027.6.12까지 유지(기존 파일의 락업 관련 상충 표기는 두 일정이 병존하는 것으로 보임). 우크라이나계 단체 2곳과 FCC 감시단체가 800MHz 스펙트럼 매입 승인 저지를 FCC에 청원. Tesla 합병 협상은 진행 중이나 교환비율 미정. $240억 텍사스 슈퍼컴퓨팅 시설 자금조달·Terafab 지연 보도. 5년 CDS는 11/25 사상 최고(2.96%).",
+      "url": "https://financefeeds.com/spacex-spcx-stock-136-wednesday-six-days-before-lock-up-expiry-bull-144-bear-126/"
     },
     {
       "t": "AAPL",
-      "h": "Apple, 종가 약 351.2(-0.8%, 단일 출처)… 'OpenAI가 영업비밀 최소 481건 탈취' 소장 수정 제출",
-      "m": "11/30 장 마감 후 Apple v. Liu(산호세 연방법원) 수정소장에서 전 디자인 총괄이던 OpenAI 하드웨어 책임자의 영입 과정에서 영업비밀 최소 481건이 유출됐다고 주장('빙산의 일각'). 12/1 장중 -0.7~-1.3%. 종가는 MarketAlleys 351.19(-0.79%) 단일 출처로 미확정. COO Sabih Khan의 $3,880만 주식 매도 보도. 52주 고점 360.83 대비 약 -2.7%.",
-      "url": "https://247wallst.com/investing/2026/12/01/apple-says-openai-took-at-least-481-trade-secrets-and-thats-the-tip-of-the-iceberg/"
+      "h": "Apple, -0.07% 350.95달러… 英 대법원, Optis 4G 특허료 $5.02억 판결 파기·고등법원 환송",
+      "m": "12/2 종가 350.95달러(Fool 시세판·MarketAlleys 일치, -0.24; 12/1 종가 351.19(-0.79%) 확정). 영국 대법원이 만장일치로 Apple의 항소를 받아들여 Optis에 대한 $5.02억 일시불 로열티 판결을 파기하고 고등법원에서 FRAND 요율을 다시 산정하도록 환송(Court of Appeal이 Optis–Google 라이선스를 잘못 준용). 이전 고등법원(2023) 산정액은 $5,643만. Apple은 판결을 환영. 12/1 보도된 OpenAI 영업비밀 481건 소송(Apple v. Liu)은 계속 진행.",
+      "url": "https://9to5mac.com/2026/12/02/apple-wins-appeal-in-502m-optis-patent-case-due-to-two-mistakes-by-court/"
     }
   ]
 }
