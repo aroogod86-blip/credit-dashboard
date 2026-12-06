@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "items": [
     {
       "t": "NVDA",
-      "h": "Nvidia, 약 -0.8%(약 150.5달러, 종가 미확인)… Huang 상원 청문회서 '중국 밀수 사실' 최초 인정, 위원회 이사회 소환장 예고",
-      "m": "12/3 종가는 Kiplinger 기준 -0.8%(12/2 종가 151.72 확정 → 약 150.5달러)이며 단일 출처. 장중 수치는 -1.36%(MS NOW)·-1.4%(Fool 시세판 149.62)로 상이. 상원 은행위 공개 청문(약 3시간 반): Huang은 Nvidia 칩이 중국으로 밀수된 사실을 처음으로 공개 인정, 'I should have been more careful'이라고 답변. 의원들은 '고의적 외면(willful blindness)'을 비판했고 위원회는 조사를 확대해 Nvidia 이사회에 소환장을 발부하겠다고 밝힘(Kiplinger). 청문 중 주가 변동은 제한적(CNBC). 12/2 종가 151.72(-3.16%)는 다수 출처 일치로 확정.",
-      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+      "h": "Nvidia, -7.81% 138.81달러… 10-Q 제출 지연 통보(Huang 조사 관련 내부통제 중대 미비)·OpenAI 매출 부진 보도에 칩주 동반 급락",
+      "m": "12/4 종가 138.81달러(Fool·Nasdaq·GuruFocus·Swingfolio 일치, 전일 150.56 대비 -7.81%, 10/말 사상 최고 종가 대비 -42%). 필라델피아 반도체지수 -6.40%. 정규장 마감 후 Nvidia는 3분기(10/25 종료) 10-Q를 기한 내 제출할 수 없다고 SEC에 통보(5일 연장 신청): 이사회의 Huang 관련 조사에서 재무보고 내부통제 중대 미비(material weakness)가 확인됐고, 수출통제 위반 여부도 조사 대상이며 전 영업책임자 Ajay Puri와 Super Micro 영업담당 관계도 조사 중(CNBC·TechCrunch). 2006년 이후 첫 지연(Fool). 정규장+시간외 합산 -11.25%(Yahoo). 12/3 청문회 후 위원회의 이사회 소환장 예고 건과 연결. S&P AA CreditWatch Negative(11/25) 유지.",
+      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
     },
     {
       "t": "ORCL",
-      "h": "Oracle, +0.47% 107.69달러(종가 소스 상이)… 뉴욕주 법원 사채권자 소송 기각 신청 불허, 실적 12/14 예정",
-      "m": "12/3 종가 107.69달러(Fool·Futunn +0.47% 일치, 12/2 종가 107.19(-1.87%) 확정). Morningstar 장중 108.68, Tradingpedia 108.29로 상이. 12/2 뉴욕주 대법원 Borrok 판사가 Oracle의 소송 기각 신청을 불허: 2026.1월 제기된 1933년 증권법 집단소송으로, 발행서류가 추가 차입을 'may' 필요하다고 기재했으나 이미 차입 계획이 있었다는 주장(24/7 Wall St.). 최근 대형 대출기관이 Oracle 연계 데이터센터 대출 익스포저를 줄이고 있다는 보도(FX Leaders). 회계 2분기 실적은 12/14 예정(Ad-hoc-news). 12/3 장중 풋옵션($107, 12/11 만기) 거래 활발(Futunn). 52주 저가 99.34달러.",
-      "url": "https://247wallst.com/investing/2026/12/03/oracle-to-face-bondholders-who-say-it-hid-its-openai-risk/"
+      "h": "Oracle, -9.44% 97.52달러(3년 최저)… 5년 CDS 사상 최고 384.87bp(+21.27bp), 2031년물 수익률 8.47% 사상 최고",
+      "m": "12/4 종가 97.52달러(Yahoo·StockAnalysis·Fool·JournalArta 일치, 전일 107.69 대비 -9.44%; MyAllies 97.43(-9.53%)은 상이). 장중 52주 저가 96.66. WSJ가 OpenAI의 11월 말 연환산 매출이 약 $500억으로 4분기 내부 목표를 약 20% 하회한다고 보도하며 Oracle $3,000억 클라우드 계약 우려 재부각. Markit 기준 5년 CDS 384.87bp로 사상 최고, 2031·2036년 등 달러채 수익률 사상 최고(2031년물 8.47%, Tradeweb). S&P 등급 BBB-(투기등급 1노치 위, Fool). 수주잔고 $6,640억, FY26 차입 $430억. 회계 2분기 실적 12/14(월) 장 마감 후 예정(Yahoo·Barchart). 동종 CoreWeave -12.2%, Nebius -11.5%.",
+      "url": "https://www.roic.ai/news/oracles-credit-default-swaps-hit-record-high-as-bondholder-lawsuit-and-ai-spending-weigh-12-04-2026"
     },
     {
       "t": "META",
-      "h": "Meta, 약 -2.5%(약 630달러, 종가 미확인)… EU, 사기 광고 관련 DSA 위반 예비 판단·구글 TPU 임차 계약 보도 지속",
-      "m": "12/3 종가는 약 629.3~630.3달러로 소스 상이(Finviz 629.26(-2.64%, 3:05pm), Fool 629.72(-2.6%), Benzinga 629.60(-2.58%)). 12/2 종가 646.30(-0.26%) 확정. 유럽집행위가 Facebook·Instagram의 사기 광고 대응 미흡으로 DSA 위반이라는 예비 결론을 발표, 확정 시 전 세계 매출의 최대 6% 과징금 가능(최종 결정 아님). Meta는 결론을 부인하며 1,600만 계정 폐쇄·1.59억 광고 삭제를 제시. Bloomberg 보도(12/2)된 Crux AI 375MW·Google Cloud TPU 임차 협상(각 수백억달러)은 계약 체결 전. 분기배당 주당 $0.525 선언(12/14 기준일, 12/22 지급). 임원 내부자 매도(MarketBeat).",
-      "url": "https://qz.com/eu-meta-ai-scam-ads-facebook-instagram-120326"
+      "h": "Meta, -0.29% 625.70달러… 고유 뉴스 없음(AI 급락장에서 방어, 시간외 -1.25%)",
+      "m": "12/4 종가 625.70달러(StockAnalysis·Yahoo·JournalArta 일치, 장중 622.45~651.29, 전일 627.51). 시간외 617.90(-1.25%)로 정규장+시간외 -1.53%. 12/4 회사 고유 공시·뉴스는 확인하지 못함(MarketAlleys: 검증된 촉매 없음). 직전 이슈는 EU DSA 사기광고 예비 위반 판단(12/3)과 Crux AI·Google Cloud TPU 임차 협상(미체결)이며 12/4 진전은 확인 못함. 배당 $0.525, 12/14 배당락.",
+      "url": "https://stockanalysis.com/stocks/meta/"
     },
     {
       "t": "GOOGL",
-      "h": "Alphabet, +0.03% 291.71달러(단일 출처)… Waymo 직원 지분 매각 검토(기업가치 약 $1,400억)",
-      "m": "12/3 종가 291.71달러(Finviz, 3:59pm 기준, 12/2 종가 291.63 확정). Tradingpedia는 292.32로 상이. Waymo가 기업가치 약 $1,400억 수준의 직원 지분 매각(tender)을 검토 중이라는 보도(GuruFocus). 5년 CDS는 약 95bp로 사상 최고(Barclays, 12/1 보도). Meta의 TPU 임차 협상(Crux AI·Google Cloud)이 계약화되면 Google Cloud 수주 확대 요인.",
-      "url": "https://www.gurufocus.com/news/9238517/waymo-weighs-140b-employee-share-tender-what-it-means-for-alphabet-googl"
+      "h": "Alphabet, -2.17% 285.39달러… 고유 뉴스 제한적(Waymo 직원지분 매각 $1,400억 협의 보도·SpaceX 지분가치 하락)",
+      "m": "12/4 종가 GOOGL 285.39달러(-2.17%, Yahoo·StockAnalysis·Finviz 일치, 전일 291.71 확정), GOOG 281.75(-2.08%). 시간외 281.89(-1.23%). 회사 공시 없이 AI 급락에 연동(Timothy Sykes: 설명할 뉴스 없음). Bloomberg는 Waymo가 약 $1,400억 가치의 직원 지분 매각을 협의 중이라고 보도. 보유 SpaceX 지분 평가액은 SPCX 하락으로 감소. 배당 $0.22 12/7 배당락. 5년 CDS는 11/25 사상 최고(약 95bp, Barclays).",
+      "url": "https://www.timothysykes.com/news/alphabet-inc-goog-news-2026-12-04/"
     },
     {
       "t": "MU",
-      "h": "Micron, +5.78% 761.10달러… Goldman Sachs 투자의견 Buy 상향(목표가 $1,100), CEO '메모리 공급 2028년까지 타이트'",
-      "m": "12/3 종가 761.10달러(Yahoo 이력, MarketBeat +5.8% 일치, 전일 719.51). JKN의 747.18(+3.85%)은 장중 수치로 판단. Goldman Sachs가 Neutral→Buy로 상향하고 목표가를 $1,250→$1,100으로 조정(Parameter), 2028년 AI 데이터센터 증설을 약 57GW(2027년 약 35GW)로 전망해 메모리 호황 정점론에 반박(Fool). CEO Mehrotra의 2028년까지 공급 타이트 발언 재부각. 12/17 실적 발표 예정(Fool).",
-      "url": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/"
+      "h": "Micron, -4.47% 727.08달러… 전일 Goldman 상향분 반납·Solidigm 뉴욕 NAND 공장 옵션 포기, 자사주 매입 12/9 개시",
+      "m": "12/4 종가 727.08달러(Yahoo·StockAnalysis·Finviz 일치, 전일 761.10 대비 -4.47%, 장중 705.61~743.43, 주간 +12.4%). 시간외 710.10. 반도체 급락과 Kioxia 미국 상장 계획(경쟁 증가)이 프리마켓 부담. SK hynix 미국 자회사 Solidigm이 뉴욕 Marcy 낸드 공장 2기 건설 옵션을 12/3부로 종료(공급 증설 감소 해석도 존재). 확대된 $351.6억 자사주 매입 승인이 12/9 발효(CHIPS Act 조건부). 실적 12/17.",
+      "url": "https://stocksdownunder.com/micron-mu-stock-35-billion-share-buyback/"
     },
     {
       "t": "AVGO",
-      "h": "Broadcom, +1.09% 약 344.07달러(종가 소스 상이)… 고유 뉴스 없음, 칩주 반등·실적 전 포지셔닝",
-      "m": "12/3 종가 약 344.07달러(Futunn +1.09%; MarketBeat 최종 거래 344.08, 12/2 종가 340.36 확정). AlphaYou의 340.13은 전일 수치로 보여 제외. 12/3 회사 고유 공시·뉴스는 확인하지 못했고, 칩 섹터 반등과 12월 실적 발표 전 포지셔닝에 연동된 움직임으로 판단. MarketBeat은 OpenAI 맞춤형 가속기 가능성과 마진·고객 집중 우려를 병기. 전일 Mizuho·BofA 목표가 하향 영향은 제한적.",
-      "url": "https://www.marketbeat.com/instant-alerts/price-broadcom-nasdaq-avgo-stock-price-up-11-still-a-buy-2026-12-03/"
+      "h": "Broadcom, -7.82% 317.18달러… 고유 뉴스 없음, 12/9 실적 앞두고 AI 칩 급락 동참",
+      "m": "12/4 종가 317.18달러(Yahoo·StockAnalysis·Substack·BestStocks 일치, 전일 344.08 확정(+1.09%)). 시간외 312.20(-1.57%), 정규장+시간외 -9.27%. GuruFocus·MarketBeat: Broadcom 고유 뉴스는 없고 OpenAI 매출 부진 보도에 따른 AI 칩 매도. 12/9(수) 장 마감 후 4분기 실적: 컨센서스 매출 약 $349억·조정 EPS $3.83, AI 반도체 매출 가이던스 $217억(+236%). 주요 고객에 Google·Anthropic(Claude 개발사)·Meta 포함(Yahoo). 12/3 종가 약 344.07 표기는 344.08로 정정.",
+      "url": "https://www.gurufocus.com/news/9240272/broadcom-avgo-stock-is-down-84-today-ai-chip-selloff-on-openai-worries"
     },
     {
       "t": "AMZN",
-      "h": "Amazon, -1.41% 258.78달러… $130억 전환사채 부담 거론, Blue Origin 로켓 120회 추가 발사 확보",
-      "m": "12/3 종가 258.78달러(MarketAlleys·MarketBeat -1.41%, 장중 저점 255.18; Investing.com 시세판 262.47은 전일 수치). Investing.com은 하락 요인으로 12/1 발행 가격이 결정된 $130억 전환사채와 AI 인프라 투자 규모 부담을 거론(해석적 설명). 위성 인터넷(Leo)용으로 Blue Origin 로켓 120회 발사를 추가 확보(Reuters). 어린이 AI 장난감 판매 제한, 영국 총괄 교체 보도. 전환사채 납입은 12/4 예정.",
-      "url": "https://www.investing.com/news/stock-market-news/why-is-amazon-stock-sliding-today-93CH-5064962"
+      "h": "Amazon, -1.65% 254.52달러… $130억 0.75% 전환사채 발행 완료(순수취 $129.6억·캡드콜 $13.85억), Blue Origin 120회 발사 계약",
+      "m": "12/4 종가 254.52달러(Massive·MarketAlleys·Fool 일치, 전일 258.78 확정). 시간외 251.97(-1.00%). 12/4 0.75% 전환사채 $130억(2030년 만기) 발행 완료(8-K): 순수취액 약 $129.6억, 전환가 $341.23(12/1 종가 $262.48 대비 약 30% 프리미엄), 희석 헤지 캡드콜 약 $13.85억, 용도는 일반 기업자금(부채 상환·인수·투자·설비투자 포함 가능). Amazon Leo 위성 5,000기 이상용 Blue Origin 120회 발사 계약(The Optimist).",
+      "url": "https://www.gurufocus.com/news/9241033/amazon-amzn-completes-13-billion-convertible-senior-notes-offering"
     },
     {
       "t": "SPCX",
-      "h": "SpaceX, -0.81% 138.74달러… AT&T, $80억 스펙트럼 매입에 FCC 정밀 심사 요구·Tesla 합병 크리스마스 전 합의 추진 보도",
-      "m": "12/3 종가 138.74달러(StockMarketWatch 'at close' -0.81%·Fool -0.81% 일치, 12/2 종가 139.87(+1.72%) 확정). AT&T가 12/1 FCC 제출서류에서 Grain의 800MHz 스펙트럼 매각이 SpaceX를 위한 '스토킹 호스'였는지 조사하고 T-Mobile과의 협의 기록을 확보하라고 요구(Stocktwits). CNBC: Tesla·SpaceX 특별위원회가 크리스마스 전 합병 합의를 목표로 협상 중. Tesla 이사회 의장 Denholm은 주총에서 '복잡한 쟁점'을 협의 중이라고 언급(Reuters). 12/8 180일 락업 종료(최대 7.98억주)·FCC 의견서 마감 겹침.",
-      "url": "https://stocktwits.com/news-articles/markets/equity/spcx-stock-at-and-t-grain-spacex-stalking-horse-8b-airwaves-bid/cN557aNR9q5"
+      "h": "SpaceX, -4.85% 132.01달러(IPO가 $135 하회)… Apollo 계열 GPU 리스 최대 $513억 계약 공시, 12/8 락업 종료·Tesla 합병 미합의",
+      "m": "12/4 종가 132.01달러(StockAnalysis·Yahoo·Wisevoter 일치, 전일 138.74 확정, 장중 130.69~137.68). 시간외 130.72. 마감 후 8-K: 12/1 Apollo 계열 관리 법인과 Master Equipment Lease Agreement 체결, 임대인이 최대 $513억 규모 GPU 포드·장비를 구매해 SpaceX가 지정한 데이터센터용으로 임대(Yahoo). 주가 하락은 AI주 매도, Tesla 의장 Denholm의 '합의 미달' 발언, 12/8 락업 종료(최대 7.976억주) 우려가 겹침(Fool·Invezz). Bernstein 목표가 $248. Apollo -3.03%.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/spacex-signs-gpu-lease-51-152827170.html"
     },
     {
       "t": "AAPL",
-      "h": "Apple, -1.42% 345.96달러… 폴더블 iPhone Duo 화면 균열 논란, 하락 요인은 소스별 상이",
-      "m": "12/3 종가 345.96달러(Investing.com 이력 -1.42%, 12/2 종가 350.95 확정; Fool 346.85(-1.2%)·24/7 Wall St. 346.32는 장중). 24/7 Wall St.는 iPhone Duo 화면 균열('Crackgate')과 수리 비용 우려를, Invezz는 사이버보안 리스크와 App Store 성장 둔화를 하락 요인으로 제시(소스 간 상이, 확정 사유 없음). Berkshire의 Apple 투자 누적 이익 약 $1,500억 보도(GuruFocus). 12월 분기 매출총이익률 가이던스 45~46%(메모리 비용).",
-      "url": "https://247wallst.com/investing/2026/12/03/apple-is-facing-another-crackgate-is-its-5-trillion-valuation-beginning-to-crack-too/"
+      "h": "Apple, -0.28% 345.87달러… 고유 뉴스 없음, AI 급락장서 상대적 방어",
+      "m": "12/4 종가 345.87달러(Yahoo·StockAnalysis·Aries·MarketAlleys 일치, 전일 346.85 확정, 장중 344.27~350.92). 12/4 회사 고유 뉴스·촉매는 확인하지 못함(MarketAlleys: 검증된 촉매 없음). 시가총액 약 $5.03조, 애널리스트 평균 목표가 $337.6~347.4로 소스 간 상이(현 주가는 평균 목표가 부근). 8/11~12/1 임원 매도 약 $1.71억(Pretickt). 12/3 종가는 346.85(-1.17%)로 정정(기존 파일의 345.96 오기).",
+      "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-04"
     }
   ]
 }
