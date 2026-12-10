@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "items": [
     {
       "t": "NVDA",
-      "h": "Nvidia, -5.72% 130.87달러… 10-Q 지연·내부통제 중대 미비 여파 지속, Citi 목표가 $240→$190 하향(Buy 유지)",
-      "m": "12/7 종가 130.87달러(Fool·Swingfolio·StocksDownUnder·GSM 일치, 전일 138.81 대비 -5.72%, 거래량 3.267억주, 장중 저가 126.54로 52주 저점 124.50 근접). 4거래일 누적 약 -16%, 필라델피아 반도체지수 -3.96%. 12/4 마감 후 3분기 10-Q 제출 지연 통보(이사회의 Huang 관련 조사에서 재무보고 내부통제 중대 미비 확인, 수출통제 위반 여부 및 전 영업책임자 Ajay Puri·Super Micro 영업담당 관계도 조사 중)가 거버넌스·규제 리스크로 재부각. Citi는 거버넌스 우려·공시 지연·중국 수출 우려를 이유로 목표가를 $190로 21% 하향(Buy 유지). Fool은 12/9(수)까지 제출 예상으로 보도. S&P AA CreditWatch Negative(11/25) 후속 조치 여부 점검 필요.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/"
+      "h": "Nvidia, -0.77% 129.86달러(5거래일 연속 하락)… 美 법무부 '엔비디아 칩 중국 우회' 기소, 10-Q 기한(12/9) 앞두고 추가 지연 가능성",
+      "m": "12/8 종가 129.86달러(-0.77%; Bloomberg 등락률·TheStreet 129.86 일치, 전일 130.87 기준. 일부 매체의 129.72~129.93은 마감 직전 값). 장중 126.70~134.58로 변동폭 확대, 5거래일 누적 약 -17%, 11/20 이후 최저 종가, 시총은 Apple·Microsoft·Alphabet에 이어 4위(SBS). 美 법무부가 엔비디아 첨단 칩 탑재 서버를 중국으로 우회시킨 혐의로 Megaspeed 관련 중국 전자업체 임원 등을 기소(공개)했고 Super Micro -3.27%. Semafor는 일부 이사가 10-Q 제출 연기를 원한다고 보도해 12/9 기한 내 제출 불확실. Argus는 목표가 $220→$175로 하향(Buy 유지). S&P AA CreditWatch Negative(11/25) 유지.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-5-percent-microsoft-4-percent-chips-fall-december-8-2026"
     },
     {
       "t": "ORCL",
-      "h": "Oracle, 종가 미확인(94.04~94.80달러, 약 -2.8~-3.6%)… 52주 신저가 경신, Cantor 목표가 $284→$207 하향·2036년물 수익률 8.91% 사상 최고",
-      "m": "12/7 종가는 소스 간 상이: 94.80(-2.79%, GSM Oracle IR 인용; Oracle IR 지연시세 94.77 -2.82%) vs 94.04(-3.57%, JKN) — 종가 미확인, 전일 종가 97.52는 일치. 장중 저가 92.28로 52주 신저가(3년 최저권). Cantor Fitzgerald가 목표가를 $284→$207로 하향(Overweight 유지). Monness는 FY2028 설비투자가 약 $1,200억으로 영업현금흐름의 거의 2배에 달할 것으로 전망(MoneyCheck). 2036년물 수익률 8.91%로 사상 최고(Coinpaper), 12/4 5년 CDS 384.87bp 사상 최고에 이어 신용 부담 지속; 12/7 CDS 수치는 확인하지 못함. Yahoo는 $20억 규모 투자자 소송(Ellison 대상)이 공개됐다고 보도. 회계 2분기 실적 12/14(월) 예정, S&P BBB-.",
-      "url": "https://www.marketbeat.com/instant-alerts/price-oracle-nyse-orcl-stock-falls-27-on-analyst-downgrade-2026-12-07/"
+      "h": "Oracle, 종가 미확인(94.15~94.85달러, 전일 94.80 대비 보합권)… Citi 목표가 $330→$270·RBC $165→$100 하향, 12/14 실적 앞두고 금융비용 부담 부각",
+      "m": "12/8 종가는 재검색에도 확정 소스를 찾지 못함: 장중 93.93~97.98, Yahoo 일별 94.85(+0.05%)·Yahoo 호가 94.15(-0.68%)·Robinhood 94.33·Benzinga 94.41 등이 상이하며 Yahoo 거래량(10.3M 이하)이 전체 거래량(평균 약 36M)에 못 미쳐 장중 값으로 판단. Bloomberg 종가 대조 필요. 전일(12/7) 종가는 94.80으로 확정(Yahoo·Investing.com·Kotak; 전일 파일의 JKN 94.04는 부정확). Citi는 Buy 유지하되 높아진 금융비용·소프트웨어 밸류에이션 하락을 반영해 목표가 $270(FY2030 이익 15배)로 하향, 연간 이자비용이 FY2030 약 $150억으로 정점을 찍을 것으로 추정하면서 12/14 실적은 안정적·가이던스 유지를 예상. RBC는 Sector Perform 유지·목표가 $100로 하향(피어 멀티플 압축, Jupiter 사이트 불가항력 등 실행 리스크, 중간선거 이후 규제 리스크). 실적 12/14(월) 예정, S&P BBB-, 5년 CDS는 12/4 384.87bp 사상 최고(12/8 수치 미확인).",
+      "url": "https://finance.yahoo.com/markets/stocks/article/citi-rbc-and-cantor-cut-oracle-price-targets-ahead-of-earnings-150015074.html"
     },
     {
       "t": "META",
-      "h": "Meta, +3.98% 650.60달러… Muse AI 에이전트 EU 출시로 AI 급락장 속 역행 상승",
-      "m": "12/7 종가 650.60달러(Fool·Swingfolio +3.98%, 전일 625.70 대비 +24.90; JKN은 647.54(+3.49%)로 상이). Muse AI 에이전트 앱이 EU 아이폰 앱스토어에 출시(만 18세 이상, 무료+유료 요금제: 월 $20 Power·월 $100 Maximum, 토큰 과금). Muse 유료 구독 지역이 미국·캐나다·영국·EU로 확대. Morgan Stanley는 Overweight·목표가 $720 재확인, Citizens는 $885 유지. 시가총액 약 $3.3조.",
-      "url": "https://www.gurufocus.com/news/9242529/meta-stocks-rise-311-as-muse-ai-agent-lands-in-the-eu"
+      "h": "Meta, +1.54% 660.62달러… Stifel 'Buy' 신규 커버리지(목표가 $765, 톱픽)·Morgan Stanley $720 재확인, Muse Ember 1.1 가격 30% 인하",
+      "m": "12/8 종가 660.62달러(MarketAlleys·Perplexity 일치, 전일 650.60 확정; Yahoo 일별 이력의 663.80은 상이). 전일 +3.98%에 이어 2거래일 연속 상승. Stifel(Cory Carpenter)이 '에이전틱 AI 시대' 톱픽으로 Buy·목표가 $765 신규 커버, Morgan Stanley는 Overweight·목표가 $720 재확인. Meta는 Muse Ember 1.1을 직전 버전 대비 30% 저렴하게 출시. 英 은행권은 AI 비서가 결제를 개시할 때의 책임 소재를 질의(MoneyCheck). 12/14 배당락($0.525).",
+      "url": "https://www.gurufocus.com/news/9244818/meta-initiated-buy-by-stifel-price-target-set-at-765"
     },
     {
       "t": "GOOGL",
-      "h": "Alphabet, +0.83% 287.75달러… YouTube, 완전 AI 생성 음악 구독 로열티 풀서 제외·12/7 배당락",
-      "m": "12/7 종가 287.75달러(MarketAlleys·VP Watchlist 일치, 전일 285.39 대비 +0.83%; Yahoo 일별 이력의 289.02는 거래량 상 장중 값으로 판단), Fool 기준 GOOG 283.98(+0.9%). YouTube가 완전 AI 생성 곡을 구독 로열티 풀에서 제외하고 음성 복제 탐지기를 도입(주요 레이블 지원). 분기배당 $0.22 배당락(12/14 지급). 3분기 실적 이후 3개월 -16%. AI 반도체주 급락 속 상대적 강세.",
-      "url": "https://www.gurufocus.com/news/9242634/alphabet-stocks-rise-139-as-youtube-cuts-royalties-on-fully-aimade-music"
+      "h": "Alphabet, -1.11% 284.55달러… 고유 촉매 없음, Stifel 커버리지 개시·Wing-DoorDash 드론배송 확대 발표",
+      "m": "12/8 종가 284.55달러(MarketAlleys·VP Watchlist·MarketBeat 일치, 전일 287.75 확정; Yahoo 장중 블로그의 '소폭 상승' 표기는 시점 상이로 판단). MarketAlleys: 검증된 촉매 없음. Stifel Nicolaus가 Alphabet 커버리지를 개시(투자의견은 확인하지 못함). 12/7 심야 Wing·DoorDash가 2027년 美 10개 대도시권 50개 커뮤니티로 드론배송을 확대한다고 발표. 12/7 배당락($0.22, 12/14 지급).",
+      "url": "https://www.marketbeat.com/instant-alerts/price-alphabet-nasdaq-googl-stock-falls-11-heres-why-2026-12-08/"
     },
     {
       "t": "MU",
-      "h": "Micron, 종가 미확인(약 678달러, -6.73% Fool 기준)… Bernstein 'Market Perform' 하향·목표가 $1,300→$760, 12/9 자사주 매입 개시",
-      "m": "12/7 종가는 Fool 기준 -6.73%(역산 약 678.15)이나 단일 소스로 종가 미확인(장중 -8~-9%, 저점 653.88). 전일 종가 727.08 확정. Bernstein(Mark Li)이 투자의견을 Outperform→Market Perform, 목표가를 $1,300→$760(-42%)으로 하향: NAND 가격은 6개월·DRAM 가격은 12개월 내 정점, 2028년 정상화 전망. 12/3 Goldman 매수 상향(목표가 $1,100)과 엇갈림, TD Cowen은 $1,600 유지. 대규모 자사주 매입이 12/9(수) 개시 가능하나 Bernstein은 기대감이 이미 주가에 반영됐다고 평가. 실적 12/17.",
-      "url": "https://www.cnbc.com/2026/12/07/micron-downgraded-by-bernstein-on-expected-dram-chip-pricing-peak-.html"
+      "h": "Micron, -1.91% 665.15달러… Stifel 목표가 $1,500→$1,000 하향(Buy 유지), 12/9 자사주 매입 개시 앞두고 약세 지속",
+      "m": "12/8 종가 약 665.15달러(Bloomberg -1.91%, 전일 678.12 기준 산출·ADVFN 665.15 일치; 일부 매체 665.00은 마감 직전 값). 전일(12/7) 종가는 678.12(-6.73%)로 확정(JournalArta·CoinCentral·Chip Dispatch 등 일치). 장중 658.35~688.56. Stifel(Brian Chin)이 목표가를 33% 하향(Buy 유지), Bernstein(12/7)은 Market Perform·$760. Chips Act 조건상 대규모 자사주 매입이 12/9(수) 재개 가능하며 Melius는 Apple 2018년 매입 사례에 비유. 30일 내재변동성 약 83. 실적 12/17.",
+      "url": "https://www.vlsi.kr/en/stifel-micron-argus-nvidia-7-facts-en/"
     },
     {
       "t": "AVGO",
-      "h": "Broadcom, -2.19% 310.22달러… 고유 뉴스 없음, 12/9 실적 앞두고 AI 칩 약세 지속",
-      "m": "12/7 종가 310.22달러(MarketScreener 마감 시세·Coinpaper 일치, 전일 317.18 확정; JKN은 306.14(-3.48%)로 상이하나 장중 값으로 판단). 장중 저가 300.75. 회사 고유 뉴스는 확인하지 못함(AI 칩 약세·OpenAI 매출 우려 연동). 12/9(수) 장 마감 후 4분기 실적: 컨센서스 매출 약 $349억·EPS $3.83, AI 반도체 매출 가이던스 $217억(+236%). 옵션 내재 변동폭은 약 7~10%로 소스 간 상이. 연중 고점 대비 약 -36%.",
-      "url": "https://247wallst.com/investing/2026/12/07/broadcom-reports-into-an-ai-chip-selloff-what-investors-should-watch/"
+      "h": "Broadcom, +0.59% 312.04달러… 고유 뉴스 없음, Morgan Stanley 반도체 톱픽·StoneX 목표가 $545→$425 하향, 12/9 실적 대기",
+      "m": "12/8 종가 312.04달러(+0.59%, +1.82달러): JournalArta(4:34pm ET)·TradingView 일치, Econotimes도 '약 0.6% 상승'으로 교차 확인(Yahoo 장중 블로그의 '보합선 하회'는 장중 시점 값, Robinhood 306.81·24/7 Wall St. 306.19도 장중 값으로 판단). 전일(12/7) 종가 310.22 확정. 12/8 회사 고유 뉴스는 확인하지 못함. Morgan Stanley가 반도체 톱픽으로 제시, StoneX(Cody Acree)는 Buy 유지·목표가 $545→$425 하향. 12/9(수) 장 마감 후 4분기 실적: 가이던스 매출 약 $348억, AI 반도체 매출 $217억 전망.",
+      "url": "https://journalarta.com/en/2026/12/09/broadcom-stock-steadies-near-312-a-day-before-its-21-7-billion-ai-revenue-test/"
     },
     {
       "t": "AMZN",
-      "h": "Amazon, +0.29% 255.26달러… 고유 촉매 없음, Amazon Leo-Space42 UAE 위성 광대역 제휴",
-      "m": "12/7 종가 255.26달러(StockAnalysis·Fool·MarketAlleys 일치, 전일 254.52 확정, 장중 254.15~257.85, 거래량 약 3,000만주). 시간외 255.20. 주가 상승의 회사 고유 촉매는 확인하지 못함(MarketAlleys: 검증된 촉매 없음). 별도로 Space42가 Amazon Leo와 2027년 4분기까지 UAE 고속 위성 광대역을 제공하기로 제휴(Seeking Alpha 12/7). 12/4 발행 $130억 0.75% 전환사채(전환가 $341.23) 관련 신규 진전은 없음.",
-      "url": "https://stockanalysis.com/stocks/amzn/"
+      "h": "Amazon, +1.63% 259.43달러… Stifel 'Buy' 신규 커버리지(목표가 $325)·TD Cowen $340→$360 상향, 신선식품 당일배송 3,000개 도시 확대",
+      "m": "12/8 종가 259.43달러(Benzinga 마감 시세·MarketAlleys 일치, 전일 255.26 확정, 장중 고가 261.56). Stifel(Cory Carpenter)이 Buy·목표가 $325로 커버리지 개시, TD Cowen(12/7)은 목표가를 $340→$360으로 상향하며 2027년 선호 메가캡 인터넷주로 제시. 스트리머 Kai Cenat과 다년 계약 발표, 신선식품 당일배송을 3,000개 이상 도시로 확대. 12/4 발행 $130억 0.75% 전환사채(전환가 $341.23) 관련 신규 진전은 확인하지 못함.",
+      "url": "https://www.benzinga.com/quote/AMZN"
     },
     {
       "t": "SPCX",
-      "h": "SpaceX, -2.89% 128.20달러(IPO가 $135 하회)… Tesla와 합병 협상 종료, 12/8 장 마감 후 락업 해제(최대 7.976억주)",
-      "m": "12/7 종가 128.20달러(CNBC·Fool -2.89%, 전일 132.01 확정; 장 초반 +3.5%까지 올랐다가 반락). Tesla와 SpaceX가 양사 특별위원회가 밸류에이션 등 조건에 합의하지 못해 합병 논의를 종료했다고 공시. 12/8 장 마감 후 180일 락업 종료로 최대 7.976억주(발행주식 약 6%, 12/4 종가 기준 약 $1,050억) 매도 가능, Musk 지분 락업은 2027년 6월까지 유지. Musk는 SpaceX 주식이 1주일 내 Trump Accounts로 지급될 수 있다고 언급(CNBC). 12/4 공시된 Apollo 계열 $513억 GPU 리스 관련 후속은 확인하지 못함.",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+      "h": "SpaceX, +5.40% 135.13달러(IPO가 $135 회복)… 12/8 장 마감 후 락업 종료(최대 7.976억주), Tesla 합병 무산 후 반등",
+      "m": "12/8 종가 135.13달러(+6.93달러, +5.40%; Yahoo 'At close 4:00 PM', Econotimes +5.4% 일치). 장중 127.99~135.65, 거래량 약 7,970만주, 시간외 133.53(-1.18%). 전일 128.20 확정. 장 마감 후 180일 락업이 종료돼 최대 7.976억주(전일 종가 기준 약 $1,022억, 지분 약 6%)가 12/9부터 매도 가능하나, 표준 락업 물량의 80% 이상은 이미 해제됐고 Mizuho는 해제 물량이 전부 매도되는 것은 아니라고 평가. Musk 지분은 2027년 6월까지 락업. 12/7 Tesla와 합병 협상 종료. Yahoo는 12/8 나스닥 시총 증가를 Microsoft·SpaceX·Apple이 주도했다고 언급.",
+      "url": "https://econotimes.com/U-S-Stocks-Finish-Higher-as-SpaceX-Shares-Rise-5-4-Tuesday-1784718"
     },
     {
       "t": "AAPL",
-      "h": "Apple, +1.04% 349.46달러… 고유 뉴스 없음, AI 급락장서 방어",
-      "m": "12/7 종가 349.46달러(Investing.com·Massive·MarketAlleys·Fool 일치, 전일 345.87 확정, 장중 고가 352.16). 시간외 약 349.0. 12/7 회사 고유 뉴스·촉매는 확인하지 못함(MarketAlleys: 검증된 촉매 없음). 시가총액 약 $5.03조. 애널리스트 평균 목표가 약 $347.5로 현 주가가 목표가 부근.",
-      "url": "https://www.marketalleys.com/post/marketalleys-closing-tape-2026-12-07"
+      "h": "Apple, +1.31% 354.05달러… 로봇형 HomeView 2027년 말 출시 추진 보도, OpenAI와 영업비밀 소송전 지속",
+      "m": "12/8 종가 354.05달러(MarketAlleys·Perplexity '마감 +1.31%'·Futu +1.31% 일치, 전일 349.46 확정; Yahoo 일별 이력 352.85는 장중 값으로 판단). 장중 고가 354.70. 12/8 로봇형 HomeView 기기를 2027년 말 전 출시하려 한다는 보도(GuruFocus). OpenAI를 상대로 한 영업비밀 소송은 Apple이 청구 영업비밀을 104건→481건으로 확대(12/1)하고 OpenAI가 11/27 반소를 제기한 상태로 12/8 신규 판결은 확인하지 못함. 애널리스트 평균 목표가 약 $346~347로 현 주가가 목표가 상회.",
+      "url": "https://www.gurufocus.com/news/9245686/apple-targets-robotic-homeview-launch-by-end-of-2027-aapl"
     }
   ]
 }
