@@ -1,83 +1,89 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-14",
   "items": [
     {
       "cor": "MACRO/RATES",
-      "t": "美 증시 급락… S&P500 -2.91% 7,046.57, 나스닥 -3.03%, 다우 -3.13%(1,587p, 11/5 이후 최악), 하락종목 474개",
-      "m": "S&P500 7,046.57(-211.50p), 나스닥 23,334.34(-729.04p), 다우 49,148.59(-1,586.58p), 러셀2000 2,653(-2.99%). 전 업종 하락, 상승 26·하락 474종목. 필라델피아반도체지수 -4.7%, S&P500 시총 약 $1.9조 증발(Nvidia -$1,750억, Apple·Alphabet·Microsoft 각 -$1,000억 이상). VIX 장중 26 상회, 달러지수 약 +1%로 105.75(21개월 고점), 비트코인 약 -5% 4.74만달러. 11월 CPI 확인 후 추가 인상 우려, Nscale 데이터센터 중단·Nvidia 10-Q 후폭풍이 AI 금융 우려를 키움. Trump는 하락을 Fed 탓으로 돌림.",
-      "url": "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-thursday-22575175.php"
+      "t": "美 증시 반락… S&P500 -1.15% 6,984.58·다우 -1.01%·나스닥 -1.18%, 장 초반 +1% 랠리 소멸",
+      "m": "S&P500 6,984.58(-81.59p), 다우 48,499.55(-494.33p), 나스닥 23,308.75(-279.21p), 러셀2000 2,620.58(-0.97%). S&P500은 장 초반 +1%에 육박했으나 반락해 10/6 기록 종가 대비 10.7% 하락, 11/20 이후 처음으로 고점 대비 10% 이상 낮은 종가. 필라델피아반도체지수 -3.1%(8,886.1), 은행·대형 기술주 약세, TTWO -9.4%·BMY -8.4%. 12/11 마감은 S&P500 7,066.17(+0.3%), 다우 48,993.88(-0.3%). MarketWatch는 '12월 증시 2018년 이후 최악의 출발'이라고 보도했고 BofA가 AI 붐 속 2008년식 위험 누적을 경고했다는 헤드라인도 있음(헤드라인 기준, 본문 미확인). 12/15 PPI 발표.",
+      "url": "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-monday-12-14-2026-22580983.php"
     },
     {
       "cor": "MACRO/RATES",
-      "t": "11월 CPI 전년比 3.7%·근원 2.9%(5월 이후 최고)… 10년물 4.93% 마감, 30년물 입찰 5.300%로 6월 이후 최대 테일",
-      "m": "CPI 전월比 -0.1%(5개월 만의 첫 마이너스, 휘발유 하락), 전년比 3.7%, 근원 전년比 2.9%로 모두 예상 부합. 10년물은 CPI 직후 4.99%까지 올랐다가 Treasury 일일 수익률곡선 기준 4.93%로 마감(12/9 4.92%), 2년물 4.78%(보합). 220억달러 30년물 입찰은 최고 낙찰금리 5.300%로 발행 직전(WI) 5.289%보다 1.1bp 높아 6월 이후 최대 테일(최근 9회 중 7번째 테일), 수요지표는 6개월 평균 상회. 일부 전략가는 2027년 말 10년물 6% 가능성을 거론. Fed는 2027년 추가 2회 인상 전망.",
-      "url": "https://www.cnbc.com/2026/12/10/10-year-yield-to-6percent-stubborn-inflation-keeps-rate-risk-elevated.html"
-    },
-    {
-      "cor": "EU BANKS",
-      "t": "유럽 은행업종 약세 출발(-0.5%)… STOXX600 12/10 종가 미확인, ECB 인상 예상(다음 주)",
-      "m": "종가 미확인: STOXX600은 장중 -0.27%(654.22)~-0.5%(Reuters), 은행업종 -0.5%, 기술주 -1.1%. 12/9 STOXX600 656.02(+0.4%), 은행 +1.5%. 매파적 Fed와 Nscale의 AI 데이터센터 중단(Aker 약 -5%)이 하락 요인이며, 투자자는 다음 주 ECB 금리인상 가능성을 주시. 독일 11월 물가상승률 2.7%.",
-      "url": "https://www.brecorder.com/news/40452981/european-shares-slip-as-fed-signals-more-hikes-tech-weighs"
+      "t": "국채금리 하락(10년물 약 4.86%)… 이번 주 PPI·소매판매·BoE/ECB/BoJ 결정 대기",
+      "m": "10년물 4.86%(Trading Economics, 직전 거래일 대비 -4bp), CNBC 장중 기준 10년물 4.849%·2년물 4.721%·30년물 5.234%로 주식 약세에 따른 안전자산 선호. Treasury 공식 일일 곡선 종가는 미확인. 12/11 10년물은 4.88%(-5bp), 주간 -14bp. 일정: 12/15 PPI, 12/16 소매판매, 12/17 BoE·ECB(ECB 25bp 인상 광범위 예상) 결정 후 BoJ(12/17~18). 12/9 Fed 25bp 인상(4.00~4.25%) 이후 2027년 추가 인상 전망이 시장 부담.",
+      "url": "https://www.cnbc.com/2026/12/14/treasury-yields-bonds-fed.html"
     },
     {
       "cor": "US BANKS",
-      "t": "KBW 은행지수 -3% 마감, 8월 고점 대비 21% 이상 하락해 약세장 진입… 24개 구성종목 전원 하락",
-      "m": "KBW Bank Index(24종목) -3%로 마감, 8월 중순 고점 대비 -21% 이상으로 작년 'Liberation Day' 이후 첫 약세장(Bloomberg 인용), KBW 지역은행지수 -2% 이상, KBWB ETF -3%(CNBC). CPI는 소폭 둔화였으나 추가 인상 베팅이 유지돼 2s10s 스프레드 약 13bp까지 축소. 종가 미확인: JPMorgan 약 306.5달러(전일 312.69), Bank of America 약 45.9달러(전일 46.44), Citigroup 약 111.0달러(MarketBeat 장중 스냅샷). Citi는 규제당국이 리스크관리·데이터 동의명령을 연말 이후에도 유지할 것이라는 보도로 약세. 12/9 JPM CFO Barnum은 M&A 긴박감 확대, AI 대출 신중 언급.",
-      "url": "https://unbiasedheadlines.com/article/kbw-bank-index-closes-in-bear-market-down-more-than-21-from-august-peak"
+      "t": "은행주 약세 지속… JPM -2.91%·BofA -2.37%·Wells Fargo -2.22%(오후 3:59 ET), KBW 은행지수 8월 고점 대비 약 -23%",
+      "m": "JPMorgan -2.91%, Bank of America -2.37%, Wells Fargo -2.22%(오후 3:59 ET 기준, StockTitan), XLF -1.20%(Swingfolio). JPM은 AP 기준 8월 고점 대비 약 19% 아래. CNBC는 최근 한 달간 금융시스템 사이버공격 우려가 은행주 낙폭을 키웠다고 보도. KBW 은행지수는 8월 기록 대비 약 -23%, 지역은행지수는 7월 고점 대비 -21.5%(장중 인용, @wallstengine). 종가 미확인: JPM 약 294.1달러(12/11 종가 302.90에서 -2.91% 산출), BAC 약 44.3달러(12/11 종가 45.33에서 -2.37% 산출; MarketBeat 장중 44.55는 52주 저가 44.66 하회). 12/10 은행업 약세장 진입 이후 연속 하락.",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026"
+    },
+    {
+      "cor": "EU BANKS",
+      "t": "STOXX600 -0.2% 642.16 마감(12/11 두 주 저점 이후 추가 하락)… 은행업종 마감 등락 미확인, 12/17 ECB 인상 예상",
+      "m": "STOXX600 642.16(-0.2%), 광업·방산주가 하락을 주도하고 통신주는 상승(Reuters). FTSE100 -0.31%, DAX +0.17%, CAC40 -0.17%(Yahoo). 은행업종 마감 등락은 확인하지 못함: 개장 직후 +0.5%, 10시 GMT +0.7%(Commerzbank +1.9%, Société Générale +1% 이상). Puma는 라이선스 파트너 대금 미지급으로 영업손실 확대를 경고해 급락. ECB는 12/17(목) 25bp 인상이 광범위하게 예상됨.",
+      "url": "https://za.investing.com/news/economy-news/european-shares-edge-lower-as-miners-defence-stocks-drag-puma-tumbles-4627791"
+    },
+    {
+      "cor": "JP BANKS",
+      "t": "BOJ 12/17~18 금리인상(1.25%→1.5%) 앞두고 일본 은행주 변동성… 12/11 TOPIX은행업 -4.42% 급락 후 12/14 닛케이 +1.94% 반등",
+      "m": "마이니치 12/11자 보도로 BOJ가 12/17~18 회의에서 정책금리를 1.25%에서 1.5% 안팎으로 인상할 것으로 알려짐. 12/11 TOPIX 은행업 -4.42%(632.07), Mizuho FG -4.84%(7,347엔)·SMFG -4.40%(2,920.5엔)·MUFG -3.93%(3,059엔)(nerosignal 집계). 12/14에는 닛케이225 +1.94%(58,683.56)로 반등했고 부동산·은행·섬유 업종이 상승을 주도(Investing.com). 12/14 메가뱅크 개별 종가는 확인하지 못함.",
+      "url": "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-200-5084435"
     },
     {
       "cor": "INSURANCE",
-      "t": "보험주 동반 약세(오후 3시 기준)… MetLife -5.2%·Travelers -3.3%·Chubb -1.3%, 종가 미확인",
-      "m": "종가 미확인(오후 3시 기준, GuruFocus): MetLife -5.2%(생명보험 동반 하락, 개별 뉴스 없음), Travelers -3.3%, Cincinnati Financial -2.4%, Chubb -1.3%, Progressive -1.3%, 금융업종 -2.2%. Allstate는 장중 262.57달러(-0.99%, 12/9 종가 265.14). Chubb는 12/11 배당락($1.02). 12/9 종가: Chubb 372.12(-1.80%), Allstate 265.14(-0.60%), Progressive 230.86(-0.31%), Travelers 406.16(-0.57%). 보험업종 고유 뉴스는 확인하지 못함.",
-      "url": "https://www.gurufocus.com/news/9251034/horace-mann-hmn-stock-is-down-49-today-in-broad-market-selloff"
+      "t": "보험주 고유 뉴스 없음… 시장 약세 속 Progressive -1.4%·Travelers -1.1%(오후 3시 기준, 종가 미확인)",
+      "m": "종가 미확인(오후 3시 기준, GuruFocus): Progressive -1.4%, Travelers -1.1%, Chubb -0.2%, Allstate -0.2%. 같은 시각 S&P500은 -0.7%였고 최종 -1.15%로 마감. 업종 고유 뉴스는 확인하지 못함. 개별 건으로 Morgan Stanley가 Slide Insurance(SLDE)를 Overweight로 상향해 +3.4%. 12/11 Chubb 배당락($1.02) 이후 첫 거래일.",
+      "url": "https://www.gurufocus.com/news/9255533/why-is-slide-insurance-slde-stock-up-today-morgan-stanley-upgrade-to-overweight"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "Nvidia -5.46% 125.57달러·Micron -3.97%, Broadcom +1.99%… 반도체지수 -4.7%",
-      "m": "Nvidia 125.57달러(-5.46%, 11/20 이후 최저), Micron 709.77달러(-3.97%), Broadcom 322.66달러(+1.99%, 4분기 호실적·FY2027 AI 매출 전망 $1,250억). 필라델피아반도체지수 -4.7%(oninvest). Nvidia 10-Q 공시(통제 미흡·수출 과징금)와 Huang 의회 청문, Nscale 데이터센터 중단이 AI 인프라 금융 우려를 자극.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/"
+      "t": "Oracle FQ2 매출·EPS 상회하나 RPO 감소·FCF -$244억… 마감 +1.46% 98.60달러, 시간외 상승",
+      "m": "장 마감 후 발표: 매출 $220.9억(+38%), 조정 EPS $2.04, OCI +146%($100억), 클라우드 +80%($143억). RPO $6,380억(전분기 $6,640억, 예상 $6,890억 하회), 분기 설비투자 $308억, FCF -$244억. 2H FY27 FCF 약 -$50억, 2H FY28 흑자 전환 가이던스 유지. 2분기 중 주식 $100억·선순위채 $100억 조달 완료. 시간외 상승폭은 시점·출처별로 +1.9%~+6%. 5년 CDS 400bp 상회(Il Sole 24 Ore). S&P BBB-. 12/14 종가는 Google Finance·Fool·Longbridge 기준 98.60달러.",
+      "url": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "Nscale, Anthropic(Claude 개발사)용 West Virginia 데이터센터 '관리된 감축' 착수… 네오클라우드·장비주 급락(Caterpillar -8%, Nebius -10%, CoreWeave -6%)",
-      "m": "Nvidia가 지원하는 Nscale이 West Virginia 'Monarch Compute Campus' 공사를 금융 확보 시까지 일시 중단(12/9 밤 발표). Anthropic(Claude 개발사)의 최대 $450억 컴퓨팅 계약의 핵심 부지이며, Nscale은 금융 종결을 2027년 1분기로 예상. 약 $105억(전력·건물)과 최대 $220억(칩·서버) 조달이 필요했고 Nvidia 신용 보강 지연이 배경(WSJ·TechCrunch 인용). Caterpillar는 발전기 2GW 수주(약 $34억, 수주잔고 $780억의 약 4%)로 약 -8%, CNBC 집계 CoreWeave -6%, Nebius -약 10%, 노르웨이 Aker -5%. Siemens Energy 계약 취소도 AI 투자 우려 요인으로 거론. Nscale은 Anyscale 인수도 철회.",
-      "url": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+      "t": "필라델피아반도체지수 -3.1%… Nvidia -3.07%(시총 $3조 하회)·Micron -2.26%·Broadcom -0.76%",
+      "m": "SOX 8,886.1(-3.1%), Nvidia 123.62달러(-3.07%), AMD -2.80%, TSMC(ADR) -2.35%, Micron 739.65달러(-2.26%), Broadcom 348.12달러(-0.76%). 12/11 SOX +4.2% 반등 후 하루 만에 반락했고 SOX는 6/22 고점 대비 약 -37%(12/11 기준, CNBC). BofA·Evercore의 Nvidia 목표가 하향, Klay Group은 Nvidia가 2027 매출 성장 전망을 75%→55~60%로 낮추면 업종 바닥 확인에 도움이 될 수 있다고 언급(CNBC). Micron은 12/17 실적 대기.",
+      "url": "https://en.sedaily.com/world/2026/12/15/chip-index-tumbles-3-percent-as-nvidia-market-cap-slips"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "Anthropic(Claude 개발사) -1.92% 116.20달러… Rosenblatt Buy 개시로 장중 122.36달러까지 올랐다가 반락, Russell 12/11·락업 12/15·Nasdaq-100 12/21",
-      "m": "12/10 종가 116.20달러(-2.27달러, -1.92%; StockAnalysis 'At close 4:00pm', 12/9 종가 118.47 확정), 시간외 114.75(-1.25%). 장중 +3.3%(122.36, 52주 고점 128.27 근접)는 Rosenblatt의 Buy 개시와 Nasdaq-100 편입 기대 때문이었으나 Nscale 소식과 시장 급락에 상승분을 반납. Evercore 목표가 $160. 일정: FTSE Russell 편입은 12/11 마감 후(12/14 개장 효력), 락업 해제 12/15(약 $360억), Nasdaq-100 편입 12/21 개장 전(JPMorgan 추정 패시브 매수 약 $127억), Nasdaq-100 연례 재편 결과는 12/11 마감 후 발표. 5개 주 재무책임자의 편입 연기 요청에 대한 Nasdaq·FTSE Russell의 입장은 확인하지 못함. CEO Dario Amodei는 TIME 올해의 인물로 선정(Benzinga 헤드라인).",
-      "url": "https://stockanalysis.com/stocks/ant/"
+      "t": "네오클라우드 자금조달 우려 지속… Evercore '네오클라우드 연계 Nvidia 매출 29%', CoreWeave 투자등급 $43억 대출 종결",
+      "m": "Evercore ISI는 네오클라우드 프로젝트가 Nvidia 매출 약 $2,110억(29%)에 해당하고 CoreWeave·Nebius·Firmus가 $1,230억을 차지한다고 추정, Nscale의 West Virginia 1.37GW Monarch 프로젝트는 금융 미확정 상태(Anthropic(Claude 개발사) 연계 약 $450억 계약 부지). 반면 CoreWeave가 고객 계약을 담보로 한 $43억 투자등급 대출을 종결해 Nebius가 +2% 상승(12/14 장중 기사), 고객 계약 기반 차입은 여전히 저렴하게 가능하다는 해석. Nscale 금융 종결 목표는 2027년 1분기.",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-rises-2-coreweave-investment-164238089.html"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "Oracle -2.60% 96.76달러… 장중 103.84달러까지 오른 뒤 반락, CDS 비용이 하이일드 스프레드 상회(Bloomberg)",
-      "m": "12/10 종가 96.76달러(Google Finance), 시간외 96.41. TD Cowen $240→$180(Buy), Guggenheim Buy·$400 유지, Baird $215. Bloomberg 인용으로 Oracle 부도 보험 비용이 평균 하이일드 채권의 추가 스프레드보다 높음(12/4 5년 CDS 384.87bp 사상 최고; 12/10 CDS 수치는 확인하지 못함). 채권단 소송, Project Jupiter 데이터센터 금융 부담 보도. 12/14 실적. S&P BBB-.",
-      "url": "https://www.marketbeat.com/instant-alerts/analyst-oracle-nyse-orcl-stock-price-target-lowered-at-td-cowen-2026-12-10/"
+      "t": "Anthropic(Claude 개발사) +1.29% 123.21달러… 인수 주관사 조용기간 종료로 Buy 개시 잇따라, 12/15 락업 해제 대기",
+      "m": "12/14 종가 123.21달러(+1.57달러, +1.29%; Motley Fool 장 마감 후 시세표, 전일 121.64. Google Finance 애널리스트 상승여력으로 역산한 약 123.2와 일치). 야간 -3.65%(117.20)까지 밀렸다가 반등 마감. 최소 9개(BigGo는 20개 이상) 증권사가 Buy 계열로 개시: Goldman Sachs Buy $164, Morgan Stanley Overweight $175(Top Pick), J.P. Morgan Overweight $175, BMO Outperform $150, Citi $185, Deutsche Bank $170 등(목표가 $140~$185). 일정: Russell 1000·Top 200 편입 12/14 개장부터 적용, 12/15 락업 해제 약 3.03억 주(약 $350~370억, 유통물량 약 25%), 1/5 추가 3.03억 주, 12/21 개장 전 Nasdaq-100 편입 예정(JPMorgan 추정 패시브 매수 약 $127억).",
+      "url": "https://www.gurufocus.com/news/9254922/anthropic-ant-draws-overweight-initiations-from-jp-morgan-and-morgan-stanley"
     },
     {
       "cor": "ENERGY",
-      "t": "유가 12/10 정산가 미확인… 12/9 정산 Brent 89.70달러(2주 이상 최저 종가)·WTI 82.01달러, 美 원유 5주 연속 재고 증가",
-      "m": "12/10 정산가는 확인하지 못함. 12/10 장중 Brent 89.6~90.4달러, WTI 81.8~82.75달러 등락. 12/9 정산(Reuters 인용): Brent 89.70(-1.05달러, -1.16%), WTI 82.01(-0.28달러, -0.34%). EIA 상업 원유 재고 +240만배럴(5주 연속 증가, 4억2,460만배럴), 휘발유·정제유 재고도 크게 증가. 호르무즈 해협 상선 공격이 하방을 지지. Morgan Stanley는 2027년 공급 과잉을 이유로 유가 전망을 하향. 금은 약 -1.7%로 3,770달러(장중).",
-      "url": "https://www.thestar.com.my/business/2026/12/10/oil-settles-lower-on-hefty-us-crude-stock-build"
+      "t": "유가 12/14 정산 Brent 84.78달러(+0.01)·WTI 77.52달러(+0.4%)… 8월 이후 최저 부근 소폭 반등",
+      "m": "12/14 정산(Reuters 인용, The Circuitry 단일 출처): Brent 84.78달러(+1센트), WTI 77.52달러(+32센트, +0.4%). 12/11 정산 Brent 84.77(-6.00%)·WTI 77.20(-5.75%)과 정합하며 주간 -7% 이상. 호르무즈 해협 인근 유조선 공격과 후티의 사우디 시설 공격 주장(피해 미확인), 사우디 11월 생산 감소가 지지 요인이고 2027 공급과잉 전망과 OPEC의 2026 수요 증가 전망 하향이 압박 요인. IEA는 공급과잉 전망을 축소. Goldman은 걸프 생산 부진 지속 시 2027 Brent $140 가능성을 경고.",
+      "url": "https://thecircuitry.to/article/brent-settles-at-8478-and-wti-at-7752-near-four-month-lows-mxnshi1a"
     },
     {
       "cor": "AUTOS",
-      "t": "Tesla -0.37% 347.74달러(12/9 349.02)… SpaceX 합병 무산 후 5거래일 -18%, BNP Paribas 'Underperform'",
-      "m": "12/10 종가 347.74달러(-0.37%; MarketAlleys, 시간외 347.87), 12/9 종가 349.02(-4.30%) 확정. 5거래일 -18.07%. 합병 협상에서 SpaceX는 프리미엄 약 10%, Tesla 위원회는 30%를 요구했다고 CNBC가 보도(Electrek 인용). BNP Paribas Exane은 Tesla를 Underperform으로 하향, Arete는 Neutral·목표가 $340으로 개시. Ford는 12/9 11.52달러, 12/10 완성차 종가는 확인하지 못함.",
-      "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock/"
+      "t": "Tesla +4.15% 363.66달러 반등(종가 출처별 상이)… Musk 'AI4 로보택시 가능'·中 FSD 구독 노출, SpaceX 합병 무산 후 -15% 만회",
+      "m": "종가 확정 필요: Investing.com 일별 이력 363.66달러(+4.15%, 거래량 3,449만주), MarketAlleys 362.57(+3.84%), JKN 364.19(+4.30%). 12/11 종가 349.17. 상승 요인: Musk의 'AI4 탑재 차량은 모두 로보택시 가능' 발언, Tesla 글로벌 사이트의 중국 FSD(Supervised) 구독 지역 추가, DZ Bank Buy 재확인, FSD v15·Cybercab 마이애미 확대(Invezz·Tickeron). 12/4 410.65에서 12/11 349.17까지 약 -15% 후 반등(EVShift). Ford는 오후 3시 11.62달러(-0.5%, 종가 미확인).",
+      "url": "https://www.investing.com/equities/tesla-motors-historical-data"
     },
     {
       "cor": "TELECOM",
-      "t": "Comcast -3.28% 26.28달러·Charter 약 -3%… 전일 AT&T 광케이블 경고발 케이블주 급등분 일부 반납",
-      "m": "Comcast 종가 26.28달러(-0.89달러, -3.28%; Morningstar). 종가 미확인(오후 3시 기준 GuruFocus): Charter -3.2%, Verizon -1.3%, T-Mobile -1.0%, AT&T -0.2%(약 22.34달러). 12/8 AT&T CEO의 4분기 광케이블 둔화 발언으로 Charter +11.48%(178.39), Comcast +8.55%(27.31) 급등한 뒤 조정. Lumen은 -10.7%로 낙폭이 더 컸음(개별 뉴스 없음).",
-      "url": "https://www.gurufocus.com/news/9250989/lumen-lumn-stock-is-down-107-today-in-broad-market-selloff"
+      "t": "통신주 고유 뉴스 없음… 장중 Verizon·AT&T 소폭 상승(종가 미확인), 유럽 통신주 강세",
+      "m": "종가 미확인(MarketBeat 장중 스냅샷, 거래량 부분치): Verizon 48.52달러(+0.58), AT&T 22.64달러(+0.11, 12/11 종가 22.53). Comcast·Charter·T-Mobile의 12/14 종가는 확인하지 못함(Charter 10:08 ET 176.43). 유럽에서는 통신주가 STOXX600 내 상승 업종(Reuters). 12/8 AT&T CEO의 4Q 광케이블 둔화 발언 이후 Charter +11.48%·Comcast +8.55% 급등분의 조정 여부는 미확인.",
+      "url": "https://www.marketbeat.com/instant-alerts/list-best-telecom-stocks-worth-watching-december-14th-2026-12-14/"
     },
     {
       "cor": "KP",
-      "t": "KOSPI +1.71% 5,351.09 마감(전일 -1.27% 반등), Nikkei +0.77% 59,814.04… 미국 급락 이전 장세",
-      "m": "KOSPI 5,351.09(+90.21p, +1.71%, 거래대금 19.9조원), KOSDAQ 733.78(+1.26%), KOSPI200 +1.88%. 삼성전자·SK hynix 상승, 기관 순매수·외국인 순매도, 원화는 달러 대비 약세. Nikkei225 59,814.04(+0.77%), Topix 3,894.61(+0.61%). 한국·일본 장은 미국 장중 급락(12/10 한국시간 밤) 이전에 마감돼 반영되지 않음.",
-      "url": "https://en.sedaily.com/market/2026/12/10/kospi-tops-5400-on-samsung-sk-hynix-gains-before-closing-at"
+      "t": "KOSPI +1.32% 5,131.24 마감(전 거래일 -5.36% 급락 후 반등), Nikkei225 +1.94% 58,683.56",
+      "m": "KOSPI 5,131.24(+66.92p, +1.32%), 12/11 -5.36%(5,064.32) 급락 이후 반등했으나 장중 +2.2%대(5,163 시가, 고점 +2.22%)에서 상승폭 축소. SK hynix +2% 이상. Nikkei225 58,683.56(+1,118.95p, +1.94%; 12/11 57,564.61, -3.76%), 장중 +2.59%(59,053) 후 상승폭 축소, SoftBank 약 +6%. 한국·일본장은 미국 12/14 장(한국시간 12/15 새벽) 이전에 마감해 미국 반락은 반영되지 않음.",
+      "url": "https://www.techflowpost.com/en-US/newsletter/149673/japan-south-korea-stock-markets-close-higher"
     }
   ]
 }
