@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "items": [
     {
       "t": "NVDA",
-      "h": "Nvidia, 137.77달러(+11.75%) 급등… Anthropic(Claude 개발사)향 $170억 칩 판매 협의 보도·Trump의 대중 칩 판매 용인 발언, Lutnick 청문회서 Huang 옹호",
-      "m": "종가 137.77달러(+11.75%, +14.49, 전일 123.28; Motley Fool 4:00 PM ET 시세·Yahoo 이력·Swingfolio 일치), 거래량 약 3.8억 주, 장중 130.39~138.46. 11/23 이후 최대 상승. 재료: (1) Bloomberg — Anthropic(Claude 개발사)이 Goldman·Apollo·Blackstone 주선으로 약 $170억을 차입해 Nvidia 칩을 구매하는 협의 중, Nvidia가 칩 미래가치 보증으로 약 25%를 보강(Nvidia의 $5,000억 금융 프로그램 첫 사례, 'circular financing' 비판 병존, 협의 초기 단계로 금액·구조 미확정). (2) Trump가 중국에 성능 낮은 AI칩 판매를 환영한다고 언급(Benzinga 인용). (3) Senate Banking 청문회에서 Lutnick 상무장관이 'Huang이 Megaspeed의 밀수를 알았다고 생각하지 않는다'고 옹호, Alice Huang·Kang Wei 기소 임박을 언급, Nvidia가 비군사 용도로 H200 12.7만 개를 판매했다고 설명. Wells Fargo는 목표가 $250→$200(Overweight 유지). 크레딧 시사점: 대중국 규제·지배구조 이슈(SEC·DOJ·Commerce 조사, 집단소송)는 지속, Moody's Aa1 안정적(11/25 확인), S&P CreditWatch Negative(AA)의 금일 변동은 미확인. 종가 출처 차이: Motley Fool 본문·Google Finance 137.94~137.95(+11.90%)는 상이해 137.77 채택, Yahoo UK 138.21은 부분 거래량 행이라 제외.",
-      "url": "https://www.fool.com/investing/2026/12/17/why-nvidia-stock-just-popped/"
+      "h": "Nvidia, 141.22달러(+2.50%) 3거래일 연속 상승… Anthropic(Claude 개발사)향 $170억 칩 금융 협의 후속, Raymond James 'Strong Buy' 유지",
+      "m": "종가 141.22달러(+2.50%, +3.45, 전일 137.77; Nvidia IR 4:00 PM·Investing.com·StockAnalysis·Finviz 일치), 장중 134.57~141.72, 거래량 약 3.8억 주, 12/16 저점(118.25) 대비 +19%이나 52주 고점 243.37 대비 -42%. 재료: (1) 12/16 Reuters·Bloomberg 보도 후속 — Anthropic(Claude 개발사)이 Blackstone·Apollo·Goldman과 약 $170억 차입을 협의 중이며 Nvidia의 $5,000억 금융 플랫폼 첫 사례, Huang이 담보 보강(최대 25%) 옵션을 언급한 바 있음, 협의 초기 단계로 금액·구조 변경 가능. (2) Raymond James가 12/18 'Strong Buy' 의견 유지(StockInvest). (3) 장 초반 135.51(-1.64%, 10:06 ET)까지 밀렸다가 Micron 급락에도 반등 마감. 대중국 이슈: 일부 매체(The CODEW)는 Nvidia가 H200의 중국 출하를 중단했고 베이징이 구매를 만류한다고 전하나 단일 출처이며 12/17 Lutnick 청문회 발언(H200 12.7만 개 판매)과 상충해 미확인. 크레딧 시사점: Moody's Aa1 안정적(11/25 확인), S&P CreditWatch Negative(AA)의 금일 변동은 확인하지 못함, Nvidia 보증 확대는 우발채무 증가 요인.",
+      "url": "https://www.marketscreener.com/news/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips-source-says-ce7850dcda8df126"
     },
     {
       "t": "ORCL",
-      "h": "Oracle, 120.01달러(+6.75%) 3일 연속 랠리… 5년 CDS는 370bp대, 신용등급 BBB-(S&P)·Baa2 부정적(Moody's) 유지",
-      "m": "종가 120.01달러(+6.75%, 전일 112.42; Yahoo 이력 거래량 4,217만 주·GuruFocus 16:15 '+6.8%' 일치), 주간 +24.0%이나 52주 고점 250.25 대비 여전히 낮고 연초 대비 -37.6%. 재료: 반도체·AI 전반 랠리(중국향 칩 수출 확대 보도), Goldman은 Buy 유지·목표가 $206→$184로 하향하며 약 12개월 내 FCF 흑자 전환 경로 제시. Motley Fool: FY2030까지 AI 투자 자금조달 완료라는 회사 설명은 고객 선지급·벤더 금융·고객 제공 하드웨어에 의존. RPO $6,380억, 신규 하이퍼스케일러 계약 약 $420억(Google·Meta 등), FQ2 매출 +38%($221억)·OCI +146%. 크레딧: 5년 CDS 373bp(12/16 Reuters/LSEG, 전년 대비 +162%)이며 제공처별 수치 차이(384bp 등) 존재, 2035년 5.20% 채권 indicative bid 77.65·수익률 8.93%(Bondsupermart 12/17 3:56pm ET). 등급: S&P BBB-(7/9 하향, 안정적), Moody's Baa2(부정적), Fitch BBB. Polymarket은 12/31까지 투기등급 강등 확률 5%로 반영(Benzinga). 종가 출처 차이: JKN 118.81·El Fondo 118.72는 장중가, Fool 120.46은 1:52pm 시세라 제외.",
-      "url": "https://www.fool.com/investing/2026/12/17/why-oracle-stock-is-up-today/"
+      "h": "Oracle, 120.46달러(+0.37%)로 6거래일 연속 상승(누적 +24.5%)… FCF 흑자 전환은 FY2028 하반기 이후, 신용등급 BBB-/Baa2 부정적 유지",
+      "m": "종가 120.46달러(+0.37%, +0.45, 전일 120.01; Yahoo·Investing.com·Morningstar·StockAnalysis 일치, Fool 표기 +0.38%), 장중 118.64~121.47, 거래량 약 4,480만 주(Yahoo, 제공처별 2,690만~4,480만 상이), 52주 고점 250.25 대비 -52%, 연초 대비 -37.4%. 재료: (1) Motley Fool — 클라우드 인프라 매출 +146%($100억)에도 현금 소진 지속, 회사는 양(+)의 FCF를 FY2028 하반기 이후로 전망. (2) FQ2 매출 $221억 +38%, 분기 중 주식·선순위채로 $200억 조달(24/7 Wall St). (3) 미 규제당국이 $1,650억 규모 OpenAI 캠퍼스용 가스 파이프라인을 승인했다는 TipRanks 헤드라인(12/17, 본문 미확인). (4) Goldman 목표가 $184(Buy)·평균 목표가 $204. 크레딧: 12/18 CDS 신규 수치는 확인하지 못함 — 최근 확인치 373~374bp(12/15~16, S&P Global MI·Reuters/LSEG), 기록치 384.87bp(12/4, Markit), 2031년 만기 채권 수익률 8.47%(12/4). S&P BBB-(최저 투자등급), Moody's Baa2 부정적, Fitch BBB. OpenAI 신용한도 증액 난색 보도는 2차 출처(roic.ai 등)만 확인.",
+      "url": "https://www.fool.com/coverage/market-movers/2026/12/18/why-oracle-stock-surged-over-20-this-week/"
     },
     {
       "t": "META",
-      "h": "Meta, 703.80달러(+3.82%) 반등 지속… Louisiana 규제당국, Entergy 가스발전 7기(약 $150억) 승인으로 최대 데이터센터 전력 제약 해소",
-      "m": "종가 703.80달러(+3.82%, +25.89, 전일 677.91; Motley Fool 4:00 PM ET 시세·GuruFocus 16:05 일치), 장중 고가 712.45, 52주 고점 779.82 대비 -9.7%. 재료: Louisiana PSC가 Entergy의 가스발전소 7기(약 $150억, 5.2GW) 건설계획을 승인 — Meta 최대 데이터센터용이며 기승인 3기에 추가, 비용은 전액 Meta 부담(Investing.com). 시장 전반 AI 랠리(나스닥 +4.1%)가 동행. 크레딧 시사점: 전력 제약 해소는 설비투자 실행 가능성을 높이는 반면 비용 전액 부담 구조로 자금수요 확대, 2026 설비투자 가이던스 $1,350~1,450억, 리스 포함 총부채 약 $1,148억(Kalkine). COO Javier Olivan 12/14 1,466주($101만) 매도. 12/16 4개 주 검찰총장 소송 피소 대상 포함은 12/16 파일 참조. S&P Global의 Meta 'AA-' 등급전망 부정적 조정은 보도됐으나 조치일 미확인.",
-      "url": "https://ca.investing.com/news/stock-market-news/why-is-meta-platforms-stock-surging-today-93CH-5019319"
+      "h": "Meta, 712.46달러(+1.23%) 마감… 청소년 보호 규정 단계적 적용 개시, 광고 타기팅용 'Interests' 커넥터 도입",
+      "m": "종가 712.46달러(+1.23%, +8.66, 전일 703.80; StockAnalysis·CNBC·MarketBeat·Morningstar 4:00 PM ET 일치), 장중 706.70~716.38, 시총 약 $1.85조, 52주 고점 779.82 대비 -8.6%. 재료: (1) Facebook·Instagram 청소년 안전 규정 단계적 적용 개시로 주가 상승(TipRanks, StockAnalysis 인용). (2) 광고 타기팅 개선용 'Interests' 커넥터 도입(TipRanks, CNBC 목록). (3) MarketBeat 뉴스 목록에 '법원, 소비자 사기 소송 기각 신청 불허' 헤드라인이 있으나 본문·일자는 확인하지 못함. (4) 12/15 프랑스 광고 관행 관련 약 3억 달러 규모 과징금 보도(Global News Select, Morningstar 목록). 참고: Yahoo 이력의 713.52는 거래량 7.98M의 부분 행이라 제외. 다음 실적 발표 2027년 1월 26일(추정). 크레딧 시사점: 소송·과징금 노출 확대 대비 2026 설비투자 가이던스 $1,350~1,450억 부담이 관건. S&P의 AA-(부정적 전망) 조정일은 이번에도 확인하지 못함.",
+      "url": "https://stockanalysis.com/stocks/meta/"
     },
     {
       "t": "GOOGL",
-      "h": "Alphabet, 279.92달러(+5.23%) 급반등… 6거래일 하락 마감 후 Gemini Titanium·AI 투자 우려 완화로 52주 저점(259.00) 이탈",
-      "m": "종가 279.92달러(+5.23%, +13.92, 전일 266.00; Motley Fool 4:00 PM ET 시세, MarketBeat 최종 거래가 일치), GOOG 275.29(+5.1%). 12/16 장중 52주 저점 259.00 후 반등. 재료: 12/16 공개한 사이버보안 AI 모델 Gemini Titanium 효과와 AI 인프라 투자 지속 확인(Jabil 등 서버 제조 수요, Motley Fool). Morningstar는 2027년 하이퍼스케일러 설비투자 약 $1.2조를 전망하면서 자금조달·규제 위험을 지적(Invezz). TickerSpark는 Piper Sandler의 투자의견 상향(Underweight→Overweight)을 재료로 보도했으나 다른 요약(Perplexity)은 Overweight 유지·목표가 $342로 기재해 상충 — 미확인. 재무: 분기 설비투자 $514억 > 영업현금흐름 $423억(FCF 적자)은 12/16 파일 참조. 종가 출처 차이: StockAnalysis 279.36(2:09pm ET), Invezz 279.79는 장중가라 제외.",
-      "url": "https://invezz.com/news/2026/12/17/alphabet-stock-rebounds-as-gemini-launch-offsets-concerns-over-ai-spending-slowdown/"
+      "h": "Alphabet, 282.49달러(+0.92%) 반등 지속… Oppenheimer, 검색 매출 추정 하향(Outperform·목표가 $355 유지)",
+      "m": "종가 282.49달러(+0.92%, +2.57, 전일 279.92; Yahoo·StockAnalysis·Marketchameleon·Cryptonomist 일치), GOOG 278.61(+1.21%), 장중 276.03~283.27, 시총 약 $3.47조, 52주 고점 408.61 대비 -31%. 재료: (1) Oppenheimer가 AI 수익화 지연(일시적 역풍)을 이유로 2027·2028년 검색 매출 추정치를 하향하되 Outperform·목표가 $355 유지(StockAnalysis). (2) 증권 집단소송 참여 독려 공지(Rosen, 12/18) 지속. (3) 마감 후 보도: 미국 4개 주가 Alphabet을 상대로 소송(Cryptonomist 인용, 원문 미확인). (4) 52주 저점 259.00(12/16) 이후 5거래일 +5.2%(DappGo). 크레딧 시사점: 분기 설비투자($514억)가 영업현금흐름($423억)을 상회하는 구조(12/16 파일 참조)에서 검색 수익화 둔화 가능성은 FCF 가시성에 부담. Moody's Aa2 안정적.",
+      "url": "https://stockanalysis.com/stocks/googl/"
     },
     {
       "t": "MU",
-      "h": "Micron, 859.81달러(+7.24%) 마감 후 FQ1 실적 발표… 매출 $636억·FQ2 가이던스 $680억, 자사주 매입 $360억 증액에도 시간외 -5~6%",
-      "m": "정규장 종가 859.81달러(+7.24%, +58.02, 전일 801.79; Investing.com·Stocktitan 일치), 시간외 806.8~818.35(-5%~-6.3%, 제공처·시점별 상이). FQ1(12/3 종료): 매출 $636.1억(예상 $621.2~621.6억, 전분기 $542.3억, 전년 $136.4억), 비GAAP EPS $39.93(예상 $38.44~38.47), GAAP 순이익 $472.1억, 매출총이익률 약 87%, 영업현금흐름 $482.5억, 설비투자(순) $117.3억, 조정 FCF $365.2억. FQ2 가이던스: 매출 $680억±$15억(컨센서스 $675억, 일부 전망은 $700억 초과), 비GAAP EPS $43.50±$1.00. 자사주 매입 한도 $360억 증액(예상 약 $150억), 분기배당 $0.15. 2027 HBM 공급은 완판, 첫 커스텀 HBM5 프로그램 발표, HBM 시장 2027년 약 $2,000억 전망. FQ2 설비투자는 FQ1과 유사해 상반기 약 $240억(기존 추정 하회), 하반기는 이보다 증가. FY27 영업비용 약 $30억 증가 예상. 시간외 하락은 이미 52주 고점 부근까지 오른 기대치 반영으로 해석(Yahoo Finance). 12/16 Apple $85억 계약은 12/16 파일 참조.",
-      "url": "https://www.globenewswire.com/news-release/2026/12/17/3424043/14450/en/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027.html"
+      "h": "Micron, 806.37달러(-6.22%) 마감… 기록적 FQ1 실적에도 수출통제·중국 소비 약세·데이터센터 규제 언급에 장중 -11% 후 낙폭 축소",
+      "m": "종가 806.37달러(-6.22%, 전일 859.81; Motley Fool·Truthsayer·VLSI 일치), 장중 저점 767.60(10:20 AM, -10.7%대, Fool 표기 -11%+), 거래량 6,810만 주(3개월 평균 3,320만 주의 2배 이상). 전일 시간외 -5~6%에서 개장 전 -5~6%로 이어졌고 정규장 중 낙폭 일부 만회. 재료: Mehrotra CEO는 '수출통제 라이선스, 데이터센터 규제, 금융, 소비자 시장 약세를 계속 모니터링 중이며 수요 전망에 영향을 줬다'고 언급(Reuters·AP). Reuters: 스마트폰 출하 감소폭이 기존 예상보다 크고 PC 출하도 약세, NAND 가격·마진 전망이 약화. FQ1 매출 $636.1억(예상 $621억), 비GAAP EPS $39.93(예상 $38.3~38.5), FQ2 가이던스 매출 $680억±$15억·EPS $43.50(전일 파일 참조). 일부 매체는 중국 대형 IT 업체가 메모리 계약 축소를 추진한다고 전하나 단일 출처(VLSI)로 미확인. 연초 대비 3배 수준 급등 후 기대치 선반영 조정으로 해석(AP). 12/16 Apple $85억 계약은 12/16 파일 참조.",
+      "url": "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765"
     },
     {
       "t": "AVGO",
-      "h": "Broadcom, 389.05달러(+7.87%) 급등… Musk, SpaceX 자체 AI칩 보도 부인에도 반도체 랠리 동행·Wells Fargo 2027 톱픽, 10-K상 AI 리스 보증 최대 $720억",
-      "m": "종가 389.05달러(+7.87%, +28.37, 전일 360.68; GuruFocus 16:04 ET '+7.9%' 및 MarketBeat 계열 '+7.9%' 일치, 단일 계열 확인 한계), 주간 +20.6%, 52주 고점 495.00 대비 -21%. 종가 출처 차이: Investing.com 페이지의 전일 종가 387.84 표기(+7.53% 환산)와 JKN 382.63·Yahoo 12:15pm 380.79는 장중/시점 불명이라 389.05 채택하되 '확인 필요'. 재료: (1) Wells Fargo가 2027 톱 반도체 8종목에 지명, Hock Tan은 Tomahawk 7 스위치가 6보다 빠르게 확대될 것이라고 언급(24/7 Wall St). (2) 12/16 Reuters의 SpaceX-Broadcom AI칩 개발 보도에 Musk가 'not true'라 부인(CoinCentral·Blockonomi). (3) 10-K: AI 데이터센터 리스 보증 2건(상한 $290억·$430억, 합계 최대 $720억), 상위 5개 고객이 FY2026 매출의 50%(전년 40%) — 크레딧 관점 우발채무·고객 집중도 점검 필요(Blockonomi 단일 출처). 12/16 Samueli 매도(12/14, 631,624주)는 12/16 파일 참조.",
-      "url": "https://blockonomi.com/broadcom-avgo-stock-rises-as-musk-denies-spacex-ai-chip-report/"
+      "h": "Broadcom, 391.05달러(+0.51%) 마감… 장중 -2%대 약세 후 회복, 12/21 배당락($0.72), 12/17 종가 389.05 확정",
+      "m": "종가 391.05달러(+0.51%, +2.00, 전일 389.05; Motley Fool·Google Finance 4:00:01 PM·StockAnalysis·Finviz·Investing.com 일치), 장중 381.96~395.00, 거래량 약 1.0억 주(3개월 평균의 3배 이상), 주간 +11.5%, 시총 약 $1.87조, 52주 고점 495.00 대비 -21%. 전일(12/17) 종가 389.05(+7.87%)는 Investing.com·Finviz 전일종가로 확정(12/17 파일 '확인 필요' 해소). 재료: (1) Musk의 SpaceX-Broadcom AI칩 보도 부인('not true') 이후에도 AI 칩 수요·$1,250억 FY27 AI 매출 목표를 근거로 매수세 유입(Fool). (2) Micron 실적 후 반도체 매도 압력 속에서 초반 하락분 만회. (3) 분기배당 $0.72, 12/21 배당락(수익률 0.74%, FinanceFeeds). 크레딧 시사점: 10-K상 AI 데이터센터 리스 보증 2건(상한 $290억·$430억, 합계 최대 $720억) 및 상위 5개 고객 매출 비중 50%는 12/17 파일 기재와 동일하며 원문 확인은 못함.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/"
     },
     {
       "t": "AMZN",
-      "h": "Amazon, 259.43달러(+3.65%) 마감… NYC 의회 Delivery Protection Act 41-8 통과, Jassy 'AWS·리테일 각각 연 매출 $1조 가능' 발언",
-      "m": "종가 259.43달러(+3.65%, +9.14, 전일 250.29; MarketScreener 4:00 PM ET 'Market Closed'·Unusual Whales·Motley Fool 시세 일치), 거래량 4,736만 주, 장중 고가 260.30. 재료: (1) Jassy CEO가 All-In Podcast에서 AWS와 리테일이 향후 10~20년 내 각각 연 매출 $1조를 넘을 수 있다고 발언(MarketScreener·Investing.com). (2) 뉴욕시 의회가 배송업체 면허·규제를 도입하는 Delivery Protection Act를 41-8로 통과 — 노조는 Amazon의 DSP 모델을 사실상 종료시키는 법안이라 주장, Amazon은 '모든 옵션을 검토 중'이며 배송 거점을 시 밖으로 이전할 수 있다고 경고(Unusual Whales). (3) 12/16 AWS-STMicro 레이저 공급계약 및 Wells Fargo 목표가 $360(12/14) 지속. (4) Anthropic(Claude 개발사)의 $170억 칩 차입 협의 보도로 AI 인프라 투자 신뢰가 회복되며 동행 상승(Tickeron). 크레딧: AA(S&P) 안정적 유지, 상기 법안의 재무 영향은 미공개.",
-      "url": "https://unusualwhales.com/news/nyc-council-passes-delivery-protection-act-amazon-2026-12-17"
+      "h": "Amazon, 264.38달러(+1.91%) 마감(주간 +4.75%)… Zipline과 드론 배송 제휴, 'Sprout' 가정용 로봇 개발자 출하 보도, NYC 배송법 대응",
+      "m": "종가 264.38달러(+1.91%, +4.95, 전일 259.43; StockAnalysis·CNBC·Marketchameleon·Stocks Downunder 일치), 장중 258.89~266.71, 거래량 약 5,600만 주(Marketchameleon; StockAnalysis 8,960만 주 등 제공처별 상이), 시총 약 $2.86조, 52주 고점 287.20 대비 -8%. 재료: (1) 경쟁사 Zipline과 드론 배송 확대 계약 체결(CNBC, 12/18). (2) 가정용 로봇 'Sprout'을 연구자·개발자에게 수백 대 출하했다는 보도로 장중 +2%(TipRanks). (3) 뉴욕시 의회가 41-8로 통과시킨 Delivery Protection Act(라스트마일 배송업체 면허제)에 대해 Amazon은 법적 대응을 지지한다는 입장이며, 계약 배송 거점의 시 외곽 이전과 주문당 최대 $5 수수료 부과 가능성을 언급(CoinCentral·StockAnalysis). 법안은 시장(Mamdani)에게 이송된 상태. 크레딧 시사점: 12/17 보도 기준 FCF 약 -$470억, 설비투자 $2,150억(Finexus 요약, 원문 미확인)으로 투자 부담 지속, AA(S&P) 안정적.",
+      "url": "https://stockanalysis.com/stocks/amzn/"
     },
     {
       "t": "SPCX",
-      "h": "SpaceX, 152.41달러(+3.53%) 반등… Musk, Broadcom과 AI칩 개발 보도 부인('not true'), 아동계좌 주식 배분 12/20 전후 개시",
-      "m": "종가 152.41달러(+3.53%, +5.20, 전일 147.21; Motley Fool 4:00 PM ET·Google Finance 일치), 거래량 1.135억 주, 장중 고가 152.71, 52주 범위 104.83~225.64, IPO 이후 -5%. 재료: Musk가 X에서 12/16 Reuters의 'Broadcom과 자체 AI칩 개발' 보도를 'not true'라고 부인 — 세부 설명은 없고 회사·Broadcom 확인 없음(CoinGabbar). 12/17 부모가 아동용 계좌를 신청하면 Musk 보유분에서 SPCX 1주를 배분하는 프로그램이 개시, 배분은 크리스마스 전 주 예상(GuruFocus). Starship Flight 16은 12/20(일) FAA 승인(12/16 파일 참조). 통신 경쟁: EchoStar 주파수 $170억 인수로 Starlink 모바일 확대 의지(Yahoo). 크레딧: Saturn Funding Trust $320억 채권 구조는 이전 파일 참조.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-spacex-rises-as-ceo-elon-musk-denies-ai-chip-report/"
+      "h": "SpaceX, 154.00달러(+1.04%) 마감, 거래량 1.35억 주… 12/20 Starship Flight 16(사상 첫 발사체·우주선 동시 포획 시도) 앞두고 TD Cowen 'Buy' 재확인",
+      "m": "종가 154.00달러(+1.04%, +1.59, 전일 152.41; StockAnalysis·TipRanks·Morningstar(153.97)·Finviz 일치), 장중 148.48~156.97(전일 대비 -2.6%~+3.0%), 시총 약 $2.09조, 52주 범위 104.83~225.64. 재료: (1) 일요일(12/20) 3:00 PM 개시 75분 창으로 Starship Flight 16에서 부스터와 우주선 동시 포획 첫 시도 예정 — 결과는 이번 기준일 이후(FinanceFeeds, 슬립 시 12/21~22). (2) TD Cowen이 Flight 16 앞두고 'Buy' 재확인(TipRanks). (3) Musk가 'Trump 계좌'에 SpaceX 주식을 증여할 수 있는 면제를 받았다는 보도(StockAnalysis 헤드라인, 세부 확인 못함). (4) SpaceX가 BEAD 지원 대상 약 40만 개 지역을 연방 보조금 없이 Starlink로 연결하겠다고 제안, 납세자 $6억 이상 절감 주장(Finviz 인용). (5) EchoStar 인수 건 포함 모바일 확대 경쟁은 통신 섹터 참조. Musk의 Broadcom 칩 보도 부인은 12/17 파일 참조.",
+      "url": "https://financefeeds.com/spacex-spcx-stock-154-saturday-starship-dual-catch-attempt-before-monday-bull-170-bear-144/"
     },
     {
       "t": "AAPL",
-      "h": "Apple, 328.73달러(+0.66%)로 6거래일 연속 하락 마감 종료… Citi 목표가 $365→$400 상향",
-      "m": "종가 328.73달러(+0.66%, +2.16, 전일 326.57; Motley Fool 4:00 PM ET 시세 단일 출처), 6거래일 연속 하락 후 반등(Motley Fool 서술). 12/16 종가 326.57은 9월 초 이후 최저 종가(24/7 Wall St, 전고점 358.54 대비 -8.9%). 재료: Citigroup이 Buy 유지·목표가 $365→$400 상향(Blockchain.News), Micron과의 $85억 메모리 계약(12/16) 및 기술주 반등 동행. 이날 Nasdaq +4.1% 대비 상승폭은 제한 — AI 설비투자 부담이 적은 방어주로의 수요가 반도체로 이동하는 모습(Motley Fool). 24/7 Wall St: 후행 PER 36배, 애널리스트 EPS 성장률 5% 전망. 12/16 Vision Pro 판매 축소(Bloomberg)는 12/16 파일 참조. Citi 상향은 단일 매체(Blockchain.News) 보도라 원문 확인 필요.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-apple-rises-amid-micron-deal-as-tech-stocks-rebound/"
+      "h": "Apple, 337.76달러(+2.75%) 급등… Micron $85억 메모리 계약·Houston Mac mini 조립 개시, S&P 500 상승분의 14.6% 기여",
+      "m": "종가 337.76달러(+2.75%, +9.03, 전일 328.73; Motley Fool·Yahoo·CNBC·Morningstar·TechI 일치), 장중 326.33~338.80, 거래량 약 1.46억 주(3개월 평균의 3.3~3.4배, 쿼드러플 위칭·Nasdaq-100 리밸런싱 영향), 시총 약 $4.9조, 52주 고점 360.83 대비 -6.4%, 6거래일 연속 하락분의 약 41% 회복. 재료: (1) Micron과의 $85억 규모 미국산 메모리 공급 확대(12/16 발표) 소화 및 연말 수요·AI 로드맵 관심(Fool). (2) Houston에서 M6·M5 Pro 탑재 Mac mini 조립 개시 — Cook은 '자랑스러운 이정표', $6,000억 미국 투자 약속의 일환(Yahoo/CNBC 인용). (3) Dan Ives는 목표가 $400 유지, CNBC Carter Worth는 매도 권고(Benzinga). (4) 올해 Magnificent 7 중 최고 수익률(약 +21%), Bernstein의 '안전자산' 시각(MacDailyNews, 12/17 파일과 동일 근거). 이날 S&P 500 상승분의 14.6%를 Apple이 기여(Avalon Capital Research). 12/17 Citi 목표가 $400 상향은 12/17 파일 참조.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/"
     }
   ]
 }
