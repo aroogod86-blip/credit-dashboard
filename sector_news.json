@@ -1,101 +1,89 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "items": [
     {
       "cor": "MACRO/RATES",
-      "t": "뉴욕증시 4거래일 연속 상승",
-      "m": "S&P500 7,349.16(+0.66%), 다우 49,799.83(+0.45%), 나스닥 25,017.28(+0.52%), Russell2000 2,695.66(+0.32%), VIX 17.00",
-      "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+      "t": "4일 연속 상승 마감, 반도체發 하락",
+      "m": "S&P500 7,318.07(-0.42%), 다우 49,781.23(-0.04%), 나스닥 24,745.98(-1.08%), Russell2000 2,676.87. 11개 업종 중 9개는 상승",
+      "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
     },
     {
       "cor": "MACRO/RATES",
-      "t": "미 10년물 5% 재돌파, 1월 인상 확률 약 83%",
-      "m": "10년물 5.016%, 2년물 4.856%, 30년물 5.401%. 12/23(수) 11월 PCE 대기. 12/24 채권시장 14시 조기 마감",
-      "url": "https://www.briefs.co/news/10-year-treasury-yield-retakes-5-ahead-of-wednesday-s-pce-re/"
+      "t": "소비자신뢰 급락에도 10년물 5%대 유지",
+      "m": "12월 소비자신뢰 92.2(예상 103.7). 10년물 약 5.02%, 30년물 약 5.41%. 12/23 PCE·Q3 GDP 확정치 대기",
+      "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
     },
     {
       "cor": "US BANKS",
-      "t": "은행주 보합권, KBW 은행지수 153.49(+0.14%)",
-      "m": "12월 약세장 진입 이후 반등 시도. 지수는 8월 고점 대비 약 21% 낮은 수준",
-      "url": "https://indexes.nasdaq.com/Index/Overview/BKX"
+      "t": "AI 기반 사이버공격 우려 지속",
+      "m": "대형은행들이 중국 등 국가 연계 공격 가능성을 의심(12/17 WSJ 보도 재조명). 보안비용 증가 부담. 12/22 개별 종가는 미확인",
+      "url": "https://legalinsurrection.com/2026/12/defcon-one-banks-say-ai-supercharged-hackers-are-mapping-americas-financial-system/"
     },
     {
       "cor": "EU BANKS",
-      "t": "Lion Finance, 라트비아 Citadele 은행 지분 최대 90% 인수 합의",
-      "m": "Lion Finance Group 주가 +8.9%. STOXX600은 647.10(+0.52%) 마감",
-      "url": "https://www.el-fondo.com/en/news/stoxx-600-rises-052-on-wall-street-tech-gains"
+      "t": "ECB, RBI의 Addiko Bank 지분 과반 인수 승인",
+      "m": "남은 최대 규제 관문 통과",
+      "url": "https://www.rbinternational.com/en/investors/news/ir-releases.html"
+    },
+    {
+      "cor": "EU BANKS",
+      "t": "Eurosystem, 은행 단일 경기대응 자본버퍼 제안",
+      "m": "기존 2개 버퍼 통합안(12/21 발표). 적립 수준은 각국 당국이 결정",
+      "url": "https://crisismonitor.gr/en/2026/12/22/ecb-proposes-single-bank-capital-buffer/"
     },
     {
       "cor": "JP BANKS",
-      "t": "Mizuho 트레이딩 계정 손실 ¥3,764억 인식 보도",
-      "m": "BoJ 1.5% 인상분은 12/21 발효. 손실 건은 단일 뉴스레터 요약 기준으로 원공시 확인 필요",
-      "url": "https://tokyobrief.com/email/issue-2026-12-21"
+      "t": "고유 뉴스 없음",
+      "m": "참고: Nikkei225 -0.7%(반도체 약세)",
+      "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
     },
     {
       "cor": "INSURANCE",
-      "t": "Allstate, AI 기반 사이버공격 관련 집단소송 피소",
-      "m": "고객 개인·금융정보 보호 소홀 주장. 회사는 일부 서비스를 중단한 바 있음",
-      "url": "https://www.law360.com/insurance/articles/2569897"
+      "t": "Chubb, 중미 ASSA Seguros 약 $12억 현금 인수 합의",
+      "m": "파나마 기반, 중미 6개국 영업",
+      "url": "https://www.businessinsurance.com/"
     },
     {
       "cor": "INSURANCE",
-      "t": "Fitch: 사이버공격 반복 시 보험사 등급 하향 가능",
-      "m": "최근 한 달 미국 보험그룹 4곳 피해는 크레딧에 중대한 영향 없음. 향후 손실·영업중단 장기화 시 하향 압력",
-      "url": "https://www.commercialriskonline.com/cyberattacks-could-threaten-insurers-ratings-fitch/"
+      "t": "Fitch, Prudential Insurance 'A+' 확인·부정적 전망",
+      "m": "12/21 조치, 12/22 보도",
+      "url": "https://cbonds.com/news/4242681/"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "하원, AI칩 수출통제 법안 만장일치 가결",
-      "m": "331-0. 대통령 서명 대기. 중국은 강력 대응 방침",
-      "url": "https://www.yahoo.com/news/politics/articles/us-congress-passes-export-control-214324955.html"
+      "t": "SOX -4.57%(9,663), 수출통제 법안 여파",
+      "m": "12/10 이후 최대 낙폭, 50일선 이탈. 법안은 대통령 서명 전",
+      "url": "https://chipdispatch.com/articles/4-57-chip-stocks-suffer-worst-day-as-sox-loses-50-dma"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "SOX 반락: 10,125.62(-0.67%)",
-      "m": "전일 10,194.41 대비 하락. 다른 집계(10,002.08, -1.89%)와 상이해 확인 필요",
-      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
-    },
-    {
-      "cor": "TECH/SEMIS",
-      "t": "Anthropic(Claude 개발사), Nasdaq-100 편입 첫날 급락",
-      "m": "종가 $148.50(-4.24%), 장중 저점 $136.66. 편입 전 6거래일 연속 상승 후 차익실현. 경쟁 심화·인프라 비용·밸류에이션 부담 거론",
-      "url": "https://finance.yahoo.com/quote/ANT/"
-    },
-    {
-      "cor": "TECH/SEMIS",
-      "t": "OpenAI 칩 금융 대주, 조건 강화 요구(FT)",
-      "m": "일부 대주는 통상 5년 대신 3년 만기 요구. Broadcom 백스톱 보도와 연결. AI 인프라 벤더금융 리스크 점검 대상",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/why-broadcom-stepping-lenders-tighten-121829652.html"
+      "t": "Anthropic(Claude 개발사) -7.17%, 2거래일 약 11% 하락",
+      "m": "종가 $137.85, 장중 저점 $135.12. AI·반도체 매도, 지수 편입 수급 소멸, 2027년 1월 보호예수 해제 부담",
+      "url": "https://investor.anthropic.com/stock-quote/stock-quote/default.aspx"
     },
     {
       "cor": "ENERGY",
-      "t": "Brent $90.61(+0.66%), 유조선 공격 지속",
-      "m": "1월물 WTI $81.94(+0.85%), 2월물 $81.64. 호르무즈·바브엘만데브 공급 차질 우려와 2027년 공급과잉 전망 병존",
-      "url": "https://eurasiabusinessnews.com/2026/12/22/stock-market-today-december-21-2026-dow-sp-500-and-nasdaq-extend-rally-to-four-straight-gains/"
+      "t": "유조선 공격 확산에 유가 급등",
+      "m": "2월물 Brent $93.90(+$3 이상, 약 +3.6%), WTI $84.34. 걸프·홍해 공급 차질 우려",
+      "url": "https://globaleye24.com/news/oil-jumps-as-brent-settles-at-93-90-6566"
     },
     {
       "cor": "AUTOS",
-      "t": "GM +7.44%, Nasdaq-100 편입·Goldman 업황 전망",
-      "m": "Goldman은 글로벌 자동차 이익 20% 증가 전망. Ford도 $12.50(+5.40%) 상승",
-      "url": "https://benzinga.com/trading-ideas/movers/26/12/64357589/gm-stock-jumps-on-goldmans-auto-profit-call-and-nasdaq-100-debut-whats-going-on"
-    },
-    {
-      "cor": "AUTOS",
-      "t": "중국산 커넥티드카 금지법, 대통령 서명 대기",
-      "m": "의회 통과 완료(최소 2042년까지). 12/21 서명식이 거론됐으나 서명 확인 보도는 없음",
-      "url": "https://www.autobodynews.com/news/congress-sends-connected-vehicle-security-act-to-trump-with-repair-exemption-unchanged"
+      "t": "중국산 커넥티드카 금지법 서명 대기",
+      "m": "12/21 서명식 거론됐으나 12/22에도 서명 확인 보도 없음",
+      "url": "https://www.world-today-news.com/house-passes-15-year-ban-chinese-cars-sends-bill-president/"
     },
     {
       "cor": "TELECOM",
-      "t": "미 통신 3사 합작사, AST SpaceMobile을 위성 D2D 파트너로 선정",
-      "m": "AT&T·T-Mobile·Verizon 합작사와 원칙적 합의. 비독점, 재무조건 비공개, 상용서비스 2027년 목표",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-today-dec-21-ast-spacemobile-jumps-on-carrier-joint-venture-naming-it-direct-to-device-partner/"
+      "t": "버지니아대 라이선스 법인, AT&T·Broadcom에 특허침해 소송",
+      "m": "반도체 특허 3건 침해 주장",
+      "url": "https://robinhood.com/us/en/stocks/AVGO/"
     },
     {
       "cor": "KP",
-      "t": "고유 뉴스 없음 (KP 달러채 신규 발행·등급 뉴스 미확인)",
-      "m": "참고: KOSPI 5,290.34(+2.72%), 12월 1~20일 수출 호조. 삼성전자 +4.21%, SK hynix +1.80%, 현대차 +15.23%",
-      "url": "https://www.koreajoongangdaily.com/business/kospi-jumps-nearly-3-as-sentiment-rises-with-robust-export-data/13033873"
+      "t": "고유 뉴스 없음 (KP 달러채 발행·등급 뉴스 미확인)",
+      "m": "참고: KOSPI 5,173.41(-2.21%), 외국인 13거래일 연속 순매도. 삼성전자 -3.61%, SK hynix -5.21%",
+      "url": "https://en.sedaily.com/market/2026/12/22/foreigners-sell-for-13th-straight-session-kospi-ends-down-2"
     }
   ]
 }
