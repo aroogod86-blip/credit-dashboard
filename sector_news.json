@@ -1,89 +1,77 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "items": [
     {
       "cor": "MACRO/RATES",
-      "t": "4일 연속 상승 마감, 반도체發 하락",
-      "m": "S&P500 7,318.07(-0.42%), 다우 49,781.23(-0.04%), 나스닥 24,745.98(-1.08%), Russell2000 2,676.87. 11개 업종 중 9개는 상승",
-      "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+      "t": "증시 반등, Dow 첫 50,000 돌파·미중 무역휴전 연장",
+      "m": "S&P500 7,378.44(+0.82%), 다우 50,106.46(+0.65%), 나스닥 25,028.96(+1.14%), Russell2000 2,688.78. 무역휴전 2027년 7월까지 연장",
+      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
     },
     {
       "cor": "MACRO/RATES",
-      "t": "소비자신뢰 급락에도 10년물 5%대 유지",
-      "m": "12월 소비자신뢰 92.2(예상 103.7). 10년물 약 5.02%, 30년물 약 5.41%. 12/23 PCE·Q3 GDP 확정치 대기",
-      "url": "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+      "t": "11월 근원 PCE 3.4%로 가속, 10년물 5.02%",
+      "m": "헤드라인 PCE 3.8%(예상 3.7%), 근원 3.4%(전월 3.3%). 10년물 약 5.02%, 2년물 4.86%",
+      "url": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
     },
     {
       "cor": "US BANKS",
-      "t": "AI 기반 사이버공격 우려 지속",
-      "m": "대형은행들이 중국 등 국가 연계 공격 가능성을 의심(12/17 WSJ 보도 재조명). 보안비용 증가 부담. 12/22 개별 종가는 미확인",
-      "url": "https://legalinsurrection.com/2026/12/defcon-one-banks-say-ai-supercharged-hackers-are-mapping-americas-financial-system/"
+      "t": "Citi·HSBC·JPM, 인도 NaBFID에 $10억 금융 지원",
+      "m": "Citi $4억, HSBC $3억, JPM $2억 참여. 재생에너지 인프라 자금",
+      "url": "https://finance.yahoo.com/energy/articles/citi-hsbc-jpmorgan-back-1-183342678.html"
     },
     {
       "cor": "EU BANKS",
-      "t": "ECB, RBI의 Addiko Bank 지분 과반 인수 승인",
-      "m": "남은 최대 규제 관문 통과",
-      "url": "https://www.rbinternational.com/en/investors/news/ir-releases.html"
-    },
-    {
-      "cor": "EU BANKS",
-      "t": "Eurosystem, 은행 단일 경기대응 자본버퍼 제안",
-      "m": "기존 2개 버퍼 통합안(12/21 발표). 적립 수준은 각국 당국이 결정",
-      "url": "https://crisismonitor.gr/en/2026/12/22/ecb-proposes-single-bank-capital-buffer/"
+      "t": "은행주 강세에 STOXX600 2주 최고",
+      "m": "장중 은행업종 +1.2%, Deutsche Bank +2.4%(09:29 GMT 기준, 종가 아님)",
+      "url": "https://www.aol.co.uk/articles/european-shares-rise-strength-banks-082004000.html"
     },
     {
       "cor": "JP BANKS",
       "t": "고유 뉴스 없음",
-      "m": "참고: Nikkei225 -0.7%(반도체 약세)",
-      "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+      "m": "3대 메가뱅크 관련 당일 신규 재료 미확인",
+      "url": "https://japan.co.jp/e/reports/japan-megabanks-profit-forecasts-interest-rates-2026.html"
     },
     {
       "cor": "INSURANCE",
-      "t": "Chubb, 중미 ASSA Seguros 약 $12억 현금 인수 합의",
-      "m": "파나마 기반, 중미 6개국 영업",
-      "url": "https://www.businessinsurance.com/"
-    },
-    {
-      "cor": "INSURANCE",
-      "t": "Fitch, Prudential Insurance 'A+' 확인·부정적 전망",
-      "m": "12/21 조치, 12/22 보도",
-      "url": "https://cbonds.com/news/4242681/"
+      "t": "고유 뉴스 없음",
+      "m": "참고: GTCR, 보험 소프트웨어사 Applied Systems 과반 지분 인수 합의(보험사 크레딧 영향 제한적)",
+      "url": "https://www.businessinsurance.com/gtcr-to-acquire-majority-stake-in-applied-systems/"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "SOX -4.57%(9,663), 수출통제 법안 여파",
-      "m": "12/10 이후 최대 낙폭, 50일선 이탈. 법안은 대통령 서명 전",
-      "url": "https://chipdispatch.com/articles/4-57-chip-stocks-suffer-worst-day-as-sox-loses-50-dma"
+      "t": "반도체 부분 반등, 수출통제 법안 거부권 가능성",
+      "m": "SOX 약 +1.7%(전일 -4.57%). Trump, 거부권 행사 가능성 배제하지 않음",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-may-veto-republican-ai-171423199.html"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "Anthropic(Claude 개발사) -7.17%, 2거래일 약 11% 하락",
-      "m": "종가 $137.85, 장중 저점 $135.12. AI·반도체 매도, 지수 편입 수급 소멸, 2027년 1월 보호예수 해제 부담",
-      "url": "https://investor.anthropic.com/stock-quote/stock-quote/default.aspx"
+      "t": "Anthropic(Claude 개발사) +10.92% 반등",
+      "m": "종가 $152.91. Jefferies 목표가 $165 유지 등 긍정적 분석과 최신 Claude 모델 기대. 데이터센터 건설 지연은 부담",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
     },
     {
       "cor": "ENERGY",
-      "t": "유조선 공격 확산에 유가 급등",
-      "m": "2월물 Brent $93.90(+$3 이상, 약 +3.6%), WTI $84.34. 걸프·홍해 공급 차질 우려",
-      "url": "https://globaleye24.com/news/oil-jumps-as-brent-settles-at-93-90-6566"
+      "t": "Brent -3.46% $90.65, 5일 연속 상승 마감",
+      "m": "Trump의 '당장 이란 공습 계획 없음' 발언. WTI -3.6%, 미국 원유재고는 예상 밖 증가",
+      "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"
     },
     {
       "cor": "AUTOS",
-      "t": "중국산 커넥티드카 금지법 서명 대기",
-      "m": "12/21 서명식 거론됐으나 12/22에도 서명 확인 보도 없음",
-      "url": "https://www.world-today-news.com/house-passes-15-year-ban-chinese-cars-sends-bill-president/"
+      "t": "Nissan, Honda와 통합 협의 재개·Toyota 지분 참여 논의",
+      "m": "Nissan ADR 10% 이상 급등. 현금흐름 압박과 내년 대규모 만기 도래가 배경",
+      "url": "https://www.investing.com/news/stock-market-news/toyota-and-nissan-discuss-hybrid-engine-supply-and-capital-alliance--nikkei-5102710"
     },
     {
       "cor": "TELECOM",
-      "t": "버지니아대 라이선스 법인, AT&T·Broadcom에 특허침해 소송",
-      "m": "반도체 특허 3건 침해 주장",
-      "url": "https://robinhood.com/us/en/stocks/AVGO/"
+      "t": "고유 뉴스 없음",
+      "m": "참고: AT&T·Verizon·T-Mobile의 AST SpaceMobile 합작 파트너 선정은 앞서 반영",
+      "url": "https://finance.yahoo.com/technology/articles/verizon-t-mobile-t-partner-033300083.html"
     },
     {
       "cor": "KP",
       "t": "고유 뉴스 없음 (KP 달러채 발행·등급 뉴스 미확인)",
-      "m": "참고: KOSPI 5,173.41(-2.21%), 외국인 13거래일 연속 순매도. 삼성전자 -3.61%, SK hynix -5.21%",
-      "url": "https://en.sedaily.com/market/2026/12/22/foreigners-sell-for-13th-straight-session-kospi-ends-down-2"
+      "m": "참고: KOSPI 5,223.44(+0.97%), 삼성전자 +1.06%, SK hynix -0.42%",
+      "url": "https://www.koreatimes.co.kr/economy/20261223/kospi-shrugs-off-wall-street-slump-as-korean-chip-stocks-stabilize"
     }
   ]
 }
