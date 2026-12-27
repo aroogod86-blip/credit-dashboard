@@ -1,77 +1,83 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
       "cor": "MACRO/RATES",
-      "t": "증시 반등, Dow 첫 50,000 돌파·미중 무역휴전 연장",
-      "m": "S&P500 7,378.44(+0.82%), 다우 50,106.46(+0.65%), 나스닥 25,028.96(+1.14%), Russell2000 2,688.78. 무역휴전 2027년 7월까지 연장",
-      "url": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html"
+      "t": "성탄 전일 조기 마감, 증시 상승",
+      "m": "S&P500 7,430.93(+0.71%), 다우 50,539.15(+0.86%), 나스닥 25,187.15(+0.63%)",
+      "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
     },
     {
       "cor": "MACRO/RATES",
-      "t": "11월 근원 PCE 3.4%로 가속, 10년물 5.02%",
-      "m": "헤드라인 PCE 3.8%(예상 3.7%), 근원 3.4%(전월 3.3%). 10년물 약 5.02%, 2년물 4.86%",
-      "url": "https://qz.com/treasury-yields-pce-inflation-hotter-expected-122326"
+      "t": "10년물 약 5.03%, 1월 인상 확률 약 85%",
+      "m": "신규 실업수당 청구 18.1만건(예상 19만건, 12/23 발표)",
+      "url": "https://1trader.com/en/forex-news-2026-12-24/"
     },
     {
       "cor": "US BANKS",
-      "t": "Citi·HSBC·JPM, 인도 NaBFID에 $10억 금융 지원",
-      "m": "Citi $4억, HSBC $3억, JPM $2억 참여. 재생에너지 인프라 자금",
-      "url": "https://finance.yahoo.com/energy/articles/citi-hsbc-jpmorgan-back-1-183342678.html"
+      "t": "Capital One, Cars.com 약 $9.93억 현금 인수",
+      "m": "자동차 금융 플랫폼 확장",
+      "url": "https://cbtnews.com/weekly-roundup-capital-one-buying-cars-com-for-993m-new-vehicle-payments-reach-record-high-ford-dealers-face-higher-floorplan-costs"
+    },
+    {
+      "cor": "US BANKS",
+      "t": "Fed, JPM·BofA GSIB 추가자본 2027년까지 2026년 수준 유지(12/21 발표)",
+      "m": "2027년 부담 증가 회피. 개정 최종규정은 2028/1/1 시행",
+      "url": "https://qz.com/fed-jpmorgan-bank-of-america-capital-surcharges-2027-122226"
     },
     {
       "cor": "EU BANKS",
-      "t": "은행주 강세에 STOXX600 2주 최고",
-      "m": "장중 은행업종 +1.2%, Deutsche Bank +2.4%(09:29 GMT 기준, 종가 아님)",
-      "url": "https://www.aol.co.uk/articles/european-shares-rise-strength-banks-082004000.html"
+      "t": "ECB 감독이사, AI 사이버공격에 따른 은행 서비스 차질 경고",
+      "m": "올해 유럽 은행의 사이버 사고 보고 90건(2025년 45건)",
+      "url": "https://dailytelegraph.co.nz/world/ecb-urges-europeans-to-stockpile-cash/"
     },
     {
       "cor": "JP BANKS",
-      "t": "고유 뉴스 없음",
-      "m": "3대 메가뱅크 관련 당일 신규 재료 미확인",
-      "url": "https://japan.co.jp/e/reports/japan-megabanks-profit-forecasts-interest-rates-2026.html"
+      "t": "BOJ, 3대 메가뱅크와 토큰화 중앙은행 화폐 결제 실험",
+      "m": "MUFG·Mizuho·SMBC 참여, 상용화 일정은 미정",
+      "url": "https://coinlaw.io/bank-of-japan-tests-blockchain-settlement/"
     },
     {
       "cor": "INSURANCE",
-      "t": "고유 뉴스 없음",
-      "m": "참고: GTCR, 보험 소프트웨어사 Applied Systems 과반 지분 인수 합의(보험사 크레딧 영향 제한적)",
-      "url": "https://www.businessinsurance.com/gtcr-to-acquire-majority-stake-in-applied-systems/"
+      "t": "1/1 재보험 갱신, 재물 캣 요율 최대 20% 하락 전망",
+      "m": "Citizens 분석. 재보험사 수익성 압박 요인",
+      "url": "https://www.reinsurancene.ws/"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "반도체 부분 반등, 수출통제 법안 거부권 가능성",
-      "m": "SOX 약 +1.7%(전일 -4.57%). Trump, 거부권 행사 가능성 배제하지 않음",
-      "url": "https://www.yahoo.com/news/politics/articles/trump-may-veto-republican-ai-171423199.html"
+      "t": "중국, 수출통제 법안 시행 시 단호한 대응 경고(12/25)",
+      "m": "중국 상무부 발표. 반도체 공급망 리스크",
+      "url": "https://www.globaltimes.cn/page/202612/1376915.shtml"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "Anthropic(Claude 개발사) +10.92% 반등",
-      "m": "종가 $152.91. Jefferies 목표가 $165 유지 등 긍정적 분석과 최신 Claude 모델 기대. 데이터센터 건설 지연은 부담",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
+      "t": "Anthropic(Claude 개발사) $157.05 사상 최고 종가(+2.71%)",
+      "m": "참고: 1/5부터 최대 3.03억주 매도 가능 물량 발생",
+      "url": "https://kalkine.com/news/artificial-intelligence/anthropic-nasdaqant-shares-climb-as-ai-and-tech-stocks-extend-year-end-rebound"
     },
     {
       "cor": "ENERGY",
-      "t": "Brent -3.46% $90.65, 5일 연속 상승 마감",
-      "m": "Trump의 '당장 이란 공습 계획 없음' 발언. WTI -3.6%, 미국 원유재고는 예상 밖 증가",
-      "url": "https://houseofsaud.com/brent-crude-falls-90-65-us-commercial-stocks-december-23-2026/"
+      "t": "Brent 약 $90.8, WTI 약 $80.9",
+      "m": "전일 급락 후 소폭 반등(단일 출처 수치)",
+      "url": "https://www.valueplays.net/2026/12/26/weekly-market-brief-dec-25-2026/"
     },
     {
       "cor": "AUTOS",
-      "t": "Nissan, Honda와 통합 협의 재개·Toyota 지분 참여 논의",
-      "m": "Nissan ADR 10% 이상 급등. 현금흐름 압박과 내년 대규모 만기 도래가 배경",
-      "url": "https://www.investing.com/news/stock-market-news/toyota-and-nissan-discuss-hybrid-engine-supply-and-capital-alliance--nikkei-5102710"
+      "t": "캐나다산 자동차·부품 50% 관세 시한(1/1) 임박",
+      "m": "행정명령 미서명, 협상 진전 시 연기 가능성 거론",
+      "url": "https://www.autoblog.com/news/trumps-50-auto-tariff-threat-puts-2027-car-prices-at-risk"
     },
     {
       "cor": "TELECOM",
       "t": "고유 뉴스 없음",
-      "m": "참고: AT&T·Verizon·T-Mobile의 AST SpaceMobile 합작 파트너 선정은 앞서 반영",
-      "url": "https://finance.yahoo.com/technology/articles/verizon-t-mobile-t-partner-033300083.html"
+      "m": "당일 신용 관련 신규 재료 미확인",
+      "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
     },
     {
       "cor": "KP",
       "t": "고유 뉴스 없음 (KP 달러채 발행·등급 뉴스 미확인)",
-      "m": "참고: KOSPI 5,223.44(+0.97%), 삼성전자 +1.06%, SK hynix -0.42%",
-      "url": "https://www.koreatimes.co.kr/economy/20261223/kospi-shrugs-off-wall-street-slump-as-korean-chip-stocks-stabilize"
+      "m": "참고: KOSPI 5,246.43(+0.44%), 외국인 순매도 전환",
+      "url": "https://en.sedaily.com/market/2026/12/24/kospi-pulls-back-at-5300-threshold-on-christmas-eve-closes"
     }
   ]
 }
