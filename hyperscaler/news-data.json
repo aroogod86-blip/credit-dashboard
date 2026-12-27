@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "items": [
     {
       "t": "NVDA",
-      "h": "SpaceX의 2027년 $2,500억 칩 주문 보도, 수출통제 법안 거부권 가능성",
-      "m": "종가 $140.81(+4.36%). NYT 보도 기준 주문 규모는 예상 매출의 약 1/3. Trump는 법안 서명 여부 미정(결정 시한 1/1)",
-      "url": "https://techstrong.ai/articles/spacex-eyes-250-billion-nvidia-chip-order-report/"
+      "h": "Trump, AI 칩 수출통제 법안 서명 방침 확인",
+      "m": "종가 $141.83(+0.72%). 거부권 행사 않겠다고 언급, 이행 세부는 대통령 재량 강조. 참고: S&P가 12/22 AA-·부정적 전망으로 하향",
+      "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
     },
     {
       "t": "ORCL",
-      "h": "AI 데이터센터 전환 위한 인력 감축 재조명",
-      "m": "종가 $117.82(-0.20%). 최근 회계연도 약 2.1만명(13%) 감축. 당일 신규 신용 재료는 제한적",
-      "url": "https://gurufocus.com/news/9268768/orcl-oracle-cuts-staff-as-ai-data-center-bet-grows"
+      "h": "인력 10만명 미만 감축 목표 보도 재부각",
+      "m": "종가 $120.04(+1.88%). Business Insider(12/21) 보도로 일부 경영진의 목표이며 회사 공식 발표는 없음",
+      "url": "https://www.schaeffersresearch.com/content/news/2026/12/24/oracle-stock-extends-rebound-on-extended-layoff-plans"
     },
     {
       "t": "META",
-      "h": "스마트 안경 개인정보 규제 확산, 네덜란드 판매금지 소송 12/24 판결",
-      "m": "종가 $730.22(-0.25%). 여러 국가 정부·법원·규제당국이 제한 검토",
-      "url": "https://www.investing.com/news/stock-market-news/meta-smart-glasses-could-face-dutch-ban-over-privacy-backlash-5102426"
+      "h": "네덜란드 법원, 스마트 안경 판매 즉시 중단 명령",
+      "m": "종가 $736.89(+0.91%). 네덜란드 거주자 영상의 AI 학습 활용도 금지. Meta는 항소 방침",
+      "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
     },
     {
       "t": "GOOGL",
-      "h": "Gemini Helium 반등 후 숨 고르기, AI 투자 부담 지속",
-      "m": "종가 $289.42(-0.17%). 2026년 CapEx $1,950~2,050억, 음(-)의 FCF, AI 답변의 검색광고 잠식 우려",
-      "url": "https://kalkine.com/news/technology/why-is-alphabet-nasdaqgoogl-stock-trading-lower-today-a-gemini-helium-rebound-takes-a-breather"
+      "h": "GM, Google Cloud·Gemini 기반 OnStar AI 비서 출시",
+      "m": "종가 $292.91(+1.21%). Cadillac Lyriq에 우선 적용",
+      "url": "https://www.cbtnews.com/cbt-automotive-newscast-december-24-2026/"
     },
     {
       "t": "MU",
-      "h": "ASML의 MATCH법 경고, 메모리 공급부족 심화 시 수혜 가능성",
-      "m": "종가 $771.03(-0.37%). 수출통제 강화가 메모리 업체에는 오히려 유리할 수 있다는 분석",
-      "url": "https://www.fool.com/investing/2026/12/23/asml-just-issued-a-major-warning-and-it-could-be-great-news-for-micron-investors/"
+      "h": "Wolfspeed 지분 9.6% 취득 공시",
+      "m": "종가 $760.19(-1.41%). 지분 $2억 포함 $6억 협력. 첨단 패키징 공장용 부지·클린룸 확보 목적",
+      "url": "https://www.gurufocus.com/news/9270762/micron-takes-96-wolfspeed-stake-for-200-million-what-does-it-get"
     },
     {
       "t": "AVGO",
-      "h": "Erste 'Buy' 상향, Michael Burry 매수 공개",
-      "m": "종가 $399.65(+2.75%). 참고: 10-K상 AI 랙 잔존가치보증 한도 $290억·$430억 2건(우발채무)",
-      "url": "https://aistockwire.com/blog/michael-burry-buys-broadcom-avgo-stock-leaps-calls-december-2026"
+      "h": "Burry 매수 공개 이후 보합, 당일 신규 재료 제한적",
+      "m": "종가 $398.38(-0.32%). Burry의 주식·LEAPS 매수(12/23 공개) 후속 보도",
+      "url": "https://www.tradingview.com/news/gurufocus:4566e7390094b:0-michael-burry-buys-broadcom-stock-calling-it-a-natural-winner-in-ai/"
     },
     {
       "t": "AMZN",
-      "h": "미국 데이터센터 누적 투자 $2,760억 이상 공개",
-      "m": "종가 $273.24(+0.15%). 지역 세수·제조업 기여를 강조한 회사 발표",
-      "url": "https://aboutamazon.com/news/company-news/amazon-data-center-investment-us-economy"
+      "h": "Vistra 원전 20년 전력구매계약(12/21 발표) 후속",
+      "m": "종가 $274.21(+0.35%). Beaver Valley 약 1,872MW, SMR 타당성 검토 자금 지원. 가격 비공개",
+      "url": "https://esgnews.com/amazon-vistra-20-year-nuclear-power-deal/"
     },
     {
       "t": "SPCX",
-      "h": "2027년 Nvidia 칩 약 $2,500억 주문 보도, Erste 'Buy' 상향",
-      "m": "종가 $154.91(+3.03%). Starship 이중 회수 효과. 대규모 투자 약정의 조달 방안 점검 필요",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/"
+      "h": "Nvidia 칩 대량 주문 보도 후 보합",
+      "m": "종가 $155.15(+0.15%). 당일 신규 재료 제한적. 2027년 약 $2,500억 주문 보도의 자금 조달 방안이 점검 포인트",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
     },
     {
       "t": "AAPL",
-      "h": "한국 앱스토어 법 위반 사실 공표(방통위 명령)",
-      "m": "종가 $342.43(+0.26%). 과징금 208억원 부과 후속 조치, 시정계획 제출 기한 12/23",
-      "url": "https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea/"
+      "h": "당일 주요 고유 뉴스 제한적",
+      "m": "종가 $345.67(+0.95%)",
+      "url": "https://investor.apple.com/stock-price/default.aspx"
     }
   ]
 }
