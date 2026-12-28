@@ -1,59 +1,59 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "items": [
     {
       "t": "NVDA",
-      "h": "Trump, AI 칩 수출통제 법안 서명 방침 확인",
-      "m": "종가 $141.83(+0.72%). 거부권 행사 않겠다고 언급, 이행 세부는 대통령 재량 강조. 참고: S&P가 12/22 AA-·부정적 전망으로 하향",
-      "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+      "h": "칩 수출통제법 발효 수순에 장초반 급락 후 보합 마감",
+      "m": "Trump가 서명 없이 법률화하겠다고 발표. 프리마켓 -2.5%였으나 종가 $141.85(+0.01%)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-130-billion-forecast-already-144728366.html"
     },
     {
       "t": "ORCL",
-      "h": "인력 10만명 미만 감축 목표 보도 재부각",
-      "m": "종가 $120.04(+1.88%). Business Insider(12/21) 보도로 일부 경영진의 목표이며 회사 공식 발표는 없음",
-      "url": "https://www.schaeffersresearch.com/content/news/2026/12/24/oracle-stock-extends-rebound-on-extended-layoff-plans"
+      "h": "OpenAI 4분기 내부 매출목표 미달 보도에 약세",
+      "m": "FT 보도: OpenAI 분기 현금소진 약 $13.5B, 조달 목표 축소. 오전 $116.38(-3.1%). 종가 미확인(15:35 ET $117.29, -2.29%)",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-oracle-stock-sliding-today-93CH-5104759"
     },
     {
       "t": "META",
-      "h": "네덜란드 법원, 스마트 안경 판매 즉시 중단 명령",
-      "m": "종가 $736.89(+0.91%). 네덜란드 거주자 영상의 AI 학습 활용도 금지. Meta는 항소 방침",
-      "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+      "h": "AI 투자 우려·기술주 약세에 동반 하락",
+      "m": "당일 신규 회사 발표 제한적. 종가 $729.11(-1.06%)",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64460635/why-is-meta-stock-falling-today-tech-weakness-weighs-on-shares"
     },
     {
       "t": "GOOGL",
-      "h": "GM, Google Cloud·Gemini 기반 OnStar AI 비서 출시",
-      "m": "종가 $292.91(+1.21%). Cadillac Lyriq에 우선 적용",
-      "url": "https://www.cbtnews.com/cbt-automotive-newscast-december-24-2026/"
+      "h": "DeepMind, 최신 Gemini의 암호해독 악용 차단 조치 도입(12/27 발표)",
+      "m": "Carbon·Neon 모델 대상, OpenAI·Anthropic(Claude 개발사)에 이어 유사 제한. 종가 $290.16(-0.94%)",
+      "url": "https://247wallst.com/investing/2026/12/28/after-openai-and-anthropic-google-locks-gemini-out-of-code-breaking/"
     },
     {
       "t": "MU",
-      "h": "Wolfspeed 지분 9.6% 취득 공시",
-      "m": "종가 $760.19(-1.41%). 지분 $2억 포함 $6억 협력. 첨단 패키징 공장용 부지·클린룸 확보 목적",
-      "url": "https://www.gurufocus.com/news/9270762/micron-takes-96-wolfspeed-stake-for-200-million-what-does-it-get"
+      "h": "美 국방부, 中 CXMT를 군사기업 명단에서 삭제 → 메모리 경쟁 우려",
+      "m": "법원 판결 근거. 장초반 급락 후 낙폭 축소, 종가 $746.26(-1.83%)",
+      "url": "https://www.fool.com/investing/2026/12/28/why-micron-stock-dropped-on-monday/"
     },
     {
       "t": "AVGO",
-      "h": "Burry 매수 공개 이후 보합, 당일 신규 재료 제한적",
-      "m": "종가 $398.38(-0.32%). Burry의 주식·LEAPS 매수(12/23 공개) 후속 보도",
-      "url": "https://www.tradingview.com/news/gurufocus:4566e7390094b:0-michael-burry-buys-broadcom-stock-calling-it-a-natural-winner-in-ai/"
+      "h": "프리마켓 약세 뒤 반등 마감",
+      "m": "수출통제 우려로 개장 전 약세, 맞춤형 AI칩 수요 분석 제기. 당일 회사 공시는 미확인. 종가 $404.12(+1.44%)",
+      "url": "https://www.gurufocus.com/news/9273331/avgo-stock-seen-poised-for-growth-on-custom-ai-chip-demand"
     },
     {
       "t": "AMZN",
-      "h": "Vistra 원전 20년 전력구매계약(12/21 발표) 후속",
-      "m": "종가 $274.21(+0.35%). Beaver Valley 약 1,872MW, SMR 타당성 검토 자금 지원. 가격 비공개",
-      "url": "https://esgnews.com/amazon-vistra-20-year-nuclear-power-deal/"
+      "h": "보유 Anthropic(Claude 개발사) 지분·전환사채 가치 부각(외부 분석)",
+      "m": "AMZN 1주당 지분 약 $28, 전환 대상 채권 약 $22 추정. 종가 $274.04(-0.06%)",
+      "url": "https://fourweekmba.com/amazon-stock-amzn-anthropic-shares-and-notes-per-share/"
     },
     {
       "t": "SPCX",
-      "h": "Nvidia 칩 대량 주문 보도 후 보합",
-      "m": "종가 $155.15(+0.15%). 당일 신규 재료 제한적. 2027년 약 $2,500억 주문 보도의 자금 조달 방안이 점검 포인트",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/"
+      "h": "Goldman, Starship 16차 비행 성공 근거로 Buy·목표가 $245 유지",
+      "m": "Musk는 아동 계좌 2주 추가 지급 계획도 언급. 종가 $154.47(-0.44%)",
+      "url": "https://www.benzinga.com/news/space/26/12/64444348/top-analyst-says-spcx-stock-could-rally-60-as-elon-musks-spacex-pulls-off-historic-starship-double-catch-bringing-full-rocket-reusability-closer"
     },
     {
       "t": "AAPL",
-      "h": "당일 주요 고유 뉴스 제한적",
-      "m": "종가 $345.67(+0.95%)",
-      "url": "https://investor.apple.com/stock-price/default.aspx"
+      "h": "OpenAI 영업비밀 소송에서 문서제출 신청 일부 인용",
+      "m": "법원은 검색어 범위 축소도 명령. 종가 $343.76(-0.55%)",
+      "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/"
     }
   ]
 }
