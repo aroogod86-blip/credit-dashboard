@@ -1,83 +1,83 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-28",
   "items": [
     {
-      "cor": "MACRO/RATES",
-      "t": "성탄 전일 조기 마감, 증시 상승",
-      "m": "S&P500 7,430.93(+0.71%), 다우 50,539.15(+0.86%), 나스닥 25,187.15(+0.63%)",
-      "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
-    },
-    {
-      "cor": "MACRO/RATES",
-      "t": "10년물 약 5.03%, 1월 인상 확률 약 85%",
-      "m": "신규 실업수당 청구 18.1만건(예상 19만건, 12/23 발표)",
-      "url": "https://1trader.com/en/forex-news-2026-12-24/"
-    },
-    {
       "cor": "US BANKS",
-      "t": "Capital One, Cars.com 약 $9.93억 현금 인수",
-      "m": "자동차 금융 플랫폼 확장",
-      "url": "https://cbtnews.com/weekly-roundup-capital-one-buying-cars-com-for-993m-new-vehicle-payments-reach-record-high-ford-dealers-face-higher-floorplan-costs"
-    },
-    {
-      "cor": "US BANKS",
-      "t": "Fed, JPM·BofA GSIB 추가자본 2027년까지 2026년 수준 유지(12/21 발표)",
-      "m": "2027년 부담 증가 회피. 개정 최종규정은 2028/1/1 시행",
-      "url": "https://qz.com/fed-jpmorgan-bank-of-america-capital-surcharges-2027-122226"
+      "t": "Goldman, 2026년 美 주식발행(ECM) 주관 1위 전망",
+      "m": "주관액 $85.2B, Morgan Stanley $74.9B, JPM $62.4B(3위). 업계 수수료는 기록에 못 미침",
+      "url": "https://thepeninsulaqatar.com/article/28/12/2026/goldman-to-top-us-equity-sale-ranks-as-fees-fall-short-of-record"
     },
     {
       "cor": "EU BANKS",
-      "t": "ECB 감독이사, AI 사이버공격에 따른 은행 서비스 차질 경고",
-      "m": "올해 유럽 은행의 사이버 사고 보고 90건(2025년 45건)",
-      "url": "https://dailytelegraph.co.nz/world/ecb-urges-europeans-to-stockpile-cash/"
+      "t": "Commerzbank 감독이사회, UniCredit의 이사 후보안에 우려",
+      "m": "독립성·연속성 문제 제기, 임시주총 앞두고 지배구조 갈등",
+      "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/commerzbank-stock-board-flags-concerns-over-unicredit-nominees/70706475"
     },
     {
       "cor": "JP BANKS",
-      "t": "BOJ, 3대 메가뱅크와 토큰화 중앙은행 화폐 결제 실험",
-      "m": "MUFG·Mizuho·SMBC 참여, 상용화 일정은 미정",
-      "url": "https://coinlaw.io/bank-of-japan-tests-blockchain-settlement/"
+      "t": "日 금융청, MUFG 추가자본 요건 1.5%→1.0% 인하(12/31 적용)",
+      "m": "Mizuho·SMFG와 동일 수준",
+      "url": "https://tokyobrief.com/articles/japan-cuts-mufg-capital-surcharge"
+    },
+    {
+      "cor": "JP BANKS",
+      "t": "SMFG, 인도 YES Bank 추가 지분 취득 보도에 공식 입장",
+      "m": "추가 취득은 계속 검토 중이나 공시할 사항 없음",
+      "url": "https://www.sec.gov/Archives/edgar/data/1022837/000119312526509120/d20248d6k.htm"
     },
     {
       "cor": "INSURANCE",
-      "t": "1/1 재보험 갱신, 재물 캣 요율 최대 20% 하락 전망",
-      "m": "Citizens 분석. 재보험사 수익성 압박 요인",
-      "url": "https://www.reinsurancene.ws/"
+      "t": "고유 뉴스 없음",
+      "m": "당일 신용 관련 신규 재료 미확인",
+      "url": "https://www.reinsurancene.ws/tag/merger-acquisition/"
     },
     {
       "cor": "TECH/SEMIS",
-      "t": "중국, 수출통제 법안 시행 시 단호한 대응 경고(12/25)",
-      "m": "중국 상무부 발표. 반도체 공급망 리스크",
-      "url": "https://www.globaltimes.cn/page/202612/1376915.shtml"
-    },
-    {
-      "cor": "TECH/SEMIS",
-      "t": "Anthropic(Claude 개발사) $157.05 사상 최고 종가(+2.71%)",
-      "m": "참고: 1/5부터 최대 3.03억주 매도 가능 물량 발생",
-      "url": "https://kalkine.com/news/artificial-intelligence/anthropic-nasdaqant-shares-climb-as-ai-and-tech-stocks-extend-year-end-rebound"
+      "t": "Anthropic(Claude 개발사), Claude Desktop의 숨겨진 기기 점검 모듈 비활성화",
+      "m": "보도: 해당 모듈을 12/28 신규 빌드에서 제거. ANT 종가 $154.16(-1.84%)",
+      "url": "https://unusualwhales.com/news/anthropic-claude-desktop-umber-finch-device-check-stock-2026-12-28"
     },
     {
       "cor": "ENERGY",
-      "t": "Brent 약 $90.8, WTI 약 $80.9",
-      "m": "전일 급락 후 소폭 반등(단일 출처 수치)",
-      "url": "https://www.valueplays.net/2026/12/26/weekly-market-brief-dec-25-2026/"
+      "t": "Venture Global, Marubeni와 20년 LNG 공급계약",
+      "m": "2031년부터 연 100만톤",
+      "url": "https://www.zacks.com/stock/news/3051189/venture-global-secures-new-20-year-lng-sales-agreement-with-marubeni"
+    },
+    {
+      "cor": "ENERGY",
+      "t": "Brent $90.15(-0.7%) 결제, Cuba 공습發 급등분 반납",
+      "m": "WTI $79.89(-1.3%)",
+      "url": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html"
     },
     {
       "cor": "AUTOS",
-      "t": "캐나다산 자동차·부품 50% 관세 시한(1/1) 임박",
-      "m": "행정명령 미서명, 협상 진전 시 연기 가능성 거론",
-      "url": "https://www.autoblog.com/news/trumps-50-auto-tariff-threat-puts-2027-car-prices-at-risk"
+      "t": "캐나다산 車·부품 관세 50% 인상 시한(1/1) 임박, 행정명령은 미서명",
+      "m": "Cox: 시행 시 북미 공장이 수주 내 멈출 수 있다고 경고",
+      "url": "https://www.hashtaginvesting.com/blog/u-s-auto-analyst-warns-trumps-50-tariffs-on-canada-could-bring-north-american-factories-to-a-standstill-within-weeks"
     },
     {
       "cor": "TELECOM",
       "t": "고유 뉴스 없음",
       "m": "당일 신용 관련 신규 재료 미확인",
-      "url": "https://mlq.ai/news/sp-500-hits-highest-close-since-nov-13-as-dow-gains-09-on-christmas-eve/"
+      "url": "https://about.att.com/story/2026/jv-help-end-dead-zones.html"
     },
     {
       "cor": "KP",
       "t": "고유 뉴스 없음 (KP 달러채 발행·등급 뉴스 미확인)",
-      "m": "참고: KOSPI 5,246.43(+0.44%), 외국인 순매도 전환",
-      "url": "https://en.sedaily.com/market/2026/12/24/kospi-pulls-back-at-5300-threshold-on-christmas-eve-closes"
+      "m": "참고: KOSPI 5,139.09(-2.05%)",
+      "url": "https://en.sedaily.com/market/2026/12/28/retail-investors-dump-18-trillion-won-of-samsung-sk-hynix"
+    },
+    {
+      "cor": "MACRO/RATES",
+      "t": "美 Cuba 드론·미사일 시설 공습, 증시 소폭 하락",
+      "m": "S&P500 7,418.97(-0.16%), 다우 50,481.92(-0.11%), 나스닥 25,090.63(-0.38%)",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html"
+    },
+    {
+      "cor": "MACRO/RATES",
+      "t": "美 10년물 약 5.03%로 보합, 12/30 FOMC 의사록 대기",
+      "m": "2년물 4.862%, 30년물 5.436%(장중)",
+      "url": "https://www.cnbc.com/2026/12/28/treasury-yields-holiday-week.html"
     }
   ]
 }
